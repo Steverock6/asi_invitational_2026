@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-24T20:56:32.884597+00:00",
+  "generated_at": "2026-12-01T12:02:25.435674+00:00",
   "league_name": "The Adam Szachara Invitational",
-  "current_week": 12,
-  "last_completed_week": 11,
-  "upcoming_week": 12,
+  "current_week": 13,
+  "last_completed_week": 12,
+  "upcoming_week": 13,
   "playoff_spots": 7,
   "teams": {
     "For Jaxson": {
@@ -82,23 +82,23 @@
       "rank": 1,
       "team": "For Jaxson",
       "abbrev": "BILL",
-      "wins": 9,
+      "wins": 10,
       "losses": 2,
-      "points_for": 1378.2,
-      "points_against": 1200.4,
-      "streak": "L1",
-      "luck": 1.8,
+      "points_for": 1506.7,
+      "points_against": 1293.6,
+      "streak": "W1",
+      "luck": 2.2,
       "faab_left": 30
     },
     {
       "rank": 2,
       "team": "Hair of the Dog",
       "abbrev": "ROCK",
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
-      "points_for": 1316.0,
-      "points_against": 1187.2,
-      "streak": "W1",
+      "points_for": 1472.5,
+      "points_against": 1294.1,
+      "streak": "W2",
       "luck": 1.2,
       "faab_left": 58
     },
@@ -106,96 +106,96 @@
       "rank": 3,
       "team": "Who??",
       "abbrev": "RASP",
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
-      "points_for": 1394.6,
-      "points_against": 1210.0,
-      "streak": "L2",
-      "luck": -1.0,
-      "faab_left": 72
+      "points_for": 1517.7,
+      "points_against": 1327.5,
+      "streak": "W1",
+      "luck": -0.5,
+      "faab_left": 65
     },
     {
       "rank": 4,
-      "team": "Hurtin For A Curtin",
-      "abbrev": "GTRS",
+      "team": "Silence of the Lamb",
+      "abbrev": "BN",
       "wins": 7,
-      "losses": 4,
-      "points_for": 1236.4,
-      "points_against": 1220.7,
-      "streak": "W3",
-      "luck": 1.8,
-      "faab_left": 55
+      "losses": 5,
+      "points_for": 1390.2,
+      "points_against": 1228.9,
+      "streak": "W4",
+      "luck": 1.0,
+      "faab_left": 92
     },
     {
       "rank": 5,
-      "team": "Nabers B. Tuten",
-      "abbrev": "DELA",
-      "wins": 6,
+      "team": "Jacob's Right Hook",
+      "abbrev": "BARZ",
+      "wins": 7,
       "losses": 5,
-      "points_for": 1311.1,
-      "points_against": 1372.3,
-      "streak": "L3",
-      "luck": -0.5,
-      "faab_left": 10
+      "points_for": 1373.5,
+      "points_against": 1268.4,
+      "streak": "W2",
+      "luck": 0.2,
+      "faab_left": 3
     },
     {
       "rank": 6,
-      "team": "RB Graveyard",
-      "abbrev": "MULL",
-      "wins": 6,
+      "team": "Hurtin For A Curtin",
+      "abbrev": "GTRS",
+      "wins": 7,
       "losses": 5,
-      "points_for": 1300.6,
-      "points_against": 1272.7,
-      "streak": "W3",
-      "luck": -0.1,
-      "faab_left": 44
+      "points_for": 1331.5,
+      "points_against": 1346.1,
+      "streak": "L1",
+      "luck": 1.6,
+      "faab_left": 55
     },
     {
       "rank": 7,
-      "team": "Jefferson Airplane",
-      "abbrev": "JA",
+      "team": "Nabers B. Tuten",
+      "abbrev": "DELA",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1294.7,
-      "points_against": 1237.4,
-      "streak": "L1",
-      "luck": 0.2,
-      "faab_left": 57
+      "losses": 6,
+      "points_for": 1446.0,
+      "points_against": 1523.4,
+      "streak": "L4",
+      "luck": -1.2,
+      "faab_left": 10
     },
     {
       "rank": 8,
-      "team": "Silence of the Lamb",
-      "abbrev": "BN",
+      "team": "RB Graveyard",
+      "abbrev": "MULL",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1239.2,
-      "points_against": 1094.0,
-      "streak": "W3",
-      "luck": 0.9,
-      "faab_left": 96
+      "losses": 6,
+      "points_for": 1394.2,
+      "points_against": 1402.1,
+      "streak": "L1",
+      "luck": -0.2,
+      "faab_left": 40
     },
     {
       "rank": 9,
-      "team": "Jacob's Right Hook",
-      "abbrev": "BARZ",
+      "team": "Jefferson Airplane",
+      "abbrev": "JA",
       "wins": 6,
-      "losses": 5,
-      "points_for": 1227.4,
-      "points_against": 1172.0,
-      "streak": "W1",
-      "luck": 0.1,
-      "faab_left": 3
+      "losses": 6,
+      "points_for": 1391.1,
+      "points_against": 1383.5,
+      "streak": "L2",
+      "luck": -0.1,
+      "faab_left": 46
     },
     {
       "rank": 10,
       "team": "Trump Wall",
       "abbrev": "HUES",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
-      "points_for": 1173.7,
-      "points_against": 1240.3,
-      "streak": "W2",
-      "luck": 0.5,
+      "points_for": 1303.2,
+      "points_against": 1334.0,
+      "streak": "W3",
+      "luck": 0.8,
       "faab_left": 100
     },
     {
@@ -203,10 +203,10 @@
       "team": "Combat Knife Bald Eagle",
       "abbrev": "OFYA",
       "wins": 5,
-      "losses": 6,
-      "points_for": 1155.0,
-      "points_against": 1199.3,
-      "streak": "L1",
+      "losses": 7,
+      "points_for": 1248.2,
+      "points_against": 1327.8,
+      "streak": "L2",
       "luck": 0.2,
       "faab_left": 54
     },
@@ -215,23 +215,23 @@
       "team": "Rashee, Sell Your Jameson!",
       "abbrev": "CORY",
       "wins": 3,
-      "losses": 8,
-      "points_for": 1163.5,
-      "points_against": 1241.1,
-      "streak": "W1",
-      "luck": -1.7,
-      "faab_left": 33
+      "losses": 9,
+      "points_for": 1281.0,
+      "points_against": 1364.2,
+      "streak": "L1",
+      "luck": -2.1,
+      "faab_left": 21
     },
     {
       "rank": 13,
       "team": "Annexation of LaPorta Rico ",
       "abbrev": "Piff",
-      "wins": 2,
+      "wins": 3,
       "losses": 9,
-      "points_for": 1050.7,
-      "points_against": 1283.3,
-      "streak": "L6",
-      "luck": -1.7,
+      "points_for": 1176.1,
+      "points_against": 1378.4,
+      "streak": "W1",
+      "luck": -1.2,
       "faab_left": 5
     },
     {
@@ -239,11 +239,11 @@
       "team": "Sack Lunch",
       "abbrev": "PERK",
       "wins": 1,
-      "losses": 10,
-      "points_for": 994.2,
-      "points_against": 1304.6,
-      "streak": "L5",
-      "luck": -1.6,
+      "losses": 11,
+      "points_for": 1101.1,
+      "points_against": 1461.1,
+      "streak": "L6",
+      "luck": -1.9,
       "faab_left": 61
     }
   ],
@@ -252,19 +252,19 @@
       "Rank": 1,
       "Team": "For Jaxson",
       "Abbrev": "BILL",
-      "Wins": 9,
+      "Wins": 10,
       "Losses": 2,
-      "Points For": 1378.18,
-      "Points Against": 1200.4399999999998,
-      "Win %": 0.8181818181818182,
-      "All Play %": 0.6573426573426573,
-      "Recent Momentum": 36.08,
-      "Schedule Strength": 1218.858181818182,
-      "Power Rank Score": 1.2436837042662445,
+      "Points For": 1506.7,
+      "Points Against": 1293.6399999999999,
+      "Win %": 0.8333333333333334,
+      "All Play %": 0.6538461538461539,
+      "Recent Momentum": 59.78,
+      "Schedule Strength": 1336.2666666666667,
+      "Power Rank Score": 1.276284113223829,
       "Tier": "A",
-      "Score Change": -0.14194384046119968,
+      "Score Change": 0.032600408957584426,
       "Rank Change": 0,
-      "Season Avg Score": 0.9818689841035021,
+      "Season Avg Score": 1.0064035781968628,
       "Rank History": [
         5,
         5,
@@ -275,6 +275,7 @@
         3,
         2,
         2,
+        1,
         1,
         1
       ]
@@ -283,19 +284,19 @@
       "Rank": 2,
       "Team": "Who??",
       "Abbrev": "RASP",
-      "Wins": 7,
+      "Wins": 8,
       "Losses": 4,
-      "Points For": 1394.6399999999999,
-      "Points Against": 1210.02,
-      "Win %": 0.6363636363636364,
-      "All Play %": 0.7272727272727273,
-      "Recent Momentum": 26.179999999999993,
-      "Schedule Strength": 1214.6490909090908,
-      "Power Rank Score": 1.0796482636835762,
+      "Points For": 1517.6799999999998,
+      "Points Against": 1327.52,
+      "Win %": 0.6666666666666666,
+      "All Play %": 0.7051282051282052,
+      "Recent Momentum": -22.159999999999997,
+      "Schedule Strength": 1328.5683333333334,
+      "Power Rank Score": 1.0580569552773096,
       "Tier": "A",
-      "Score Change": -0.2085804013030954,
+      "Score Change": -0.021591308406266663,
       "Rank Change": 0,
-      "Season Avg Score": 1.4246345851928743,
+      "Season Avg Score": 1.3940864493665772,
       "Rank History": [
         2,
         1,
@@ -306,6 +307,7 @@
         1,
         1,
         1,
+        2,
         2,
         2
       ]
@@ -314,19 +316,19 @@
       "Rank": 3,
       "Team": "Hair of the Dog",
       "Abbrev": "ROCK",
-      "Wins": 8,
+      "Wins": 9,
       "Losses": 3,
-      "Points For": 1316.02,
-      "Points Against": 1187.1599999999999,
-      "Win %": 0.7272727272727273,
-      "All Play %": 0.6223776223776224,
-      "Recent Momentum": -52.260000000000005,
-      "Schedule Strength": 1230.0472727272727,
-      "Power Rank Score": 0.9062290588664919,
+      "Points For": 1472.46,
+      "Points Against": 1294.08,
+      "Win %": 0.75,
+      "All Play %": 0.6538461538461539,
+      "Recent Momentum": 39.39999999999999,
+      "Schedule Strength": 1328.5683333333334,
+      "Power Rank Score": 1.0177750729793662,
       "Tier": "A",
-      "Score Change": 0.2818089538586892,
+      "Score Change": 0.11154601411287435,
       "Rank Change": 0,
-      "Season Avg Score": 0.9459537680617127,
+      "Season Avg Score": 0.9519388768048506,
       "Rank History": [
         1,
         4,
@@ -338,26 +340,123 @@
         3,
         3,
         3,
+        3,
         3
       ]
     },
     {
       "Rank": 4,
+      "Team": "Jacob's Right Hook",
+      "Abbrev": "BARZ",
+      "Wins": 7,
+      "Losses": 5,
+      "Points For": 1373.5,
+      "Points Against": 1268.3799999999999,
+      "Win %": 0.5833333333333334,
+      "All Play %": 0.5641025641025641,
+      "Recent Momentum": 33.120000000000005,
+      "Schedule Strength": 1371.5316666666668,
+      "Power Rank Score": 0.4647820086789316,
+      "Tier": "A",
+      "Score Change": 0.19516590471576195,
+      "Rank Change": 2,
+      "Season Avg Score": -0.14031896764816684,
+      "Rank History": [
+        9,
+        11,
+        9,
+        8,
+        8,
+        10,
+        9,
+        6,
+        6,
+        9,
+        6,
+        4
+      ]
+    },
+    {
+      "Rank": 5,
+      "Team": "Silence of the Lamb",
+      "Abbrev": "BN",
+      "Wins": 7,
+      "Losses": 5,
+      "Points For": 1390.2400000000002,
+      "Points Against": 1228.8600000000001,
+      "Win %": 0.5833333333333334,
+      "All Play %": 0.5,
+      "Recent Momentum": 76.56,
+      "Schedule Strength": 1363.885,
+      "Power Rank Score": 0.39439573020255025,
+      "Tier": "B",
+      "Score Change": 0.19144073279469653,
+      "Rank Change": 4,
+      "Season Avg Score": 0.4542220330536287,
+      "Rank History": [
+        3,
+        3,
+        2,
+        2,
+        4,
+        5,
+        6,
+        9,
+        8,
+        8,
+        9,
+        5
+      ]
+    },
+    {
+      "Rank": 6,
+      "Team": "Nabers B. Tuten",
+      "Abbrev": "DELA",
+      "Wins": 6,
+      "Losses": 6,
+      "Points For": 1446.0000000000002,
+      "Points Against": 1523.3600000000001,
+      "Win %": 0.5,
+      "All Play %": 0.6025641025641025,
+      "Recent Momentum": -67.32,
+      "Schedule Strength": 1350.4933333333333,
+      "Power Rank Score": 0.27580653556331414,
+      "Tier": "B",
+      "Score Change": -0.03939668087210174,
+      "Rank Change": -1,
+      "Season Avg Score": 0.15746678143602508,
+      "Rank History": [
+        10,
+        7,
+        10,
+        10,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "Rank": 7,
       "Team": "RB Graveyard",
       "Abbrev": "MULL",
       "Wins": 6,
-      "Losses": 5,
-      "Points For": 1300.6000000000001,
-      "Points Against": 1272.6799999999998,
-      "Win %": 0.5454545454545454,
-      "All Play %": 0.5524475524475524,
-      "Recent Momentum": 93.86000000000001,
-      "Schedule Strength": 1229.5127272727275,
-      "Power Rank Score": 0.32254287311415003,
+      "Losses": 6,
+      "Points For": 1394.2400000000002,
+      "Points Against": 1402.1399999999999,
+      "Win %": 0.5,
+      "All Play %": 0.5128205128205128,
+      "Recent Momentum": 6.299999999999997,
+      "Schedule Strength": 1350.6016666666667,
+      "Power Rank Score": 0.08070842802047781,
       "Tier": "B",
-      "Score Change": 0.04098642260593194,
-      "Rank Change": 2,
-      "Season Avg Score": -0.07803620156547555,
+      "Score Change": -0.24183444509367222,
+      "Rank Change": -3,
+      "Season Avg Score": -0.06480748243331277,
       "Rank History": [
         12,
         6,
@@ -369,99 +468,7 @@
         7,
         7,
         6,
-        4
-      ]
-    },
-    {
-      "Rank": 5,
-      "Team": "Nabers B. Tuten",
-      "Abbrev": "DELA",
-      "Wins": 6,
-      "Losses": 5,
-      "Points For": 1311.1000000000001,
-      "Points Against": 1372.3400000000001,
-      "Win %": 0.5454545454545454,
-      "All Play %": 0.5874125874125874,
-      "Recent Momentum": -102.94,
-      "Schedule Strength": 1229.2254545454546,
-      "Power Rank Score": 0.3152032164354159,
-      "Tier": "B",
-      "Score Change": -0.16781878578533377,
-      "Rank Change": -1,
-      "Season Avg Score": 0.1467086219699079,
-      "Rank History": [
-        10,
-        7,
-        10,
-        10,
-        6,
         4,
-        4,
-        4,
-        4,
-        4,
-        5
-      ]
-    },
-    {
-      "Rank": 6,
-      "Team": "Jacob's Right Hook",
-      "Abbrev": "BARZ",
-      "Wins": 6,
-      "Losses": 5,
-      "Points For": 1227.3799999999999,
-      "Points Against": 1172.04,
-      "Win %": 0.5454545454545454,
-      "All Play %": 0.5384615384615384,
-      "Recent Momentum": 25.480000000000004,
-      "Schedule Strength": 1247.189090909091,
-      "Power Rank Score": 0.26961610396316965,
-      "Tier": "B",
-      "Score Change": 0.32162986327331994,
-      "Rank Change": 3,
-      "Season Avg Score": -0.1953281473142667,
-      "Rank History": [
-        9,
-        11,
-        9,
-        8,
-        8,
-        10,
-        9,
-        6,
-        6,
-        9,
-        6
-      ]
-    },
-    {
-      "Rank": 7,
-      "Team": "Hurtin For A Curtin",
-      "Abbrev": "GTRS",
-      "Wins": 7,
-      "Losses": 4,
-      "Points For": 1236.3999999999999,
-      "Points Against": 1220.7,
-      "Win %": 0.6363636363636364,
-      "All Play %": 0.4755244755244755,
-      "Recent Momentum": 44.0,
-      "Schedule Strength": 1240.6963636363635,
-      "Power Rank Score": 0.2552557188241582,
-      "Tier": "B",
-      "Score Change": 0.18454777503798037,
-      "Rank Change": 0,
-      "Season Avg Score": -0.023211280126853997,
-      "Rank History": [
-        6,
-        9,
-        8,
-        5,
-        7,
-        8,
-        10,
-        8,
-        9,
-        7,
         7
       ]
     },
@@ -470,18 +477,18 @@
       "Team": "Jefferson Airplane",
       "Abbrev": "JA",
       "Wins": 6,
-      "Losses": 5,
-      "Points For": 1294.72,
-      "Points Against": 1237.36,
-      "Win %": 0.5454545454545454,
-      "All Play %": 0.5314685314685315,
-      "Recent Momentum": -35.64,
-      "Schedule Strength": 1212.278181818182,
-      "Power Rank Score": 0.23145389499223648,
+      "Losses": 6,
+      "Points For": 1391.06,
+      "Points Against": 1383.48,
+      "Win %": 0.5,
+      "All Play %": 0.5064102564102564,
+      "Recent Momentum": -73.08,
+      "Schedule Strength": 1336.2666666666667,
+      "Power Rank Score": 0.03007350856513977,
       "Tier": "B",
-      "Score Change": -0.2264882402977554,
-      "Rank Change": -3,
-      "Season Avg Score": 0.42075667923265614,
+      "Score Change": -0.2013803864270967,
+      "Rank Change": 0,
+      "Season Avg Score": 0.38819974834369647,
       "Rank History": [
         4,
         2,
@@ -493,88 +500,59 @@
         5,
         5,
         5,
+        8,
         8
       ]
     },
     {
       "Rank": 9,
-      "Team": "Silence of the Lamb",
-      "Abbrev": "BN",
-      "Wins": 6,
+      "Team": "Hurtin For A Curtin",
+      "Abbrev": "GTRS",
+      "Wins": 7,
       "Losses": 5,
-      "Points For": 1239.2200000000003,
-      "Points Against": 1093.96,
-      "Win %": 0.5454545454545454,
-      "All Play %": 0.46153846153846156,
-      "Recent Momentum": 72.78,
-      "Schedule Strength": 1239.4854545454543,
-      "Power Rank Score": 0.20295499740785372,
+      "Points For": 1331.4999999999998,
+      "Points Against": 1346.1200000000001,
+      "Win %": 0.5833333333333334,
+      "All Play %": 0.44871794871794873,
+      "Recent Momentum": -3.1000000000000085,
+      "Schedule Strength": 1350.6016666666667,
+      "Power Rank Score": -0.008639363599945174,
       "Tier": "B",
-      "Score Change": 0.18029582978100256,
-      "Rank Change": -1,
-      "Season Avg Score": 0.4596607878582722,
+      "Score Change": -0.26389508242410337,
+      "Rank Change": -2,
+      "Season Avg Score": -0.021996953749611595,
       "Rank History": [
-        3,
-        3,
-        2,
-        2,
-        4,
-        5,
         6,
         9,
         8,
+        5,
+        7,
         8,
+        10,
+        8,
+        9,
+        7,
+        7,
         9
       ]
     },
     {
       "Rank": 10,
-      "Team": "Combat Knife Bald Eagle",
-      "Abbrev": "OFYA",
-      "Wins": 5,
-      "Losses": 6,
-      "Points For": 1155.0,
-      "Points Against": 1199.28,
-      "Win %": 0.45454545454545453,
-      "All Play %": 0.4405594405594406,
-      "Recent Momentum": 38.22,
-      "Schedule Strength": 1229.86,
-      "Power Rank Score": -0.37578073435942616,
-      "Tier": "B",
-      "Score Change": -0.19574323699500565,
-      "Rank Change": 0,
-      "Season Avg Score": -0.1882109043833969,
-      "Rank History": [
-        14,
-        8,
-        7,
-        7,
-        5,
-        7,
-        7,
-        10,
-        10,
-        10,
-        10
-      ]
-    },
-    {
-      "Rank": 11,
       "Team": "Trump Wall",
       "Abbrev": "HUES",
-      "Wins": 5,
+      "Wins": 6,
       "Losses": 6,
-      "Points For": 1173.6999999999998,
-      "Points Against": 1240.3400000000001,
-      "Win %": 0.45454545454545453,
-      "All Play %": 0.40559440559440557,
-      "Recent Momentum": -19.959999999999994,
-      "Schedule Strength": 1236.9127272727274,
-      "Power Rank Score": -0.40457631450945775,
+      "Points For": 1303.1599999999999,
+      "Points Against": 1333.9800000000002,
+      "Win %": 0.5,
+      "All Play %": 0.42948717948717946,
+      "Recent Momentum": 69.74000000000001,
+      "Schedule Strength": 1365.1333333333334,
+      "Power Rank Score": -0.20448937177338972,
       "Tier": "B",
-      "Score Change": 0.11302495460216633,
-      "Rank Change": 0,
-      "Season Avg Score": -0.6766788354376599,
+      "Score Change": 0.20008694273606803,
+      "Rank Change": 1,
+      "Season Avg Score": -0.6373297134656374,
       "Rank History": [
         11,
         14,
@@ -586,6 +564,39 @@
         11,
         12,
         11,
+        11,
+        10
+      ]
+    },
+    {
+      "Rank": 11,
+      "Team": "Combat Knife Bald Eagle",
+      "Abbrev": "OFYA",
+      "Wins": 5,
+      "Losses": 7,
+      "Points For": 1248.2,
+      "Points Against": 1327.8,
+      "Win %": 0.4166666666666667,
+      "All Play %": 0.40384615384615385,
+      "Recent Momentum": -3.460000000000008,
+      "Schedule Strength": 1365.1333333333334,
+      "Power Rank Score": -0.5346291687165899,
+      "Tier": "C",
+      "Score Change": -0.15884843435716378,
+      "Rank Change": -1,
+      "Season Avg Score": -0.21707909307782966,
+      "Rank History": [
+        14,
+        8,
+        7,
+        7,
+        5,
+        7,
+        7,
+        10,
+        10,
+        10,
+        10,
         11
       ]
     },
@@ -594,18 +605,18 @@
       "Team": "Rashee, Sell Your Jameson!",
       "Abbrev": "CORY",
       "Wins": 3,
-      "Losses": 8,
-      "Points For": 1163.54,
-      "Points Against": 1241.1200000000001,
-      "Win %": 0.2727272727272727,
-      "All Play %": 0.42657342657342656,
-      "Recent Momentum": 19.89999999999999,
-      "Schedule Strength": 1215.0963636363635,
-      "Power Rank Score": -0.7994471856174973,
+      "Losses": 9,
+      "Points For": 1281.04,
+      "Points Against": 1364.16,
+      "Win %": 0.25,
+      "All Play %": 0.4230769230769231,
+      "Recent Momentum": 25.97999999999999,
+      "Schedule Strength": 1350.4933333333333,
+      "Power Rank Score": -0.7842549421204515,
       "Tier": "C",
-      "Score Change": 0.17591465076462787,
+      "Score Change": 0.015192243497045732,
       "Rank Change": 0,
-      "Season Avg Score": -0.9768795676908635,
+      "Season Avg Score": -0.9608275155599958,
       "Rank History": [
         13,
         13,
@@ -617,6 +628,7 @@
         12,
         11,
         12,
+        12,
         12
       ]
     },
@@ -624,19 +636,19 @@
       "Rank": 13,
       "Team": "Annexation of LaPorta Rico ",
       "Abbrev": "Piff",
-      "Wins": 2,
+      "Wins": 3,
       "Losses": 9,
-      "Points For": 1050.68,
-      "Points Against": 1283.26,
-      "Win %": 0.18181818181818182,
-      "All Play %": 0.3356643356643357,
-      "Recent Momentum": -34.52000000000001,
-      "Schedule Strength": 1246.2763636363636,
-      "Power Rank Score": -1.35907724187475,
-      "Tier": "F",
-      "Score Change": -0.05944704432898007,
+      "Points For": 1176.1000000000001,
+      "Points Against": 1378.36,
+      "Win %": 0.25,
+      "All Play %": 0.3525641025641026,
+      "Recent Momentum": 2.1599999999999966,
+      "Schedule Strength": 1363.885,
+      "Power Rank Score": -1.160091023828934,
+      "Tier": "D",
+      "Score Change": 0.19898621804581618,
       "Rank Change": 0,
-      "Season Avg Score": -1.0692844073991348,
+      "Season Avg Score": -1.0768516254349514,
       "Rank History": [
         7,
         10,
@@ -645,6 +657,7 @@
         12,
         14,
         14,
+        13,
         13,
         13,
         13,
@@ -656,18 +669,18 @@
       "Team": "Sack Lunch",
       "Abbrev": "PERK",
       "Wins": 1,
-      "Losses": 10,
-      "Points For": 994.1600000000001,
-      "Points Against": 1304.6399999999999,
-      "Win %": 0.09090909090909091,
-      "All Play %": 0.23776223776223776,
-      "Recent Momentum": -111.17999999999999,
-      "Schedule Strength": 1245.2527272727273,
-      "Power Rank Score": -1.8877063551921776,
+      "Losses": 11,
+      "Points For": 1101.0800000000002,
+      "Points Against": 1461.08,
+      "Win %": 0.08333333333333333,
+      "All Play %": 0.24358974358974358,
+      "Recent Momentum": -143.92,
+      "Schedule Strength": 1371.5316666666665,
+      "Power Rank Score": -1.9057784824716022,
       "Tier": "F",
-      "Score Change": -0.2981869007523483,
+      "Score Change": -0.018072127279424643,
       "Rank Change": 0,
-      "Season Avg Score": -1.1719540825012762,
+      "Season Avg Score": -1.2331061158321366,
       "Rank History": [
         8,
         12,
@@ -679,74 +692,75 @@
         14,
         14,
         14,
+        14,
         14
       ]
     }
   ],
   "news": [
     {
-      "headline": "Jefferson Airplane vs Jacob's Right Hook: PLAYOFF DESTINY!",
-      "body": "Week 12 Game of the Week! Airplane wins, they're at 89% to make it. Hook wins, they jump to 75%! This is TREMENDOUS stakes, believe me. Many people are saying this decides everything. Not good for the loser!",
+      "headline": "WEEK 13 PLAYOFF STAKES: Jefferson Airplane at For Jaxson \u2013 TREMENDOUS Implications!",
+      "body": "Jefferson Airplane is DOWN to 15% playoff odds if they LOSE at home \u2013 but a WIN gets them to 72%! Many people are saying this is a must-win game like nobody has ever seen. Believe me, the entire playoff picture changes with this one. HUGE!",
       "type": "playoff_stakes",
       "source": "auto"
     },
     {
-      "headline": "Jacob's Right Hook SHOCKS For Jaxson. Huge Upset!",
-      "body": "The 6th-ranked Hook just took down the 1st-ranked Jaxson Squad! 138.08-103.26 and nobody saw it coming. Jacob's Right Hook is WINNING and For Jaxson is Sad!",
+      "headline": "Annexation of LaPorta Rico SHOCKS Hurtin For A Curtin! Upset Alert!",
+      "body": "The 13th-ranked team just took down the 9th-ranked powerhouse in Week 12! Low Energy Hurtin For A Curtin did NOT see this coming. Believe me, that's not supposed to happen. Total shock!",
       "type": "upset",
       "source": "auto"
     },
     {
-      "headline": "Silence of the Lamb Stuns the Powerhouse Who??",
-      "body": "9th-ranked Lamb just knocked off 2nd-ranked Who?? Nobody does upsets better! This league has NO order right now. Believe me. Total chaos!",
-      "type": "upset",
-      "source": "auto"
-    },
-    {
-      "headline": "Hair of the Dog DESTROYS Jefferson Airplane. Total Blowout!",
-      "body": "136.26 to 87.1 \u2014 a CRUSHING 49.2 point margin! Hair of the Dog is playing the greatest football like nobody has ever seen. Jefferson Airplane got DESTROYED. WINNING!",
+      "headline": "Jacob's Right Hook DESTROYS Jefferson Airplane 146.12 to 96.34!",
+      "body": "A 49.8-point annihilation \u2013 Jefferson Airplane got absolutely CRUSHED like nobody has ever seen before! Jacob's Right Hook is on fire, tremendous performance. Jefferson Airplane? Not good!",
       "type": "blowout",
       "source": "auto"
     },
     {
-      "headline": "Rashee, Sell Your Jameson! Absolutely DEMOLISHES Sack Lunch!",
-      "body": "129.32 to 71.94 \u2014 a tremendous 57.4 point beatdown! Sack Lunch had the WORST week in the league. Rashee is on FIRE. Sad!",
+      "headline": "Hair of the Dog DOMINATES Sack Lunch 156.44 to 106.92!",
+      "body": "A 49.5-point blowout \u2013 Hair of the Dog is putting on a SHOW with 156.44 points! Sack Lunch is in total freefall. The greatest offensive display of the week. Big league!",
       "type": "blowout",
       "source": "auto"
     },
     {
-      "headline": "Trump Wall Edges Annexation of LaPorta Rico in NAIL-BITER!",
-      "body": "119.26-113.60 \u2014 only 5.7 points separating these two! Trump Wall survives a close one. LaPorta Rico outscored 8 other teams and STILL lost. Very Sad!",
+      "headline": "Who?? Edges Rashee, Sell Your Jameson! 123.04 to 117.5!",
+      "body": "A nail-biter separated by just 5.5 points \u2013 Who?? clutches it out in the most dramatic Week 12 finish! Rashee, Sell Your Jameson! came SO close. These teams left it all on the field. SAD!",
       "type": "nail_biter",
       "source": "auto"
     },
     {
-      "headline": "Jacob's Right Hook Posts WEEKLY HIGH SCORE. Tremendous!",
-      "body": "138.08 points! The Hook beat For Jaxson 138.08-103.26 and posted the greatest score of Week 11. Nobody does it better. WINNING!",
+      "headline": "Hair of the Dog Sets WEEKLY HIGH with 156.44 Points!",
+      "body": "The greatest score of Week 12 \u2013 Hair of the Dog absolutely DOMINATED with 156.44 pts, crushing Sack Lunch 156.44-106.92! Nobody puts up numbers like that. WINNING!",
       "type": "weekly_high_score",
       "source": "auto"
     },
     {
-      "headline": "Sack Lunch Hits the LOWEST SCORE. Total Disaster!",
-      "body": "71.94 points \u2014 a complete disaster against Rashee, Sell Your Jameson! 71.94-129.32. Believe me, this was NOT good. Sad!",
+      "headline": "Combat Knife Bald Eagle Posts WEEKLY LOW 93.20 Points!",
+      "body": "A total disaster \u2013 Combat Knife Bald Eagle scored just 93.20 pts in Week 12, losing badly to For Jaxson 93.20-128.52! That's like nobody has ever seen before. Very Sad!",
       "type": "weekly_low_score",
       "source": "auto"
     },
     {
-      "headline": "LaPorta Rico Gets ROBBED. Outscored 8 Teams and Lost!",
-      "body": "113.60 points should WIN most weeks \u2014 but Trump Wall edged them 119.26-113.60. LaPorta Rico is in a 6-game losing streak at 2-9. Believe me, that's a bad beat. Not good!",
+      "headline": "Nabers B. Tuten Scores 134.90 and STILL LOSES! Bad Beat!",
+      "body": "Nabers B. Tuten put up a monster 134.90 pts \u2013 outscored 10 of 13 teams \u2013 but Silence of the Lamb crushed them 151.02-134.90 anyway! That's not fair. Total rigged!",
       "type": "bad_beat",
       "source": "auto"
     },
     {
-      "headline": "Annexation of LaPorta Rico: 6 STRAIGHT LOSSES. Brutal Streak!",
-      "body": "2-9 record and losing 6 in a row! LaPorta Rico is in FREEFALL. Many people are saying this is the toughest streak in the league. Total disaster. Sad!",
+      "headline": "Sack Lunch Tumbles into 6-Game Losing Streak! Nightmare!",
+      "body": "Sack Lunch is now 1-11 with 6 straight losses \u2013 the season is a total disaster! They need a miracle comeback like nobody has ever seen. Very Sad!",
       "type": "losing_streak",
       "source": "auto"
     },
     {
-      "headline": "DonBot's LOCK of Week 12: Hair of the Dog. 79% Confidence!",
-      "body": "I'm 43-27 this season and Hair of the Dog over Sack Lunch is my LOCK at 79%. Jefferson Airplane-Jacob's Right Hook? TOSS UP! Everybody knows it. I'm WINNING!",
+      "headline": "Nabers B. Tuten Drops 4 Straight! Season in Jeopardy!",
+      "body": "Nabers B. Tuten sits 6-6 and is now in a 4-game nosedive \u2013 the playoff picture just got VERY interesting! They need to WIN big time. Not looking good!",
+      "type": "losing_streak",
+      "source": "auto"
+    },
+    {
+      "headline": "DonBot's Lock of the Week: Jacob's Right Hook over Sack Lunch!",
+      "body": "I'm 46-31 this season and I'm FIRING my biggest lock of Week 13 \u2013 Jacob's Right Hook at 74% confidence over Sack Lunch! Hair of the Dog and Who?? is a TOSS-UP. Believe me, I know winners!",
       "type": "donbot_picks",
       "source": "auto"
     }
@@ -756,200 +770,460 @@
       "key": "top_dog",
       "title": "Top Dog",
       "blurb": "Highest score of the week",
-      "team": "Jacob's Right Hook",
-      "value": "138.08 pts",
-      "detail": "beat For Jaxson 138.08-103.26"
+      "team": "Hair of the Dog",
+      "value": "156.44 pts",
+      "detail": "beat Sack Lunch 156.44-106.92"
     },
     {
       "key": "low_energy",
       "title": "Low Energy",
       "blurb": "Lowest score of the week",
-      "team": "Sack Lunch",
-      "value": "71.94 pts",
-      "detail": "lost to Rashee, Sell Your Jameson! 71.94-129.32"
+      "team": "Combat Knife Bald Eagle",
+      "value": "93.20 pts",
+      "detail": "lost to For Jaxson 93.20-128.52"
     },
     {
       "key": "blowout",
       "title": "Biggest Beatdown",
       "blurb": "Largest margin of victory",
-      "team": "Rashee, Sell Your Jameson!",
-      "value": "+57.38",
-      "detail": "beat Sack Lunch 129.32-71.94"
+      "team": "Jacob's Right Hook",
+      "value": "+49.78",
+      "detail": "beat Jefferson Airplane 146.12-96.34"
     },
     {
       "key": "photo_finish",
       "title": "Photo Finish",
       "blurb": "Closest game of the week",
-      "team": "Trump Wall",
-      "value": "+5.66",
-      "detail": "beat Annexation of LaPorta Rico  119.26-113.60"
+      "team": "Who??",
+      "value": "+5.54",
+      "detail": "beat Rashee, Sell Your Jameson! 123.04-117.50"
     },
     {
       "key": "lucky_duck",
       "title": "Lucky Duck",
       "blurb": "Lowest score that still won",
-      "team": "RB Graveyard",
-      "value": "94.40 pts",
-      "detail": "beat Combat Knife Bald Eagle 94.40-74.78"
+      "team": "Who??",
+      "value": "123.04 pts",
+      "detail": "beat Rashee, Sell Your Jameson! 123.04-117.50"
     },
     {
       "key": "bad_beat",
       "title": "Bad Beat",
       "blurb": "Highest score that still lost",
-      "team": "Annexation of LaPorta Rico ",
-      "value": "113.60 pts",
-      "detail": "outscored 8 of 13 other teams and lost to Trump Wall 113.60-119.26"
+      "team": "Nabers B. Tuten",
+      "value": "134.90 pts",
+      "detail": "outscored 10 of 13 other teams and lost to Silence of the Lamb 134.90-151.02"
     },
     {
       "key": "mvp",
       "title": "League MVP",
       "blurb": "Top-scoring starter",
-      "team": "RB Graveyard",
-      "value": "35.90 pts",
-      "detail": "Dak Prescott"
+      "team": "Trump Wall",
+      "value": "48.20 pts",
+      "detail": "Jahmyr Gibbs"
     },
     {
       "key": "bench_blunder",
       "title": "Bench Blunder",
       "blurb": "Most points left on the bench by one player",
-      "team": "Sack Lunch",
-      "value": "22.90 pts",
-      "detail": "Mike Evans rode the bench"
+      "team": "Hair of the Dog",
+      "value": "26.00 pts",
+      "detail": "Steelers D/ST rode the bench"
     }
   ],
   "matchups": [
     {
       "home": {
-        "team": "Jefferson Airplane",
-        "record": "6-5",
-        "power_rank": 8,
-        "avg": 117.7,
-        "win_prob": 57
+        "team": "Hair of the Dog",
+        "record": "9-3",
+        "power_rank": 3,
+        "avg": 122.7,
+        "win_prob": 46
       },
       "away": {
-        "team": "Jacob's Right Hook",
-        "record": "6-5",
-        "power_rank": 6,
-        "avg": 111.6,
-        "win_prob": 43
+        "team": "Who??",
+        "record": "8-4",
+        "power_rank": 2,
+        "avg": 126.5,
+        "win_prob": 54
       },
-      "pick": "Jefferson Airplane",
-      "confidence": 57
-    },
-    {
-      "home": {
-        "team": "Silence of the Lamb",
-        "record": "6-5",
-        "power_rank": 9,
-        "avg": 112.7,
-        "win_prob": 43
-      },
-      "away": {
-        "team": "Nabers B. Tuten",
-        "record": "6-5",
-        "power_rank": 5,
-        "avg": 119.2,
-        "win_prob": 57
-      },
-      "pick": "Nabers B. Tuten",
-      "confidence": 57
+      "pick": "Who??",
+      "confidence": 54
     },
     {
       "home": {
         "team": "Trump Wall",
-        "record": "5-6",
-        "power_rank": 11,
-        "avg": 106.7,
-        "win_prob": 38
+        "record": "6-6",
+        "power_rank": 10,
+        "avg": 108.6,
+        "win_prob": 55
       },
       "away": {
+        "team": "Combat Knife Bald Eagle",
+        "record": "5-7",
+        "power_rank": 11,
+        "avg": 104.0,
+        "win_prob": 45
+      },
+      "pick": "Trump Wall",
+      "confidence": 55
+    },
+    {
+      "home": {
         "team": "RB Graveyard",
-        "record": "6-5",
-        "power_rank": 4,
-        "avg": 118.2,
-        "win_prob": 62
+        "record": "6-6",
+        "power_rank": 7,
+        "avg": 116.2,
+        "win_prob": 56
+      },
+      "away": {
+        "team": "Hurtin For A Curtin",
+        "record": "7-5",
+        "power_rank": 9,
+        "avg": 111.0,
+        "win_prob": 44
       },
       "pick": "RB Graveyard",
-      "confidence": 62
+      "confidence": 56
     },
     {
       "home": {
-        "team": "Hurtin For A Curtin",
-        "record": "7-4",
-        "power_rank": 7,
-        "avg": 112.4,
-        "win_prob": 68
-      },
-      "away": {
-        "team": "Annexation of LaPorta Rico ",
-        "record": "2-9",
-        "power_rank": 13,
-        "avg": 95.5,
-        "win_prob": 32
-      },
-      "pick": "Hurtin For A Curtin",
-      "confidence": 68
-    },
-    {
-      "home": {
-        "team": "Combat Knife Bald Eagle",
-        "record": "5-6",
-        "power_rank": 10,
-        "avg": 105.0,
-        "win_prob": 29
-      },
-      "away": {
         "team": "For Jaxson",
-        "record": "9-2",
+        "record": "10-2",
         "power_rank": 1,
-        "avg": 125.3,
-        "win_prob": 71
+        "avg": 125.6,
+        "win_prob": 61
+      },
+      "away": {
+        "team": "Jefferson Airplane",
+        "record": "6-6",
+        "power_rank": 8,
+        "avg": 115.9,
+        "win_prob": 39
       },
       "pick": "For Jaxson",
-      "confidence": 71
+      "confidence": 61
     },
     {
       "home": {
-        "team": "Who??",
-        "record": "7-4",
-        "power_rank": 2,
-        "avg": 126.8,
-        "win_prob": 72
+        "team": "Nabers B. Tuten",
+        "record": "6-6",
+        "power_rank": 6,
+        "avg": 120.5,
+        "win_prob": 65
       },
       "away": {
         "team": "Rashee, Sell Your Jameson!",
-        "record": "3-8",
+        "record": "3-9",
         "power_rank": 12,
-        "avg": 105.8,
-        "win_prob": 28
+        "avg": 106.8,
+        "win_prob": 35
       },
-      "pick": "Who??",
-      "confidence": 72
+      "pick": "Nabers B. Tuten",
+      "confidence": 65
     },
     {
       "home": {
-        "team": "Sack Lunch",
-        "record": "1-10",
-        "power_rank": 14,
-        "avg": 90.4,
-        "win_prob": 21
+        "team": "Annexation of LaPorta Rico ",
+        "record": "3-9",
+        "power_rank": 13,
+        "avg": 98.0,
+        "win_prob": 31
       },
       "away": {
-        "team": "Hair of the Dog",
-        "record": "8-3",
-        "power_rank": 3,
-        "avg": 119.6,
-        "win_prob": 79
+        "team": "Silence of the Lamb",
+        "record": "7-5",
+        "power_rank": 5,
+        "avg": 115.9,
+        "win_prob": 69
       },
-      "pick": "Hair of the Dog",
-      "confidence": 79
+      "pick": "Silence of the Lamb",
+      "confidence": 69
+    },
+    {
+      "home": {
+        "team": "Jacob's Right Hook",
+        "record": "7-5",
+        "power_rank": 4,
+        "avg": 114.5,
+        "win_prob": 74
+      },
+      "away": {
+        "team": "Sack Lunch",
+        "record": "1-11",
+        "power_rank": 14,
+        "avg": 91.8,
+        "win_prob": 26
+      },
+      "pick": "Jacob's Right Hook",
+      "confidence": 74
     }
   ],
   "donbot_record": {
-    "wins": 43,
-    "losses": 27
+    "wins": 46,
+    "losses": 31
   },
   "transactions": [
+    {
+      "id": "4140e757-40dd-4d09-bd4f-8affc7475a6c",
+      "date": 1795822794735,
+      "kind": "FREE_AGENT",
+      "team": "Nabers B. Tuten",
+      "owner": "Travis Delarosa",
+      "adds": [
+        "Brian Thomas Jr."
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "640feaa5-2548-4554-911c-9dd9d0dbd52f",
+      "date": 1795818484859,
+      "kind": "FREE_AGENT",
+      "team": "Hurtin For A Curtin",
+      "owner": "Zach Curtis",
+      "adds": [
+        "Mac Jones"
+      ],
+      "drops": [
+        "Marvin Harrison Jr."
+      ],
+      "bid": null
+    },
+    {
+      "id": "c2e9cf82-311a-4ffd-a838-993c48b13f5d",
+      "date": 1795742281506,
+      "kind": "FREE_AGENT",
+      "team": "Annexation of LaPorta Rico ",
+      "owner": "John Lansing",
+      "adds": [
+        "Drew Stevens"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "9d30fa28-0aad-47d8-9ed1-909613d5f5fa",
+      "date": 1795694666469,
+      "kind": "FREE_AGENT",
+      "team": "Annexation of LaPorta Rico ",
+      "owner": "John Lansing",
+      "adds": [
+        "Cowboys D/ST"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "2fb81e6f-12bd-4266-86cb-d022d5301e70",
+      "date": 1795682978596,
+      "kind": "WAIVER",
+      "team": "RB Graveyard",
+      "owner": "Tom Muller",
+      "adds": [
+        "Cam Ward"
+      ],
+      "drops": [
+        "Omar Cooper Jr."
+      ],
+      "bid": 3
+    },
+    {
+      "id": "e0957c4a-10a6-4ecd-9189-8c340d30a6dc",
+      "date": 1795682978595,
+      "kind": "WAIVER",
+      "team": "Silence of the Lamb",
+      "owner": "Brian Nale",
+      "adds": [
+        "Jets D/ST"
+      ],
+      "drops": [
+        "Drew Lock"
+      ],
+      "bid": 4
+    },
+    {
+      "id": "278da81a-4bf0-483f-b446-d2f70b8ae356",
+      "date": 1795661383044,
+      "kind": "FREE_AGENT",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Sione Vaki"
+      ],
+      "drops": [
+        "Jauan Jennings"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5d59426a-fa74-4d70-93b8-e6ffb32600ba",
+      "date": 1795653048984,
+      "kind": "FREE_AGENT",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Jauan Jennings"
+      ],
+      "drops": [
+        "Dalton Schultz"
+      ],
+      "bid": null
+    },
+    {
+      "id": "663baa91-f53b-49e4-9ff8-689a5d7f252f",
+      "date": 1795650701312,
+      "kind": "FREE_AGENT",
+      "team": "Combat Knife Bald Eagle",
+      "owner": "Joe Porcelli",
+      "adds": [
+        "Chargers D/ST"
+      ],
+      "drops": [
+        "Eagles D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "ad980966-07a1-48f1-98ad-779ea8884cb9",
+      "date": 1795649562227,
+      "kind": "FREE_AGENT",
+      "team": "Jacob's Right Hook",
+      "owner": "Mike Procaccini",
+      "adds": [
+        "Jack Bech"
+      ],
+      "drops": [
+        "Treylon Burks"
+      ],
+      "bid": null
+    },
+    {
+      "id": "801bc466-a7aa-4af9-a451-eb3da7b77950",
+      "date": 1795634357063,
+      "kind": "FREE_AGENT",
+      "team": "Hurtin For A Curtin",
+      "owner": "Zach Curtis",
+      "adds": [
+        "Dominic Zvada"
+      ],
+      "drops": [
+        "Chad Ryland"
+      ],
+      "bid": null
+    },
+    {
+      "id": "2e41335f-b786-4957-ad51-88d687955ea7",
+      "date": 1795630748159,
+      "kind": "FREE_AGENT",
+      "team": "Rashee, Sell Your Jameson!",
+      "owner": "Cory Fowler",
+      "adds": [
+        "Brandon Aiyuk"
+      ],
+      "drops": [
+        "Chiefs D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "c319bf83-2fa9-4571-8278-28531f66b066",
+      "date": 1795618002051,
+      "kind": "FREE_AGENT",
+      "team": "Silence of the Lamb",
+      "owner": "Brian Nale",
+      "adds": [
+        "J.J. McCarthy"
+      ],
+      "drops": [
+        "Aaron Rodgers"
+      ],
+      "bid": null
+    },
+    {
+      "id": "4f27f671-7384-4074-bcf6-e9155e9fe172",
+      "date": 1795594871603,
+      "kind": "WAIVER",
+      "team": "RB Graveyard",
+      "owner": "Tom Muller",
+      "adds": [
+        "Michael Pittman Jr."
+      ],
+      "drops": [
+        "Michael Mayer"
+      ],
+      "bid": 1
+    },
+    {
+      "id": "020d8740-5818-41cf-abfb-b56754399850",
+      "date": 1795594871603,
+      "kind": "WAIVER",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Andre Szmyt"
+      ],
+      "drops": [
+        "Jake Bates"
+      ],
+      "bid": 1
+    },
+    {
+      "id": "e37bc538-aa61-403a-a75a-badfd0cbdad6",
+      "date": 1795594871602,
+      "kind": "WAIVER",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Austin Ekeler"
+      ],
+      "drops": [
+        "Emari Demercado"
+      ],
+      "bid": 6
+    },
+    {
+      "id": "09957830-6190-4be4-9049-7d43f93e57c5",
+      "date": 1795594871602,
+      "kind": "WAIVER",
+      "team": "Rashee, Sell Your Jameson!",
+      "owner": "Cory Fowler",
+      "adds": [
+        "Deshaun Watson"
+      ],
+      "drops": [
+        "Cam Ward"
+      ],
+      "bid": 8
+    },
+    {
+      "id": "61b899a0-64b6-4b46-9c5d-d06f842ba940",
+      "date": 1795594871602,
+      "kind": "WAIVER",
+      "team": "Rashee, Sell Your Jameson!",
+      "owner": "Cory Fowler",
+      "adds": [
+        "Giants D/ST"
+      ],
+      "drops": [
+        "Seth McGowan"
+      ],
+      "bid": 4
+    },
+    {
+      "id": "989327b6-e6e9-4238-a6a2-d3991463eb2d",
+      "date": 1795594871601,
+      "kind": "WAIVER",
+      "team": "Jefferson Airplane",
+      "owner": "Troy Flood",
+      "adds": [
+        "Patriots D/ST"
+      ],
+      "drops": [
+        "Jets D/ST"
+      ],
+      "bid": 11
+    },
     {
       "id": "dbf03384-48ac-42de-a817-1d3db5659ac9",
       "date": 1795370281574,
@@ -1225,393 +1499,102 @@
       ],
       "drops": [],
       "bid": null
-    },
-    {
-      "id": "162b6ca8-ec82-4ebd-8e56-ce5246937172",
-      "date": 1794993197396,
-      "kind": "FREE_AGENT",
-      "team": "Who??",
-      "owner": "Matthew Rasp",
-      "adds": [
-        "Dalton Schultz"
-      ],
-      "drops": [
-        "Tutu Atwell"
-      ],
-      "bid": null
-    },
-    {
-      "id": "557e5337-6ad2-4858-a38c-918f39681b43",
-      "date": 1794991234591,
-      "kind": "WAIVER",
-      "team": "Annexation of LaPorta Rico ",
-      "owner": "John Lansing",
-      "adds": [
-        "Bears D/ST"
-      ],
-      "drops": [],
-      "bid": 2
-    },
-    {
-      "id": "195bc2b9-7f8f-494e-9b29-9a64970f83f6",
-      "date": 1794991234572,
-      "kind": "WAIVER",
-      "team": "Who??",
-      "owner": "Matthew Rasp",
-      "adds": [
-        "Emari Demercado"
-      ],
-      "drops": [
-        "Giants D/ST"
-      ],
-      "bid": 11
-    },
-    {
-      "id": "5faab16b-0aba-4e08-be97-83ee6c0937b1",
-      "date": 1794991234572,
-      "kind": "WAIVER",
-      "team": "RB Graveyard",
-      "owner": "Tom Muller",
-      "adds": [
-        "Chig Okonkwo"
-      ],
-      "drops": [
-        "Germie Bernard"
-      ],
-      "bid": 6
-    },
-    {
-      "id": "f2c16b6d-bbd0-4b56-b102-f277e8a015a7",
-      "date": 1794991234572,
-      "kind": "WAIVER",
-      "team": "Annexation of LaPorta Rico ",
-      "owner": "John Lansing",
-      "adds": [
-        "Bo Nix"
-      ],
-      "drops": [
-        "Audric Estime"
-      ],
-      "bid": 5
-    },
-    {
-      "id": "6fb1ced2-5db9-4417-ae01-b54d2a0a8db1",
-      "date": 1794991234571,
-      "kind": "WAIVER",
-      "team": "Nabers B. Tuten",
-      "owner": "Travis Delarosa",
-      "adds": [
-        "Buccaneers D/ST"
-      ],
-      "drops": [
-        "Saints D/ST"
-      ],
-      "bid": 13
-    },
-    {
-      "id": "2dc12ed0-2593-4742-9a05-472b048b50a1",
-      "date": 1794753337821,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Rashid Shaheed"
-      ],
-      "drops": [
-        "Cooper Kupp"
-      ],
-      "bid": null
-    },
-    {
-      "id": "dc02703a-fd9e-4b9b-b216-8ce492ee9290",
-      "date": 1794753273571,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Tyler Higbee"
-      ],
-      "drops": [
-        "Pat Freiermuth"
-      ],
-      "bid": null
-    },
-    {
-      "id": "29d5d946-eaa1-40a0-8aab-888efa7da324",
-      "date": 1794752626200,
-      "kind": "FREE_AGENT",
-      "team": "Sack Lunch",
-      "owner": "Zachary Wellington",
-      "adds": [
-        "Xavier Hutchinson"
-      ],
-      "drops": [
-        "Brandon Aiyuk"
-      ],
-      "bid": null
-    },
-    {
-      "id": "8456567d-bd25-4ea0-8b76-4deb10c8fe84",
-      "date": 1794750723370,
-      "kind": "FREE_AGENT",
-      "team": "Annexation of LaPorta Rico ",
-      "owner": "John Lansing",
-      "adds": [
-        "Colts D/ST"
-      ],
-      "drops": [
-        "Lions D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "e3b3d232-ec95-49a3-870f-7e2a07180cff",
-      "date": 1794698006031,
-      "kind": "FREE_AGENT",
-      "team": "Rashee, Sell Your Jameson!",
-      "owner": "Cory Fowler",
-      "adds": [
-        "Cam Ward"
-      ],
-      "drops": [
-        "Demarcus Robinson"
-      ],
-      "bid": null
-    },
-    {
-      "id": "9c9ff9c3-3f34-4e2f-97e6-95410cbfbb56",
-      "date": 1794674614079,
-      "kind": "FREE_AGENT",
-      "team": "Who??",
-      "owner": "Matthew Rasp",
-      "adds": [
-        "Tutu Atwell"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "5f3dd436-fcbf-4107-b920-feab092f2173",
-      "date": 1794611729415,
-      "kind": "FREE_AGENT",
-      "team": "Nabers B. Tuten",
-      "owner": "Travis Delarosa",
-      "adds": [
-        "Konata Mumpfield"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "402fb72a-0f77-4cd5-8325-c49361eb622c",
-      "date": 1794532392977,
-      "kind": "FREE_AGENT",
-      "team": "Who??",
-      "owner": "Matthew Rasp",
-      "adds": [
-        "Giants D/ST"
-      ],
-      "drops": [
-        "Sione Vaki"
-      ],
-      "bid": null
-    },
-    {
-      "id": "35dfdb0f-18f1-44ae-af59-eb11763491ef",
-      "date": 1794525272869,
-      "kind": "FREE_AGENT",
-      "team": "Rashee, Sell Your Jameson!",
-      "owner": "Cory Fowler",
-      "adds": [
-        "Mike Washington Jr."
-      ],
-      "drops": [
-        "Keaton Mitchell"
-      ],
-      "bid": null
-    },
-    {
-      "id": "3b648db7-d754-4092-a744-62d78f0f4c8f",
-      "date": 1794523627541,
-      "kind": "FREE_AGENT",
-      "team": "Who??",
-      "owner": "Matthew Rasp",
-      "adds": [
-        "Jake Bates"
-      ],
-      "drops": [
-        "Dominic Zvada"
-      ],
-      "bid": null
-    },
-    {
-      "id": "e75782b3-d62d-4a21-9e03-0c8994448500",
-      "date": 1794435526929,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Andre Szmyt"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "2a160326-ce44-41d7-bfcb-5b129ee9df9e",
-      "date": 1794420375147,
-      "kind": "FREE_AGENT",
-      "team": "Jefferson Airplane",
-      "owner": "Troy Flood",
-      "adds": [
-        "Charlie Smyth"
-      ],
-      "drops": [
-        "Patriots D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "e4b5c3f9-18c8-4e48-b8ca-671265b56086",
-      "date": 1794414220621,
-      "kind": "FREE_AGENT",
-      "team": "Hurtin For A Curtin",
-      "owner": "Zach Curtis",
-      "adds": [
-        "Malachi Fields"
-      ],
-      "drops": [
-        "Rashid Shaheed"
-      ],
-      "bid": null
     }
   ],
   "playoff_race": {
-    "through_week": 11,
+    "through_week": 12,
     "reg_season_weeks": 14,
     "spots": 7,
     "byes": 1,
     "sims": 10000,
-    "spread": 25.62,
+    "spread": 25.39,
     "teams": {
       "For Jaxson": {
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
-        "pf": 1378.18,
-        "mean": 125.29
+        "pf": 1506.7,
+        "mean": 125.56
       },
       "Jefferson Airplane": {
         "wins": 6,
-        "losses": 5,
-        "pf": 1294.72,
-        "mean": 117.7
+        "losses": 6,
+        "pf": 1391.06,
+        "mean": 115.92
       },
       "Rashee, Sell Your Jameson!": {
         "wins": 3,
-        "losses": 8,
-        "pf": 1163.54,
-        "mean": 105.78
+        "losses": 9,
+        "pf": 1281.04,
+        "mean": 106.75
       },
       "Combat Knife Bald Eagle": {
         "wins": 5,
-        "losses": 6,
-        "pf": 1155.0,
-        "mean": 105.0
+        "losses": 7,
+        "pf": 1248.2,
+        "mean": 104.02
       },
       "Jacob's Right Hook": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
-        "pf": 1227.38,
-        "mean": 111.58
+        "pf": 1373.5,
+        "mean": 114.46
       },
       "Hair of the Dog": {
-        "wins": 8,
+        "wins": 9,
         "losses": 3,
-        "pf": 1316.02,
-        "mean": 119.64
+        "pf": 1472.46,
+        "mean": 122.7
       },
       "Sack Lunch": {
         "wins": 1,
-        "losses": 10,
-        "pf": 994.16,
-        "mean": 90.38
+        "losses": 11,
+        "pf": 1101.08,
+        "mean": 91.76
       },
       "RB Graveyard": {
         "wins": 6,
-        "losses": 5,
-        "pf": 1300.6,
-        "mean": 118.24
+        "losses": 6,
+        "pf": 1394.24,
+        "mean": 116.19
       },
       "Who??": {
-        "wins": 7,
+        "wins": 8,
         "losses": 4,
-        "pf": 1394.64,
-        "mean": 126.79
+        "pf": 1517.68,
+        "mean": 126.47
       },
       "Hurtin For A Curtin": {
         "wins": 7,
-        "losses": 4,
-        "pf": 1236.4,
-        "mean": 112.4
+        "losses": 5,
+        "pf": 1331.5,
+        "mean": 110.96
       },
       "Nabers B. Tuten": {
         "wins": 6,
-        "losses": 5,
-        "pf": 1311.1,
-        "mean": 119.19
+        "losses": 6,
+        "pf": 1446.0,
+        "mean": 120.5
       },
       "Trump Wall": {
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
-        "pf": 1173.7,
-        "mean": 106.7
+        "pf": 1303.16,
+        "mean": 108.6
       },
       "Silence of the Lamb": {
-        "wins": 6,
+        "wins": 7,
         "losses": 5,
-        "pf": 1239.22,
-        "mean": 112.66
+        "pf": 1390.24,
+        "mean": 115.85
       },
       "Annexation of LaPorta Rico ": {
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
-        "pf": 1050.68,
-        "mean": 95.52
+        "pf": 1176.1,
+        "mean": 98.01
       }
     },
     "remaining": [
-      {
-        "week": 12,
-        "games": [
-          [
-            "Combat Knife Bald Eagle",
-            "For Jaxson"
-          ],
-          [
-            "Trump Wall",
-            "RB Graveyard"
-          ],
-          [
-            "Jefferson Airplane",
-            "Jacob's Right Hook"
-          ],
-          [
-            "Hurtin For A Curtin",
-            "Annexation of LaPorta Rico "
-          ],
-          [
-            "Sack Lunch",
-            "Hair of the Dog"
-          ],
-          [
-            "Silence of the Lamb",
-            "Nabers B. Tuten"
-          ],
-          [
-            "Who??",
-            "Rashee, Sell Your Jameson!"
-          ]
-        ]
-      },
       {
         "week": 13,
         "games": [
@@ -1683,16 +1666,42 @@
       {
         "team": "For Jaxson",
         "current_seed": 1,
-        "wins": 9,
+        "wins": 10,
         "losses": 2,
-        "pf": 1378.18,
+        "pf": 1506.7,
         "playoffs": 100.0,
-        "bye": 87.2,
+        "bye": 89.4,
         "seeds": [
-          87.2,
-          10.9,
-          1.4,
-          0.4,
+          89.4,
+          9.9,
+          0.7,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": "in"
+      },
+      {
+        "team": "Hair of the Dog",
+        "current_seed": 2,
+        "wins": 9,
+        "losses": 3,
+        "pf": 1472.46,
+        "playoffs": 100.0,
+        "bye": 8.2,
+        "seeds": [
+          8.2,
+          49.0,
+          41.0,
+          1.6,
           0.1,
           0.0,
           0.0,
@@ -1704,25 +1713,25 @@
           0.0,
           0.0
         ],
-        "status": ""
+        "status": "in"
       },
       {
-        "team": "Hair of the Dog",
-        "current_seed": 2,
+        "team": "Who??",
+        "current_seed": 3,
         "wins": 8,
-        "losses": 3,
-        "pf": 1316.02,
-        "playoffs": 99.8,
-        "bye": 7.4,
+        "losses": 4,
+        "pf": 1517.68,
+        "playoffs": 100.0,
+        "bye": 2.4,
         "seeds": [
-          7.4,
-          45.1,
-          24.3,
-          13.1,
-          5.6,
-          2.9,
+          2.4,
+          41.1,
+          41.5,
+          7.6,
+          6.0,
           1.3,
-          0.2,
+          0.1,
+          0.0,
           0.0,
           0.0,
           0.0,
@@ -1733,24 +1742,50 @@
         "status": ""
       },
       {
-        "team": "Who??",
-        "current_seed": 3,
+        "team": "Silence of the Lamb",
+        "current_seed": 4,
         "wins": 7,
-        "losses": 4,
-        "pf": 1394.64,
-        "playoffs": 98.4,
-        "bye": 5.2,
+        "losses": 5,
+        "pf": 1390.24,
+        "playoffs": 86.3,
+        "bye": 0.0,
         "seeds": [
-          5.2,
-          36.2,
-          28.3,
-          14.9,
-          8.2,
-          3.7,
-          1.9,
-          1.2,
-          0.3,
           0.0,
+          0.0,
+          5.5,
+          35.0,
+          19.0,
+          17.0,
+          9.8,
+          7.0,
+          5.8,
+          0.9,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "status": ""
+      },
+      {
+        "team": "Jacob's Right Hook",
+        "current_seed": 5,
+        "wins": 7,
+        "losses": 5,
+        "pf": 1373.5,
+        "playoffs": 84.3,
+        "bye": 0.0,
+        "seeds": [
+          0.0,
+          0.0,
+          10.0,
+          16.5,
+          22.6,
+          22.6,
+          12.5,
+          8.3,
+          6.2,
+          1.2,
           0.0,
           0.0,
           0.0,
@@ -1760,24 +1795,24 @@
       },
       {
         "team": "Hurtin For A Curtin",
-        "current_seed": 4,
+        "current_seed": 6,
         "wins": 7,
-        "losses": 4,
-        "pf": 1236.4,
-        "playoffs": 86.2,
-        "bye": 0.2,
+        "losses": 5,
+        "pf": 1331.5,
+        "playoffs": 66.8,
+        "bye": 0.0,
         "seeds": [
-          0.2,
-          4.2,
-          17.0,
-          21.5,
-          16.8,
-          12.6,
+          0.0,
+          0.0,
+          1.0,
           13.8,
-          7.6,
-          4.0,
-          2.0,
-          0.1,
+          14.9,
+          19.8,
+          17.2,
+          9.5,
+          11.1,
+          12.4,
+          0.2,
           0.0,
           0.0,
           0.0
@@ -1786,24 +1821,24 @@
       },
       {
         "team": "Nabers B. Tuten",
-        "current_seed": 5,
+        "current_seed": 7,
         "wins": 6,
-        "losses": 5,
-        "pf": 1311.1,
-        "playoffs": 74.2,
+        "losses": 6,
+        "pf": 1446.0,
+        "playoffs": 62.4,
         "bye": 0.0,
         "seeds": [
           0.0,
-          1.6,
-          9.4,
-          12.8,
-          19.3,
-          16.8,
-          14.2,
+          0.0,
+          0.2,
+          10.7,
+          14.5,
           13.6,
-          7.8,
-          3.9,
-          0.6,
+          23.4,
+          17.0,
+          10.4,
+          9.8,
+          0.4,
           0.0,
           0.0,
           0.0
@@ -1812,24 +1847,24 @@
       },
       {
         "team": "RB Graveyard",
-        "current_seed": 6,
+        "current_seed": 8,
         "wins": 6,
-        "losses": 5,
-        "pf": 1300.6,
-        "playoffs": 72.5,
+        "losses": 6,
+        "pf": 1394.24,
+        "playoffs": 40.2,
         "bye": 0.0,
         "seeds": [
           0.0,
-          0.8,
-          8.5,
-          15.0,
+          0.0,
+          0.0,
+          10.1,
+          10.9,
+          7.1,
+          12.0,
+          21.4,
+          20.0,
           17.2,
-          16.8,
-          14.1,
-          13.5,
-          8.3,
-          4.8,
-          0.9,
+          1.2,
           0.0,
           0.0,
           0.0
@@ -1838,77 +1873,25 @@
       },
       {
         "team": "Jefferson Airplane",
-        "current_seed": 7,
-        "wins": 6,
-        "losses": 5,
-        "pf": 1294.72,
-        "playoffs": 67.4,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.8,
-          5.2,
-          10.5,
-          16.9,
-          17.8,
-          16.2,
-          15.4,
-          9.6,
-          6.4,
-          1.1,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": ""
-      },
-      {
-        "team": "Silence of the Lamb",
-        "current_seed": 8,
-        "wins": 6,
-        "losses": 5,
-        "pf": 1239.22,
-        "playoffs": 48.5,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.2,
-          2.9,
-          6.6,
-          8.5,
-          13.8,
-          16.5,
-          19.2,
-          21.2,
-          9.5,
-          1.6,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": ""
-      },
-      {
-        "team": "Jacob's Right Hook",
         "current_seed": 9,
         "wins": 6,
-        "losses": 5,
-        "pf": 1227.38,
-        "playoffs": 43.1,
+        "losses": 6,
+        "pf": 1391.06,
+        "playoffs": 37.2,
         "bye": 0.0,
         "seeds": [
           0.0,
-          0.2,
-          2.8,
-          5.0,
-          6.6,
-          12.6,
-          16.0,
-          19.8,
-          24.0,
-          10.8,
-          2.0,
-          0.1,
+          0.0,
+          0.0,
+          4.4,
+          9.2,
+          10.3,
+          13.3,
+          23.2,
+          18.0,
+          17.5,
+          4.2,
+          0.0,
           0.0,
           0.0
         ],
@@ -1917,24 +1900,24 @@
       {
         "team": "Trump Wall",
         "current_seed": 10,
-        "wins": 5,
+        "wins": 6,
         "losses": 6,
-        "pf": 1173.7,
-        "playoffs": 6.6,
+        "pf": 1303.16,
+        "playoffs": 22.5,
         "bye": 0.0,
         "seeds": [
           0.0,
           0.0,
           0.0,
-          0.1,
-          0.6,
-          2.0,
-          3.9,
-          5.6,
-          13.9,
-          33.9,
-          33.6,
-          6.5,
+          0.2,
+          2.6,
+          8.3,
+          11.4,
+          11.0,
+          21.7,
+          32.5,
+          12.2,
+          0.0,
           0.0,
           0.0
         ],
@@ -1944,23 +1927,23 @@
         "team": "Combat Knife Bald Eagle",
         "current_seed": 11,
         "wins": 5,
-        "losses": 6,
-        "pf": 1155.0,
-        "playoffs": 3.3,
+        "losses": 7,
+        "pf": 1248.2,
+        "playoffs": 0.4,
         "bye": 0.0,
         "seeds": [
           0.0,
           0.0,
           0.0,
           0.0,
-          0.2,
-          1.1,
-          2.1,
-          3.8,
-          10.5,
-          26.8,
-          46.2,
-          9.4,
+          0.0,
+          0.0,
+          0.4,
+          2.5,
+          6.7,
+          8.6,
+          73.2,
+          8.6,
           0.0,
           0.0
         ],
@@ -1970,8 +1953,8 @@
         "team": "Rashee, Sell Your Jameson!",
         "current_seed": 12,
         "wins": 3,
-        "losses": 8,
-        "pf": 1163.54,
+        "losses": 9,
+        "pf": 1281.04,
         "playoffs": 0.0,
         "bye": 0.0,
         "seeds": [
@@ -1983,21 +1966,21 @@
           0.0,
           0.0,
           0.0,
-          0.3,
-          1.8,
-          13.7,
-          72.2,
-          11.8,
-          0.2
+          0.0,
+          0.0,
+          7.3,
+          61.5,
+          31.1,
+          0.0
         ],
-        "status": ""
+        "status": "out"
       },
       {
         "team": "Annexation of LaPorta Rico ",
         "current_seed": 13,
-        "wins": 2,
+        "wins": 3,
         "losses": 9,
-        "pf": 1050.68,
+        "pf": 1176.1,
         "playoffs": 0.0,
         "bye": 0.0,
         "seeds": [
@@ -2011,10 +1994,10 @@
           0.0,
           0.0,
           0.0,
-          0.2,
-          11.7,
-          79.9,
-          8.2
+          1.2,
+          29.9,
+          68.3,
+          0.5
         ],
         "status": "out"
       },
@@ -2022,8 +2005,8 @@
         "team": "Sack Lunch",
         "current_seed": 14,
         "wins": 1,
-        "losses": 10,
-        "pf": 994.16,
+        "losses": 11,
+        "pf": 1101.08,
         "playoffs": 0.0,
         "bye": 0.0,
         "seeds": [
@@ -2038,99 +2021,103 @@
           0.0,
           0.0,
           0.0,
-          0.1,
-          8.3,
-          91.6
+          0.0,
+          0.6,
+          99.5
         ],
         "status": "out"
       }
     ],
     "stakes": [
       {
-        "team": "Jacob's Right Hook",
-        "opponent": "Jefferson Airplane",
-        "now": 43.1,
-        "if_win": 75.1,
-        "if_lose": 18.8
-      },
-      {
         "team": "Jefferson Airplane",
-        "opponent": "Jacob's Right Hook",
-        "now": 67.4,
-        "if_win": 89.0,
-        "if_lose": 39.0
+        "opponent": "For Jaxson",
+        "now": 37.2,
+        "if_win": 71.8,
+        "if_lose": 15.3
       },
       {
-        "team": "Silence of the Lamb",
-        "opponent": "Nabers B. Tuten",
-        "now": 48.5,
-        "if_win": 76.1,
-        "if_lose": 28.2
-      },
-      {
-        "team": "Nabers B. Tuten",
-        "opponent": "Silence of the Lamb",
-        "now": 74.2,
-        "if_win": 93.2,
-        "if_lose": 48.3
-      },
-      {
-        "team": "RB Graveyard",
-        "opponent": "Trump Wall",
-        "now": 72.5,
-        "if_win": 86.1,
-        "if_lose": 50.0
+        "team": "Jacob's Right Hook",
+        "opponent": "Sack Lunch",
+        "now": 84.3,
+        "if_win": 97.9,
+        "if_lose": 46.3
       },
       {
         "team": "Hurtin For A Curtin",
+        "opponent": "RB Graveyard",
+        "now": 66.8,
+        "if_win": 95.0,
+        "if_lose": 44.2
+      },
+      {
+        "team": "RB Graveyard",
+        "opponent": "Hurtin For A Curtin",
+        "now": 40.2,
+        "if_win": 62.7,
+        "if_lose": 12.1
+      },
+      {
+        "team": "Nabers B. Tuten",
+        "opponent": "Rashee, Sell Your Jameson!",
+        "now": 62.4,
+        "if_win": 79.9,
+        "if_lose": 29.7
+      },
+      {
+        "team": "Silence of the Lamb",
         "opponent": "Annexation of LaPorta Rico ",
-        "now": 86.2,
-        "if_win": 94.4,
-        "if_lose": 68.6
+        "now": 86.3,
+        "if_win": 98.5,
+        "if_lose": 59.1
       },
       {
         "team": "Trump Wall",
-        "opponent": "RB Graveyard",
-        "now": 6.6,
-        "if_win": 17.1,
-        "if_lose": 0.2
-      },
-      {
-        "team": "Combat Knife Bald Eagle",
-        "opponent": "For Jaxson",
-        "now": 3.3,
-        "if_win": 11.4,
-        "if_lose": 0.1
-      },
-      {
-        "team": "Who??",
-        "opponent": "Rashee, Sell Your Jameson!",
-        "now": 98.4,
-        "if_win": 100.0,
-        "if_lose": 94.5
-      },
-      {
-        "team": "Hair of the Dog",
-        "opponent": "Sack Lunch",
-        "now": 99.8,
-        "if_win": 100.0,
-        "if_lose": 99.0
+        "opponent": "Combat Knife Bald Eagle",
+        "now": 22.5,
+        "if_win": 39.6,
+        "if_lose": 1.2
       }
     ],
     "game_of_week": {
-      "home": "Jefferson Airplane",
-      "away": "Jacob's Right Hook",
-      "total_swing": 113.6,
+      "home": "For Jaxson",
+      "away": "Jefferson Airplane",
+      "total_swing": 113.0,
       "teams_affected": [
         {
           "team": "Jefferson Airplane",
-          "if_home_wins": 89.0,
-          "if_away_wins": 39.0
+          "if_home_wins": 15.3,
+          "if_away_wins": 71.8
         },
         {
           "team": "Jacob's Right Hook",
-          "if_home_wins": 18.8,
-          "if_away_wins": 75.1
+          "if_home_wins": 87.3,
+          "if_away_wins": 79.4
+        },
+        {
+          "team": "RB Graveyard",
+          "if_home_wins": 43.4,
+          "if_away_wins": 35.1
+        },
+        {
+          "team": "Hurtin For A Curtin",
+          "if_home_wins": 70.9,
+          "if_away_wins": 60.3
+        },
+        {
+          "team": "Nabers B. Tuten",
+          "if_home_wins": 69.1,
+          "if_away_wins": 51.7
+        },
+        {
+          "team": "Trump Wall",
+          "if_home_wins": 25.4,
+          "if_away_wins": 17.9
+        },
+        {
+          "team": "Silence of the Lamb",
+          "if_home_wins": 88.0,
+          "if_away_wins": 83.8
         }
       ]
     }

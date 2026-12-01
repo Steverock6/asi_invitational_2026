@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-24T20:57:34.204061+00:00",
+  "generated": "2026-12-01T12:03:28.675604+00:00",
   "seasons": [
     2016,
     2017,
@@ -299,22 +299,22 @@
         {
           "rank": 2,
           "owner": "Bill Justis",
-          "value": 79.0
-        },
-        {
-          "rank": 3,
-          "owner": "Joe Porcelli",
-          "value": 78.0
+          "value": 80.0
         },
         {
           "rank": 3,
           "owner": "Mike Procaccini",
+          "value": 79.0
+        },
+        {
+          "rank": 4,
+          "owner": "Joe Porcelli",
           "value": 78.0
         },
         {
-          "rank": 5,
+          "rank": 4,
           "owner": "Steve Rock",
-          "value": 77.0
+          "value": 78.0
         }
       ]
     },
@@ -326,27 +326,27 @@
         {
           "rank": 1,
           "owner": "Steve Rock",
-          "value": 17699.54
+          "value": 17855.98
         },
         {
           "rank": 2,
           "owner": "Bill Justis",
-          "value": 17567.22
+          "value": 17695.74
         },
         {
           "rank": 3,
-          "owner": "Zach Curtis",
-          "value": 17308.06
+          "owner": "Mike Procaccini",
+          "value": 17436.38
         },
         {
           "rank": 4,
-          "owner": "Mike Procaccini",
-          "value": 17290.26
+          "owner": "Zach Curtis",
+          "value": 17403.16
         },
         {
           "rank": 5,
           "owner": "Matthew Rasp",
-          "value": 17095.52
+          "value": 17218.56
         }
       ]
     },
@@ -471,26 +471,26 @@
         {
           "rank": 1,
           "owner": "Joe Porcelli",
-          "value": 434,
-          "team": "433 pickups + 1 trades"
+          "value": 435,
+          "team": "434 pickups + 1 trades"
         },
         {
           "rank": 2,
           "owner": "Cory Fowler",
-          "value": 385,
-          "team": "384 pickups + 1 trades"
+          "value": 388,
+          "team": "387 pickups + 1 trades"
         },
         {
           "rank": 3,
           "owner": "Matthew Rasp",
-          "value": 311,
-          "team": "311 pickups + 0 trades"
+          "value": 315,
+          "team": "315 pickups + 0 trades"
         },
         {
           "rank": 4,
           "owner": "Tom Muller",
-          "value": 286,
-          "team": "286 pickups + 0 trades"
+          "value": 288,
+          "team": "288 pickups + 0 trades"
         },
         {
           "rank": 5,
@@ -509,8 +509,8 @@
         {
           "rank": 1,
           "owner": "Dalton Schultz",
-          "value": 28,
-          "team": "18 adds, 10 drops"
+          "value": 29,
+          "team": "18 adds, 11 drops"
         },
         {
           "rank": 2,
@@ -590,7 +590,7 @@
         {
           "rank": 1,
           "owner": "Cory Fowler",
-          "value": 757.0,
+          "value": 769.0,
           "team": "8 seasons"
         },
         {
@@ -640,19 +640,19 @@
         {
           "rank": 3,
           "owner": "Tom Muller",
-          "value": 552.0,
+          "value": 556.0,
           "team": "8 seasons"
         },
         {
           "rank": 4,
-          "owner": "Troy Flood",
-          "value": 567.0,
+          "owner": "Zach Curtis",
+          "value": 576.0,
           "team": "8 seasons"
         },
         {
           "rank": 5,
-          "owner": "Zach Curtis",
-          "value": 576.0,
+          "owner": "Troy Flood",
+          "value": 578.0,
           "team": "8 seasons"
         }
       ]
