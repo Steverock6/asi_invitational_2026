@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:22:46.167320+00:00",
+  "generated": "2026-12-03T00:31:32.095482+00:00",
   "seasons": [
     2016,
     2017,
@@ -471,32 +471,32 @@
         {
           "rank": 1,
           "owner": "Joe Porcelli",
-          "value": 435,
-          "team": "434 pickups + 1 trades"
+          "value": 436,
+          "team": "435 pickups + 1 trades"
         },
         {
           "rank": 2,
           "owner": "Cory Fowler",
-          "value": 388,
-          "team": "387 pickups + 1 trades"
+          "value": 391,
+          "team": "390 pickups + 1 trades"
         },
         {
           "rank": 3,
           "owner": "Matthew Rasp",
-          "value": 315,
-          "team": "315 pickups + 0 trades"
+          "value": 316,
+          "team": "316 pickups + 0 trades"
         },
         {
           "rank": 4,
           "owner": "Tom Muller",
-          "value": 288,
-          "team": "288 pickups + 0 trades"
+          "value": 289,
+          "team": "289 pickups + 0 trades"
         },
         {
           "rank": 5,
           "owner": "Steve Rock",
-          "value": 232,
-          "team": "229 pickups + 3 trades"
+          "value": 234,
+          "team": "231 pickups + 3 trades"
         }
       ]
     },
@@ -590,7 +590,7 @@
         {
           "rank": 1,
           "owner": "Cory Fowler",
-          "value": 769.0,
+          "value": 785.0,
           "team": "8 seasons"
         },
         {
@@ -614,7 +614,7 @@
         {
           "rank": 5,
           "owner": "Joe Porcelli",
-          "value": 719.0,
+          "value": 720.0,
           "team": "8 seasons"
         }
       ]
@@ -640,7 +640,7 @@
         {
           "rank": 3,
           "owner": "Tom Muller",
-          "value": 556.0,
+          "value": 561.0,
           "team": "8 seasons"
         },
         {
@@ -652,7 +652,7 @@
         {
           "rank": 5,
           "owner": "Troy Flood",
-          "value": 578.0,
+          "value": 594.0,
           "team": "8 seasons"
         }
       ]

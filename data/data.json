@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:21:47.043953+00:00",
+  "generated_at": "2026-12-03T00:30:43.298524+00:00",
   "league_name": "The Adam Szachara Invitational",
   "current_week": 13,
   "last_completed_week": 12,
@@ -100,7 +100,7 @@
       "points_against": 1294.1,
       "streak": "W2",
       "luck": 1.2,
-      "faab_left": 58
+      "faab_left": 37
     },
     {
       "rank": 3,
@@ -112,7 +112,7 @@
       "points_against": 1327.5,
       "streak": "W1",
       "luck": -0.5,
-      "faab_left": 65
+      "faab_left": 49
     },
     {
       "rank": 4,
@@ -124,7 +124,7 @@
       "points_against": 1228.9,
       "streak": "W4",
       "luck": 1.0,
-      "faab_left": 92
+      "faab_left": 86
     },
     {
       "rank": 5,
@@ -172,7 +172,7 @@
       "points_against": 1402.1,
       "streak": "L1",
       "luck": -0.2,
-      "faab_left": 40
+      "faab_left": 35
     },
     {
       "rank": 9,
@@ -184,7 +184,7 @@
       "points_against": 1383.5,
       "streak": "L2",
       "luck": -0.1,
-      "faab_left": 46
+      "faab_left": 30
     },
     {
       "rank": 10,
@@ -208,7 +208,7 @@
       "points_against": 1327.8,
       "streak": "L2",
       "luck": 0.2,
-      "faab_left": 54
+      "faab_left": 53
     },
     {
       "rank": 12,
@@ -220,7 +220,7 @@
       "points_against": 1364.2,
       "streak": "L1",
       "luck": -2.1,
-      "faab_left": 21
+      "faab_left": 5
     },
     {
       "rank": 13,
@@ -232,7 +232,7 @@
       "points_against": 1378.4,
       "streak": "W1",
       "luck": -1.2,
-      "faab_left": 5
+      "faab_left": 1
     },
     {
       "rank": 14,
@@ -699,68 +699,68 @@
   ],
   "news": [
     {
-      "headline": "WEEK 13 SHOWDOWN: Jefferson Airplane at For Jaxson. HUGE PLAYOFF IMPLICATIONS!",
-      "body": "Jefferson Airplane DOWN to 15% if they LOSE at home\u2014but WIN and they jump to 72%! Believe me, everybody's watching. For Jaxson needs this W. Many people are saying this is the biggest game of the stretch. Not a drill!",
+      "headline": "Jefferson Airplane at For Jaxson: PLAYOFF LIFE OR DEATH!",
+      "body": "If Airplane wins, they jump to 72% playoff odds. If For Jaxson wins at home, Airplane drops to 15% - TOTAL DISASTER for them! Believe me, this is the biggest game of Week 13. Everybody knows it!",
       "type": "playoff_stakes",
       "source": "auto"
     },
     {
-      "headline": "Annexation of LaPorta Rico SHOCKS the World! Upset Special!",
-      "body": "The 13th-ranked team just took down Hurtin For A Curtin, ranked 9th. Nobody saw it coming! Low Energy gets a TREMENDOUS confidence boost. Upset City, baby!",
+      "headline": "Annexation of LaPorta Rico SHOCKS Hurtin For A Curtin!",
+      "body": "The 13th-ranked team just beat the 9th-ranked team in a TREMENDOUS upset! Many people are saying this was the greatest David vs. Goliath moment of the season. Not good for Low Energy Curtin!",
       "type": "upset",
       "source": "auto"
     },
     {
       "headline": "Jacob's Right Hook DESTROYS Jefferson Airplane. Total Massacre!",
-      "body": "146.12 to 96.34\u2014a 49.8 point ANNIHILATION! Jefferson Airplane got absolutely demolished. Jacob's Right Hook is TREMENDOUS right now. WINNING!",
+      "body": "146.12 to 96.34 - a 49.8 point beatdown like nobody has ever seen! Right Hook is WINNING big league. Jefferson Airplane got absolutely demolished!",
       "type": "blowout",
       "source": "auto"
     },
     {
-      "headline": "Hair of the Dog OBLITERATES Sack Lunch. No Contest!",
-      "body": "156.44 points\u2014the GREATEST score of the week! Hair of the Dog beats Sack Lunch 156.44 to 106.92 in a 49.5-point blowout. Total Domination!",
+      "headline": "Hair of the Dog OBLITERATES Sack Lunch. Tremendous!",
+      "body": "156.44 points - the GREATEST score of Week 12! Sack Lunch got crushed 156.44-106.92. Many people are saying this was the most dominant performance. Big league!",
       "type": "blowout",
       "source": "auto"
     },
     {
-      "headline": "Who?? EDGES Rashee, Sell Your Jameson! In Thriller!",
-      "body": "123.04 to 117.5\u2014only 5.5 points separates them! One of the CLOSEST games you'll ever see. Who?? pulls off a TREMENDOUS nail-biter. Big league!",
+      "headline": "Who?? Barely Escapes Rashee in NAIL-BITER!",
+      "body": "123.04 to 117.5 - only 5.5 points separated these two teams! That was close, folks. Who?? survives by the skin of their teeth. Incredible!",
       "type": "nail_biter",
       "source": "auto"
     },
     {
-      "headline": "Hair of the Dog Puts Up HISTORIC 156.44 Points. Week 12 Champion!",
-      "body": "The Greatest Score of the Week! Hair of the Dog 156.44, Sack Lunch 106.92. Nobody does it better. TREMENDOUS performance, believe me!",
+      "headline": "Hair of the Dog Puts Up TREMENDOUS 156.44 Points!",
+      "body": "The GREATEST score of the week! Beat Sack Lunch 156.44-106.92 in total domination. Nobody does it better than Hair of the Dog. Winning!",
       "type": "weekly_high_score",
       "source": "auto"
     },
     {
-      "headline": "Combat Knife Bald Eagle Collapses With 93.20 Points. Total Disaster!",
-      "body": "The lowest score of Week 12! Combat Knife Bald Eagle puts up just 93.20 and loses to For Jaxson 128.52-93.20. Very bad! Sad!",
+      "headline": "Combat Knife Bald Eagle Scores Pathetic 93.20 Points!",
+      "body": "The LOWEST score of Week 12 - a total disaster! Lost to For Jaxson 93.20-128.52. Many people are saying this was sad. Very sad!",
       "type": "weekly_low_score",
       "source": "auto"
     },
     {
-      "headline": "Nabers B. Tuten Scores 134.90 and STILL LOSES! Total Injustice!",
-      "body": "Outscored 10 of 13 other teams but falls to Silence of the Lamb 151.02-134.90. A Bad Beat like nobody has ever seen! Unfair!",
+      "headline": "Nabers B. Tuten Puts Up 134.90 and STILL LOSES!",
+      "body": "Outscored 10 of 13 other teams but got beaten by Silence of the Lamb 134.90-151.02! This is unfair - like nobody has ever seen before. Fake news says this doesn't happen!",
       "type": "bad_beat",
       "source": "auto"
     },
     {
-      "headline": "Sack Lunch In TOTAL FREEFALL. Six Straight Losses! Disaster!",
-      "body": "Now 1-11 with a 6-game losing streak. Sack Lunch is in Free Fall! This is a Total Meltdown. Very Sad!",
+      "headline": "Sack Lunch's Losing Streak REACHES 6 GAMES! Total Joke!",
+      "body": "Now 1-11 and absolutely imploding! Many people are saying this season is over. Believe me, it's not looking good. Sad!",
       "type": "losing_streak",
       "source": "auto"
     },
     {
-      "headline": "Nabers B. Tuten Losing FOUR STRAIGHT. Season Slipping Away!",
-      "body": "Now 6-6 with Four Consecutive Losses! Nabers B. Tuten is in Big Trouble heading into the final stretch. Not good!",
+      "headline": "Nabers B. Tuten Down to 6-6 with 4-Game LOSING STREAK!",
+      "body": "Back to .500 and falling fast! Four straight losses is a disaster for a team that should be winning big league. Everybody knows it. Not good!",
       "type": "losing_streak",
       "source": "auto"
     },
     {
-      "headline": "DonBot's Lock of the Week: Jacob's Right Hook over Sack Lunch!",
-      "body": "I'm 46-31 this season\u2014Tremendous record, folks! My Lock: Jacob's Right Hook over Sack Lunch at 74% confidence. That's the Deal of the Week. Hair of the Dog vs Who?? is a Total Toss-Up!",
+      "headline": "DonBot's RECORD is 46-31! Lock of the Week GUARANTEED!",
+      "body": "I'm picking Jacob's Right Hook over Sack Lunch at 74% confidence - that's TREMENDOUS! The Hair of the Dog vs. Who?? matchup is a total toss-up. Believe me, I'm winning big this week!",
       "type": "donbot_picks",
       "source": "auto"
     }
@@ -964,6 +964,206 @@
     "losses": 31
   },
   "transactions": [
+    {
+      "id": "66b7b7d4-dad0-4f50-af5f-80929570320b",
+      "date": 1796229926854,
+      "kind": "FREE_AGENT",
+      "team": "Jacob's Right Hook",
+      "owner": "Mike Procaccini",
+      "adds": [
+        "Cooper Kupp"
+      ],
+      "drops": [
+        "J.K. Dobbins"
+      ],
+      "bid": null
+    },
+    {
+      "id": "775a16cb-2301-4f96-9650-ef6813a74064",
+      "date": 1796225308214,
+      "kind": "FREE_AGENT",
+      "team": "Hair of the Dog",
+      "owner": "Steve Rock",
+      "adds": [
+        "Falcons D/ST"
+      ],
+      "drops": [
+        "Commanders D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "6a728d76-5b14-4d29-9cb2-8721e79c9eaa",
+      "date": 1796217953907,
+      "kind": "FREE_AGENT",
+      "team": "Jacob's Right Hook",
+      "owner": "Mike Procaccini",
+      "adds": [
+        "Anthony Richardson Sr."
+      ],
+      "drops": [
+        "Jack Bech"
+      ],
+      "bid": null
+    },
+    {
+      "id": "f7c5a77f-1d93-41ed-b5ae-08add970a027",
+      "date": 1796217632595,
+      "kind": "FREE_AGENT",
+      "team": "Jacob's Right Hook",
+      "owner": "Mike Procaccini",
+      "adds": [
+        "Bo Nix"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "3c219f35-0040-4356-8289-a69aa9f4b9f0",
+      "date": 1796215650958,
+      "kind": "FREE_AGENT",
+      "team": "Rashee, Sell Your Jameson!",
+      "owner": "Cory Fowler",
+      "adds": [
+        "Brandon McManus"
+      ],
+      "drops": [
+        "Brandon Aiyuk"
+      ],
+      "bid": null
+    },
+    {
+      "id": "284a5003-7bbc-4035-91a3-c536848ebafe",
+      "date": 1796202387627,
+      "kind": "WAIVER",
+      "team": "Silence of the Lamb",
+      "owner": "Brian Nale",
+      "adds": [
+        "Jake Bates"
+      ],
+      "drops": [
+        "Harrison Butker"
+      ],
+      "bid": 2
+    },
+    {
+      "id": "b000cb30-5ee1-4ed2-b15e-7bc70685893b",
+      "date": 1796202387627,
+      "kind": "WAIVER",
+      "team": "Silence of the Lamb",
+      "owner": "Brian Nale",
+      "adds": [
+        "Sam Darnold"
+      ],
+      "drops": [
+        "Jets D/ST"
+      ],
+      "bid": 4
+    },
+    {
+      "id": "94f0223b-c9e6-4b9e-9bd6-fe7c4bb706e0",
+      "date": 1796202387627,
+      "kind": "WAIVER",
+      "team": "Combat Knife Bald Eagle",
+      "owner": "Joe Porcelli",
+      "adds": [
+        "Greg Dulcich"
+      ],
+      "drops": [
+        "Corey Kiner"
+      ],
+      "bid": 1
+    },
+    {
+      "id": "d4260de0-cf43-4a5e-aaba-85e1d1c2d05b",
+      "date": 1796202387627,
+      "kind": "WAIVER",
+      "team": "Rashee, Sell Your Jameson!",
+      "owner": "Cory Fowler",
+      "adds": [
+        "Chiefs D/ST"
+      ],
+      "drops": [],
+      "bid": 3
+    },
+    {
+      "id": "7fc747bf-34fd-4ef8-9b92-e7254f076aa5",
+      "date": 1796202387626,
+      "kind": "WAIVER",
+      "team": "RB Graveyard",
+      "owner": "Tom Muller",
+      "adds": [
+        "Will Shipley"
+      ],
+      "drops": [],
+      "bid": 5
+    },
+    {
+      "id": "a9852150-fe90-4bbf-839e-6208ac3da544",
+      "date": 1796202387626,
+      "kind": "WAIVER",
+      "team": "Annexation of LaPorta Rico ",
+      "owner": "John Lansing",
+      "adds": [
+        "Joe Milton III"
+      ],
+      "drops": [],
+      "bid": 4
+    },
+    {
+      "id": "8966b96c-b449-466f-aae3-f849376da0d4",
+      "date": 1796202387626,
+      "kind": "WAIVER",
+      "team": "Rashee, Sell Your Jameson!",
+      "owner": "Cory Fowler",
+      "adds": [
+        "Malachi Fields"
+      ],
+      "drops": [
+        "Giants D/ST"
+      ],
+      "bid": 13
+    },
+    {
+      "id": "9c8c8d74-ec52-4229-86c2-34d351118596",
+      "date": 1796202387625,
+      "kind": "WAIVER",
+      "team": "Jefferson Airplane",
+      "owner": "Troy Flood",
+      "adds": [
+        "Eagles D/ST"
+      ],
+      "drops": [
+        "Tank Dell"
+      ],
+      "bid": 16
+    },
+    {
+      "id": "d01d92cc-064b-4c94-9f2d-f7984f819a10",
+      "date": 1796202387625,
+      "kind": "WAIVER",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Josh Cameron"
+      ],
+      "drops": [
+        "Sione Vaki"
+      ],
+      "bid": 16
+    },
+    {
+      "id": "99b26c29-3e5b-400a-8d0f-4950a13da0da",
+      "date": 1796202387625,
+      "kind": "WAIVER",
+      "team": "Hair of the Dog",
+      "owner": "Steve Rock",
+      "adds": [
+        "Sam Roush"
+      ],
+      "drops": [],
+      "bid": 21
+    },
     {
       "id": "4140e757-40dd-4d09-bd4f-8affc7475a6c",
       "date": 1795822794735,
@@ -1300,202 +1500,6 @@
       "owner": "Tom Muller",
       "adds": [
         "J.J. McCarthy"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "7df1be5b-e468-4aae-8073-87648a333fd2",
-      "date": 1795129914342,
-      "kind": "FREE_AGENT",
-      "team": "Trump Wall",
-      "owner": "Thomas Huesser",
-      "adds": [
-        "Panthers D/ST"
-      ],
-      "drops": [
-        "Falcons D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "2007b6e4-b0aa-4414-8c18-a405b6a33ce8",
-      "date": 1795075678756,
-      "kind": "WAIVER",
-      "team": "For Jaxson",
-      "owner": "Bill Justis",
-      "adds": [
-        "Browns D/ST"
-      ],
-      "drops": [
-        "J.J. McCarthy"
-      ],
-      "bid": 1
-    },
-    {
-      "id": "500b9650-bc39-4f19-8bac-06b0af9b9268",
-      "date": 1795052277973,
-      "kind": "FREE_AGENT",
-      "team": "Combat Knife Bald Eagle",
-      "owner": "Joe Porcelli",
-      "adds": [
-        "Ty Johnson"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "084b773a-78bb-43e6-b8a8-19ec3a96784b",
-      "date": 1795052239266,
-      "kind": "FREE_AGENT",
-      "team": "Combat Knife Bald Eagle",
-      "owner": "Joe Porcelli",
-      "adds": [
-        "Eagles D/ST"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "5a9cc475-1609-474e-a662-c98438860a4f",
-      "date": 1795052183568,
-      "kind": "FREE_AGENT",
-      "team": "Combat Knife Bald Eagle",
-      "owner": "Joe Porcelli",
-      "adds": [
-        "Fernando Mendoza"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "714615e9-335f-4c8d-b85f-287f2f1a3f8c",
-      "date": 1795027748138,
-      "kind": "FREE_AGENT",
-      "team": "Hair of the Dog",
-      "owner": "Steve Rock",
-      "adds": [
-        "Commanders D/ST"
-      ],
-      "drops": [
-        "Kaleb Johnson"
-      ],
-      "bid": null
-    },
-    {
-      "id": "7b86ddd2-c2c8-46b5-9c8d-6f0684b1304e",
-      "date": 1795023231553,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Pat Bryant"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "54733beb-7110-424e-964e-f58b9a08cff0",
-      "date": 1795023181977,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Treylon Burks"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "67144aba-7cd3-40ba-b945-c000577b8a46",
-      "date": 1795023166532,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Cairo Santos"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "13431aa3-18af-4e3e-953f-52a7621e5433",
-      "date": 1795012705107,
-      "kind": "FREE_AGENT",
-      "team": "Silence of the Lamb",
-      "owner": "Brian Nale",
-      "adds": [
-        "Lions D/ST"
-      ],
-      "drops": [
-        "Austin Ekeler"
-      ],
-      "bid": null
-    },
-    {
-      "id": "628b0cbd-997d-4534-b001-d72d8767cba0",
-      "date": 1795012617990,
-      "kind": "FREE_AGENT",
-      "team": "Silence of the Lamb",
-      "owner": "Brian Nale",
-      "adds": [
-        "Aaron Rodgers"
-      ],
-      "drops": [
-        "Wan'Dale Robinson"
-      ],
-      "bid": null
-    },
-    {
-      "id": "02e27f48-3c1d-478d-93ec-481b074de772",
-      "date": 1795009087501,
-      "kind": "FREE_AGENT",
-      "team": "Jefferson Airplane",
-      "owner": "Troy Flood",
-      "adds": [
-        "Elic Ayomanor"
-      ],
-      "drops": [
-        "Charlie Smyth"
-      ],
-      "bid": null
-    },
-    {
-      "id": "5157191d-b657-493a-a122-8a07fa1b7078",
-      "date": 1795009026681,
-      "kind": "FREE_AGENT",
-      "team": "Jefferson Airplane",
-      "owner": "Troy Flood",
-      "adds": [
-        "Jets D/ST"
-      ],
-      "drops": [
-        "Ravens D/ST"
-      ],
-      "bid": null
-    },
-    {
-      "id": "ad8e07be-44e2-4ed5-b156-9eaea8be41bf",
-      "date": 1795006156092,
-      "kind": "FREE_AGENT",
-      "team": "Hurtin For A Curtin",
-      "owner": "Zach Curtis",
-      "adds": [
-        "Pat Freiermuth"
-      ],
-      "drops": [
-        "Geno Smith"
-      ],
-      "bid": null
-    },
-    {
-      "id": "02b7f523-3631-48ae-9be5-65390a9e7f87",
-      "date": 1794998043070,
-      "kind": "FREE_AGENT",
-      "team": "Hair of the Dog",
-      "owner": "Steve Rock",
-      "adds": [
-        "Kaleb Johnson"
       ],
       "drops": [],
       "bid": null
