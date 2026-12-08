@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T00:31:32.095482+00:00",
+  "generated": "2026-12-08T12:48:28.615438+00:00",
   "seasons": [
     2016,
     2017,
@@ -302,9 +302,9 @@
           "value": 80.0
         },
         {
-          "rank": 3,
+          "rank": 2,
           "owner": "Mike Procaccini",
-          "value": 79.0
+          "value": 80.0
         },
         {
           "rank": 4,
@@ -326,27 +326,27 @@
         {
           "rank": 1,
           "owner": "Steve Rock",
-          "value": 17855.98
+          "value": 17958.8
         },
         {
           "rank": 2,
           "owner": "Bill Justis",
-          "value": 17695.74
+          "value": 17801.26
         },
         {
           "rank": 3,
           "owner": "Mike Procaccini",
-          "value": 17436.38
+          "value": 17570.4
         },
         {
           "rank": 4,
           "owner": "Zach Curtis",
-          "value": 17403.16
+          "value": 17507.38
         },
         {
           "rank": 5,
           "owner": "Matthew Rasp",
-          "value": 17218.56
+          "value": 17327.64
         }
       ]
     },
@@ -489,8 +489,8 @@
         {
           "rank": 4,
           "owner": "Tom Muller",
-          "value": 289,
-          "team": "289 pickups + 0 trades"
+          "value": 292,
+          "team": "292 pickups + 0 trades"
         },
         {
           "rank": 5,
@@ -515,11 +515,11 @@
         {
           "rank": 2,
           "owner": "Jason Myers",
-          "value": 26,
-          "team": "14 adds, 12 drops"
+          "value": 27,
+          "team": "15 adds, 12 drops"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "owner": "Robbie Gould",
           "value": 26,
           "team": "16 adds, 10 drops"
