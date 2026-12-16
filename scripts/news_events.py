@@ -8,23 +8,19 @@ here. That separation matters: the AI news generator downstream should
 only ever be given these facts and never asked to invent details.
 
 Playoff awareness:
-- In the final regular season week(s), a "playoff_picture" event summarizes
-  who's in, who's on the bubble.
-- Once playoffs start, only games in the winners bracket (matchup_type ==
-  "WINNERS_BRACKET") are covered. Consolation/losers bracket games are
-  skipped entirely — once a team is eliminated, the news feed moves on.
-- Playoff games are tagged with a round name (quarterfinal, semifinal,
-  championship) so the AI can frame the story appropriately.
+- Late in the regular season, a "playoff_picture" event summarizes who's in
+  and who's on the bubble. It stops once the last regular-season week is
+  final, because by then the field is set.
+- Playoff games are not covered here. scripts/playoffs.py (bracket_events)
+  writes up every bracket game instead.
 """
 
-import math
-
-from power_rankings import last_completed_week
+from power_rankings import _scoreboard, last_completed_week
 
 BLOWOUT_MARGIN = 40
 NAIL_BITER_MARGIN = 8
 RANK_JUMP_THRESHOLD = 3
-PLAYOFF_PUSH_WEEKS = 2  # how many final regular season weeks count as "the push"
+PLAYOFF_PUSH_WEEKS = 2  # how many weeks before the last one count as "the push"
 
 
 def get_most_recent_completed_week(league):
@@ -33,67 +29,26 @@ def get_most_recent_completed_week(league):
 
 
 def get_season_phase(league, week):
-    """
-    Returns one of: "regular_season", "playoff_push", "playoffs", "championship".
-    """
+    """Returns one of: "regular_season", "playoff_push", "final_week", "playoffs"."""
     reg_season_weeks = league.settings.reg_season_count
-    playoff_team_count = getattr(league.settings, "playoff_team_count", 4)
-
-    # Standard single-elimination bracket: number of rounds to go from
-    # playoff_team_count teams down to 1 champion.
-    playoff_rounds = max(1, round(math.log2(max(playoff_team_count, 2))))
-    championship_week = reg_season_weeks + playoff_rounds
-
     if week > reg_season_weeks:
-        if week >= championship_week:
-            return "championship"
         return "playoffs"
-    if week > reg_season_weeks - PLAYOFF_PUSH_WEEKS:
+    if week == reg_season_weeks:
+        return "final_week"
+    if week >= reg_season_weeks - PLAYOFF_PUSH_WEEKS:
         return "playoff_push"
     return "regular_season"
 
 
-def get_playoff_round_name(league, week):
-    """Returns a human label like 'quarterfinal', 'semifinal', 'championship'."""
-    reg_season_weeks = league.settings.reg_season_count
-    playoff_team_count = getattr(league.settings, "playoff_team_count", 4)
-    playoff_rounds = max(1, round(math.log2(max(playoff_team_count, 2))))
-    championship_week = reg_season_weeks + playoff_rounds
-
-    rounds_from_championship = championship_week - week
-    if rounds_from_championship <= 0:
-        return "championship"
-    elif rounds_from_championship == 1:
-        return "semifinal"
-    elif rounds_from_championship == 2:
-        return "quarterfinal"
-    else:
-        return "playoff"
-
-
-def _is_relevant_matchup(m, phase):
-    """
-    During playoff weeks, only winners-bracket (still-alive) games count.
-    Consolation/losers bracket games are excluded — once a team is
-    eliminated, we stop generating stories about them.
-    """
-    if phase in ("playoffs", "championship"):
-        return getattr(m, "matchup_type", None) == "WINNERS_BRACKET"
-    return True
-
-
-def get_matchup_events(league, week, phase):
+def get_matchup_events(league, week):
     """Returns blowout / nail-biter events for a given week."""
     events = []
-    matchups = league.scoreboard(week)
-    round_name = get_playoff_round_name(league, week) if phase in ("playoffs", "championship") else None
+    matchups = _scoreboard(league, week)
 
     for m in matchups:
         if not (hasattr(m, "home_team") and hasattr(m, "away_team")):
             continue
         if m.home_team is None or m.away_team is None:
-            continue
-        if not _is_relevant_matchup(m, phase):
             continue
 
         home_name = m.home_team.team_name
@@ -114,8 +69,6 @@ def get_matchup_events(league, week, phase):
             "winner_score": winner_score,
             "loser_score": loser_score,
             "margin": round(margin, 1),
-            "is_playoff": phase in ("playoffs", "championship"),
-            "playoff_round": round_name,
         }
 
         if margin >= BLOWOUT_MARGIN:
@@ -126,22 +79,19 @@ def get_matchup_events(league, week, phase):
     return events
 
 
-def get_upset_events(league, week, phase, rankings_df):
+def get_upset_events(league, week, rankings_df):
     """
     Flags games where the lower-ranked (worse power score) team beat the
     higher-ranked team, using this week's power rankings as the basis.
     """
     events = []
     rank_by_team = {row["Team"]: row["Rank"] for _, row in rankings_df.iterrows()}
-    matchups = league.scoreboard(week)
-    round_name = get_playoff_round_name(league, week) if phase in ("playoffs", "championship") else None
+    matchups = _scoreboard(league, week)
 
     for m in matchups:
         if not (hasattr(m, "home_team") and hasattr(m, "away_team")):
             continue
         if m.home_team is None or m.away_team is None:
-            continue
-        if not _is_relevant_matchup(m, phase):
             continue
 
         home_name = m.home_team.team_name
@@ -164,23 +114,19 @@ def get_upset_events(league, week, phase, rankings_df):
                     "week": week,
                     "winner": winner,
                     "loser": loser,
+                    "winner_score": max(home_score, away_score),
+                    "loser_score": min(home_score, away_score),
                     "winner_power_rank": int(winner_rank),
                     "loser_power_rank": int(loser_rank),
-                    "is_playoff": phase in ("playoffs", "championship"),
-                    "playoff_round": round_name,
                 }
             )
 
     return events
 
 
-def get_ranking_movement_events(current_rankings_df, previous_rankings_df, phase):
-    """
-    Compares this week's power rankings to last week's and flags teams
-    that moved sharply. Skipped once playoffs start, since power score
-    ranking movement stops being the relevant story.
-    """
-    if previous_rankings_df is None or phase in ("playoffs", "championship"):
+def get_ranking_movement_events(current_rankings_df, previous_rankings_df):
+    """Compares this week's power rankings to last week's and flags teams that moved sharply."""
+    if previous_rankings_df is None:
         return []
 
     events = []
@@ -210,8 +156,8 @@ def get_ranking_movement_events(current_rankings_df, previous_rankings_df, phase
 
 def get_playoff_picture_event(league, phase):
     """
-    During the final regular season week(s), summarizes who's currently
-    in playoff position and who's on the bubble.
+    Down the stretch, summarizes who's currently in playoff position and
+    who's on the bubble.
     """
     if phase != "playoff_push":
         return None
@@ -238,14 +184,16 @@ def get_playoff_picture_event(league, phase):
 
 
 def get_weekly_events(league, current_rankings_df, previous_rankings_df=None):
-    """Runs all detectors and returns a combined list of event facts."""
+    """Runs all detectors and returns a combined list of event facts. Nothing in the playoffs (see playoffs.py)."""
     week = get_most_recent_completed_week(league)
     phase = get_season_phase(league, week)
+    if phase == "playoffs":
+        return []
 
     events = []
-    events.extend(get_matchup_events(league, week, phase))
-    events.extend(get_upset_events(league, week, phase, current_rankings_df))
-    events.extend(get_ranking_movement_events(current_rankings_df, previous_rankings_df, phase))
+    events.extend(get_matchup_events(league, week))
+    events.extend(get_upset_events(league, week, current_rankings_df))
+    events.extend(get_ranking_movement_events(current_rankings_df, previous_rankings_df))
 
     picture_event = get_playoff_picture_event(league, phase)
     if picture_event:
