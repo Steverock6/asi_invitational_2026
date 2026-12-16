@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:54:19.223965+00:00",
+  "generated_at": "2026-12-16T18:51:25.058613+00:00",
   "league_name": "The Adam Szachara Invitational",
   "current_week": 15,
   "last_completed_week": 14,
@@ -100,7 +100,7 @@
       "points_against": 1576.4,
       "streak": "L1",
       "luck": -0.8,
-      "faab_left": 49
+      "faab_left": 42
     },
     {
       "rank": 3,
@@ -112,7 +112,7 @@
       "points_against": 1529.0,
       "streak": "L2",
       "luck": 0.3,
-      "faab_left": 22
+      "faab_left": 21
     },
     {
       "rank": 4,
@@ -136,7 +136,7 @@
       "points_against": 1609.6,
       "streak": "W2",
       "luck": 0.4,
-      "faab_left": 20
+      "faab_left": 4
     },
     {
       "rank": 6,
@@ -148,7 +148,7 @@
       "points_against": 1560.3,
       "streak": "W2",
       "luck": 0.7,
-      "faab_left": 30
+      "faab_left": 19
     },
     {
       "rank": 7,
@@ -220,7 +220,7 @@
       "points_against": 1515.3,
       "streak": "L4",
       "luck": -0.1,
-      "faab_left": 53
+      "faab_left": 0
     },
     {
       "rank": 13,
@@ -727,63 +727,69 @@
   ],
   "news": [
     {
-      "headline": "Playoff Picture HEATING UP! Seven Teams In, Two Fighting!",
-      "body": "For Jaxson, Who??, Hair of the Dog, Jacob's Right Hook, RB Graveyard, Jefferson Airplane, and Silence of the Lamb are IN! But Hurtin For A Curtin and Nabers B. Tuten are on the Bubble and it's getting INTENSE down the stretch. Believe me, everybody knows the final weeks will decide EVERYTHING!",
-      "type": "playoff_picture",
+      "headline": "The Playoff Field is SET. Tremendous bracket!",
+      "body": "The bracket is FINAL, believe me! For Jaxson takes the 1 seed, the bye and 33% title odds, while Silence of the Lamb sneaks in at the 7 seed. Everybody else is DONE. Big league!",
+      "type": "playoff_field_set",
       "source": "auto"
     },
     {
-      "headline": "Nabers B. Tuten SHOCKS the 3rd-ranked Hair of the Dog!",
-      "body": "UPSET SPECIAL! The 8th-ranked Nabers B. Tuten came in and took down Hair of the Dog in a stunning Week 14 victory! Many people are saying this is exactly what the Bubble teams needed. Total game-changer!",
+      "headline": "Jacob's Right Hook vs RB Graveyard is a coin flip!",
+      "body": "Jacob's Right Hook is 51% to win, RB Graveyard 49%. Mike Procaccini beat Tom Muller in the 2024 quarterfinal, but he's just 1-7 in playoff games. Many people are saying this one is a nailbiter! Toss-up!",
+      "type": "playoff_preview",
+      "source": "auto"
+    },
+    {
+      "headline": "Who?? vs Silence of the Lamb. Rookie Nale is DANGEROUS!",
+      "body": "Who?? is 63% to win, Silence of the Lamb 37%. Brian Nale beat Matthew Rasp 113.38-89.96 back in Week 11, and he has never played a playoff game. Believe me, nobody knows what happens! Wild!",
+      "type": "playoff_preview",
+      "source": "auto"
+    },
+    {
+      "headline": "Hair of the Dog wants REVENGE on Jefferson Airplane!",
+      "body": "Troy Flood beat Steve Rock in the 2016 quarterfinal, 98.08-88.76. But Rock crushed him 136.26-87.10 back in Week 11! Hair of the Dog is 55% to win, Jefferson Airplane 45%. Big league!",
+      "type": "playoff_preview",
+      "source": "auto"
+    },
+    {
+      "headline": "Nabers B. Tuten STUNS Hair of the Dog. Sad!",
+      "body": "Nabers B. Tuten, 8th in the power rankings, beat 3rd-ranked Hair of the Dog 125.8-111.16 in Week 14! Travis Delarosa got revenge for that 170.36-100.16 beating back in Week 1. Steve Rock still leads the series 10-5. Not good!",
       "type": "upset",
       "source": "auto"
     },
     {
-      "headline": "Rashee DEMOLISHES Low Energy LaPorta Rico! 92.7 point BLOWOUT!",
-      "body": "Rashee, Sell Your Jameson! put on an ABSOLUTE CLINIC: 142.88-50.16! This is the kind of DEVASTATING performance like nobody has ever seen. Annexation of LaPorta Rico got totally destroyed. Big league!",
+      "headline": "Rashee, Sell Your Jameson! CRUSHES LaPorta Rico!",
+      "body": "Rashee, Sell Your Jameson! won 142.88-50.16, a 92.7 point massacre! Cory Fowler got revenge for that Week 1 loss to John Lansing, and the series is now tied 1-1. Nobody does it better! WINNING!",
       "type": "blowout",
       "source": "auto"
     },
     {
-      "headline": "For Jaxson posts TREMENDOUS 155.14-point Week 14 performance!",
-      "body": "The GREATEST score of Week 14! For Jaxson dominated Sack Lunch 155.14-140.78 and took down the High Score Trophy! Nobody does it better. Winning!",
+      "headline": "For Jaxson posts the BEST score of Week 14!",
+      "body": "For Jaxson dropped 155.14 to beat Sack Lunch 155.14-140.78. Bill Justis, the 2023 champ, knows how to win, believe me! Tremendous! Nobody does it better! WINNING!",
       "type": "weekly_high_score",
       "source": "auto"
     },
     {
-      "headline": "Annexation of LaPorta Rico with the WORST score of the week!",
-      "body": "Only 50.16 points! Low Energy LaPorta Rico got absolutely buried by Rashee, Sell Your Jameson! 142.88-50.16. This is sad folks. Total disaster.",
+      "headline": "Annexation of LaPorta Rico lays a giant EGG. Sad!",
+      "body": "Just 50.16 points in Week 14! That's the 3rd-lowest regular-season score in league history since 2016, believe me. John Lansing, 3-11 in his first season, needs help. Total disaster!",
       "type": "weekly_low_score",
       "source": "auto"
     },
     {
-      "headline": "Sack Lunch scores 140.78 and STILL LOSES! Total Injustice!",
-      "body": "Bad beat alert! Sack Lunch put up 140.78 points\u2014would beat 10 of 13 other teams\u2014but lost to For Jaxson 155.14-140.78. RIGGED! Not good!",
+      "headline": "Sack Lunch scored 140.78 and LOST. Very Unfair!",
+      "body": "Sack Lunch outscored 10 of 13 other teams and still lost to For Jaxson 155.14-140.78! Zachary Wellington, a two-time champ, deserved better. Believe me, the schedule is rigged. Very unfair!",
       "type": "bad_beat",
       "source": "auto"
     },
     {
-      "headline": "Sack Lunch's LOSING STREAK hits 8 games straight! Disaster!",
-      "body": "1-13 record. Eight consecutive losses! Sack Lunch is in TOTAL FREEFALL. This is like nothing we've seen before. Sad!",
+      "headline": "Sack Lunch has lost 8 straight. A total disaster!",
+      "body": "Sack Lunch is 1-13 after 8 losses in a row! Zachary Wellington won titles in 2019 and 2024, but those days are GONE. Many people are saying low energy. Sad!",
       "type": "losing_streak",
       "source": "auto"
     },
     {
-      "headline": "Combat Knife Bald Eagle struggling with 4-game losing streak!",
-      "body": "Now 5-9, Combat Knife Bald Eagle has lost FOUR IN A ROW. The momentum is totally against them. Not great!",
-      "type": "losing_streak",
-      "source": "auto"
-    },
-    {
-      "headline": "Silence of the Lamb goes BIG on AJ Barner! 50 FAAB Dollars!",
-      "body": "TREMENDOUS waiver-wire move! Silence of the Lamb just dropped 50 of their FAAB dollars to land AJ Barner. Believe me, that's a MAJOR investment! Smart deal or bold gamble? Only time will tell. Big league!",
-      "type": "big_waiver_bid",
-      "source": "auto"
-    },
-    {
-      "headline": "Trump Wall benches Justin Herbert! 32.58-point DISASTER!",
-      "body": "Justin Herbert rode the pine in Week 14 and Trump Wall only posted 32.58 points. THAT'S a bench blunder if we've ever seen one! So sad. Very sad!",
-      "type": "bench_blunder",
+      "headline": "DonBot's Lock of the Week is in. Believe me!",
+      "body": "I'm 56-35 this season, and Fake News never mentions it! My quarterfinal lock is Who?? over Silence of the Lamb at 63% confidence. Jacob's Right Hook vs RB Graveyard is a total toss-up. WINNING!",
+      "type": "donbot_picks",
       "source": "auto"
     }
   ],
@@ -870,7 +876,11 @@
         "win_prob": 49
       },
       "pick": "Jacob's Right Hook",
-      "confidence": 51
+      "confidence": 51,
+      "history": [
+        "All time: Mike Procaccini leads 7-6",
+        "2024 quarterfinal: Mike Procaccini won 123.20-107.36"
+      ]
     },
     {
       "home": {
@@ -888,7 +898,12 @@
         "win_prob": 45
       },
       "pick": "Hair of the Dog",
-      "confidence": 55
+      "confidence": 55,
+      "history": [
+        "All time: Steve Rock leads 8-6",
+        "2018 quarterfinal: Steve Rock won 114.84-105.08",
+        "2016 quarterfinal: Troy Flood won 98.08-88.76"
+      ]
     },
     {
       "home": {
@@ -906,7 +921,12 @@
         "win_prob": 37
       },
       "pick": "Who??",
-      "confidence": 63
+      "confidence": 63,
+      "history": [
+        "All time: Brian Nale leads 1-0",
+        "First playoff meeting",
+        "Last met 2026 Week 11: Brian Nale won 113.38-89.96"
+      ]
     }
   ],
   "donbot_record": {
@@ -914,6 +934,104 @@
     "losses": 35
   },
   "transactions": [
+    {
+      "id": "624920d4-0cb6-45c9-afaa-96fb0f8cb6a1",
+      "date": 1797430049397,
+      "kind": "FREE_AGENT",
+      "team": "For Jaxson",
+      "owner": "Bill Justis",
+      "adds": [
+        "Baker Mayfield"
+      ],
+      "drops": [
+        "Bills D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5c7dc058-740b-49d2-9731-2dba5e8c7bc4",
+      "date": 1797410386199,
+      "kind": "WAIVER",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Harrison Wallace III"
+      ],
+      "drops": [
+        "Austin Ekeler"
+      ],
+      "bid": 1
+    },
+    {
+      "id": "f8385c25-dbd1-426e-9691-2c5a4cec190b",
+      "date": 1797410386195,
+      "kind": "WAIVER",
+      "team": "Hair of the Dog",
+      "owner": "Steve Rock",
+      "adds": [
+        "Tommy Tremble"
+      ],
+      "drops": [
+        "Hunter Henry"
+      ],
+      "bid": 1
+    },
+    {
+      "id": "acd79f5f-3dfc-45cf-a04f-84776d91ca9e",
+      "date": 1797410386162,
+      "kind": "WAIVER",
+      "team": "RB Graveyard",
+      "owner": "Tom Muller",
+      "adds": [
+        "Ka'imi Fairbairn"
+      ],
+      "drops": [
+        "Matt Gay"
+      ],
+      "bid": 16
+    },
+    {
+      "id": "8b85145d-e93b-4da3-8bae-c9b4bd3f87a2",
+      "date": 1797410386162,
+      "kind": "WAIVER",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "J.K. Dobbins"
+      ],
+      "drops": [
+        "Audric Estime"
+      ],
+      "bid": 6
+    },
+    {
+      "id": "c232bf01-442f-4a6a-a1be-667e84e93291",
+      "date": 1797410386162,
+      "kind": "WAIVER",
+      "team": "Jefferson Airplane",
+      "owner": "Troy Flood",
+      "adds": [
+        "Jets D/ST"
+      ],
+      "drops": [
+        "Eagles D/ST"
+      ],
+      "bid": 11
+    },
+    {
+      "id": "bf7513f4-c608-4d41-ac0e-3466eeb50fd4",
+      "date": 1797410386160,
+      "kind": "WAIVER",
+      "team": "Combat Knife Bald Eagle",
+      "owner": "Joe Porcelli",
+      "adds": [
+        "Sean Tucker"
+      ],
+      "drops": [
+        "Giants D/ST"
+      ],
+      "bid": 53
+    },
     {
       "id": "340fb7fa-0abc-4abe-a9f0-5cb5f2d6809b",
       "date": 1797180487709,
@@ -1361,563 +1479,263 @@
         "Harrison Butker"
       ],
       "bid": 2
-    },
-    {
-      "id": "b000cb30-5ee1-4ed2-b15e-7bc70685893b",
-      "date": 1796202387627,
-      "kind": "WAIVER",
-      "team": "Silence of the Lamb",
-      "owner": "Brian Nale",
-      "adds": [
-        "Sam Darnold"
-      ],
-      "drops": [
-        "Jets D/ST"
-      ],
-      "bid": 4
-    },
-    {
-      "id": "94f0223b-c9e6-4b9e-9bd6-fe7c4bb706e0",
-      "date": 1796202387627,
-      "kind": "WAIVER",
-      "team": "Combat Knife Bald Eagle",
-      "owner": "Joe Porcelli",
-      "adds": [
-        "Greg Dulcich"
-      ],
-      "drops": [
-        "Corey Kiner"
-      ],
-      "bid": 1
-    },
-    {
-      "id": "7fc747bf-34fd-4ef8-9b92-e7254f076aa5",
-      "date": 1796202387626,
-      "kind": "WAIVER",
-      "team": "RB Graveyard",
-      "owner": "Tom Muller",
-      "adds": [
-        "Will Shipley"
-      ],
-      "drops": [],
-      "bid": 5
-    },
-    {
-      "id": "a9852150-fe90-4bbf-839e-6208ac3da544",
-      "date": 1796202387626,
-      "kind": "WAIVER",
-      "team": "Annexation of LaPorta Rico ",
-      "owner": "John Lansing",
-      "adds": [
-        "Joe Milton III"
-      ],
-      "drops": [],
-      "bid": 4
-    },
-    {
-      "id": "8966b96c-b449-466f-aae3-f849376da0d4",
-      "date": 1796202387626,
-      "kind": "WAIVER",
-      "team": "Rashee, Sell Your Jameson!",
-      "owner": "Cory Fowler",
-      "adds": [
-        "Malachi Fields"
-      ],
-      "drops": [
-        "Giants D/ST"
-      ],
-      "bid": 13
-    },
-    {
-      "id": "9c8c8d74-ec52-4229-86c2-34d351118596",
-      "date": 1796202387625,
-      "kind": "WAIVER",
-      "team": "Jefferson Airplane",
-      "owner": "Troy Flood",
-      "adds": [
-        "Eagles D/ST"
-      ],
-      "drops": [
-        "Tank Dell"
-      ],
-      "bid": 16
-    },
-    {
-      "id": "d01d92cc-064b-4c94-9f2d-f7984f819a10",
-      "date": 1796202387625,
-      "kind": "WAIVER",
-      "team": "Who??",
-      "owner": "Matthew Rasp",
-      "adds": [
-        "Josh Cameron"
-      ],
-      "drops": [
-        "Sione Vaki"
-      ],
-      "bid": 16
     }
   ],
-  "playoff_race": {
-    "through_week": 14,
-    "reg_season_weeks": 14,
-    "spots": 7,
-    "byes": 1,
-    "sims": 10000,
-    "spread": 25.63,
+  "playoff_race": null,
+  "bracket": {
+    "season": 2026,
+    "weeks": [
+      15,
+      16,
+      17
+    ],
+    "round_names": [
+      "Quarterfinals",
+      "Semifinals",
+      "Championship"
+    ],
+    "reseed": false,
     "teams": {
-      "For Jaxson": {
-        "wins": 11,
-        "losses": 3,
-        "pf": 1767.36,
-        "mean": 126.24
+      "1": {
+        "seed": 1,
+        "team": "For Jaxson",
+        "abbrev": "BILL",
+        "owner": "Bill Justis",
+        "record": "11-3",
+        "avg": 126.2
       },
-      "Jefferson Airplane": {
-        "wins": 8,
-        "losses": 6,
-        "pf": 1628.28,
-        "mean": 116.31
+      "2": {
+        "seed": 2,
+        "team": "Who??",
+        "abbrev": "RASP",
+        "owner": "Matthew Rasp",
+        "record": "9-5",
+        "avg": 125.7
       },
-      "Rashee, Sell Your Jameson!": {
-        "wins": 5,
-        "losses": 9,
-        "pf": 1508.88,
-        "mean": 107.78
+      "3": {
+        "seed": 3,
+        "team": "Hair of the Dog",
+        "abbrev": "ROCK",
+        "owner": "Steve Rock",
+        "record": "9-5",
+        "avg": 120.5
       },
-      "Combat Knife Bald Eagle": {
-        "wins": 5,
-        "losses": 9,
-        "pf": 1392.58,
-        "mean": 99.47
+      "4": {
+        "seed": 4,
+        "team": "Jacob's Right Hook",
+        "abbrev": "BARZ",
+        "owner": "Mike Procaccini",
+        "record": "9-5",
+        "avg": 118.1
       },
-      "Jacob's Right Hook": {
-        "wins": 9,
-        "losses": 5,
-        "pf": 1653.62,
-        "mean": 118.12
+      "5": {
+        "seed": 5,
+        "team": "RB Graveyard",
+        "abbrev": "MULL",
+        "owner": "Tom Muller",
+        "record": "8-6",
+        "avg": 117.6
       },
-      "Hair of the Dog": {
-        "wins": 9,
-        "losses": 5,
-        "pf": 1686.44,
-        "mean": 120.46
+      "6": {
+        "seed": 6,
+        "team": "Jefferson Airplane",
+        "abbrev": "JA",
+        "owner": "Troy Flood",
+        "record": "8-6",
+        "avg": 116.3
       },
-      "Sack Lunch": {
-        "wins": 1,
-        "losses": 13,
-        "pf": 1357.72,
-        "mean": 96.98
-      },
-      "RB Graveyard": {
-        "wins": 8,
-        "losses": 6,
-        "pf": 1646.1,
-        "mean": 117.58
-      },
-      "Who??": {
-        "wins": 9,
-        "losses": 5,
-        "pf": 1759.5,
-        "mean": 125.68
-      },
-      "Hurtin For A Curtin": {
-        "wins": 8,
-        "losses": 6,
-        "pf": 1556.2,
-        "mean": 111.16
-      },
-      "Nabers B. Tuten": {
-        "wins": 7,
-        "losses": 7,
-        "pf": 1641.3,
-        "mean": 117.24
-      },
-      "Trump Wall": {
-        "wins": 7,
-        "losses": 7,
-        "pf": 1481.08,
-        "mean": 105.79
-      },
-      "Silence of the Lamb": {
-        "wins": 8,
-        "losses": 6,
-        "pf": 1588.58,
-        "mean": 113.47
-      },
-      "Annexation of LaPorta Rico ": {
-        "wins": 3,
-        "losses": 11,
-        "pf": 1292.36,
-        "mean": 92.31
+      "7": {
+        "seed": 7,
+        "team": "Silence of the Lamb",
+        "abbrev": "BN",
+        "owner": "Brian Nale",
+        "record": "8-6",
+        "avg": 113.5
       }
     },
-    "remaining": [],
-    "table": [
+    "rounds": [
       {
-        "team": "For Jaxson",
-        "current_seed": 1,
-        "wins": 11,
-        "losses": 3,
-        "pf": 1767.36,
-        "playoffs": 100.0,
-        "bye": 100.0,
-        "seeds": [
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": "bye"
-      },
-      {
-        "team": "Who??",
-        "current_seed": 2,
-        "wins": 9,
-        "losses": 5,
-        "pf": 1759.5,
-        "playoffs": 100.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": "in"
-      },
-      {
-        "team": "Hair of the Dog",
-        "current_seed": 3,
-        "wins": 9,
-        "losses": 5,
-        "pf": 1686.44,
-        "playoffs": 100.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": "in"
-      },
-      {
-        "team": "Jacob's Right Hook",
-        "current_seed": 4,
-        "wins": 9,
-        "losses": 5,
-        "pf": 1653.62,
-        "playoffs": 100.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": "in"
-      },
-      {
-        "team": "RB Graveyard",
-        "current_seed": 5,
-        "wins": 8,
-        "losses": 6,
-        "pf": 1646.1,
-        "playoffs": 100.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": ""
-      },
-      {
-        "team": "Jefferson Airplane",
-        "current_seed": 6,
-        "wins": 8,
-        "losses": 6,
-        "pf": 1628.28,
-        "playoffs": 100.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": ""
-      },
-      {
-        "team": "Silence of the Lamb",
-        "current_seed": 7,
-        "wins": 8,
-        "losses": 6,
-        "pf": 1588.58,
-        "playoffs": 100.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": ""
-      },
-      {
-        "team": "Hurtin For A Curtin",
-        "current_seed": 8,
-        "wins": 8,
-        "losses": 6,
-        "pf": 1556.2,
-        "playoffs": 0.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": ""
-      },
-      {
-        "team": "Nabers B. Tuten",
-        "current_seed": 9,
-        "wins": 7,
-        "losses": 7,
-        "pf": 1641.3,
-        "playoffs": 0.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": "out"
-      },
-      {
-        "team": "Trump Wall",
-        "current_seed": 10,
-        "wins": 7,
-        "losses": 7,
-        "pf": 1481.08,
-        "playoffs": 0.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": "out"
-      },
-      {
-        "team": "Rashee, Sell Your Jameson!",
-        "current_seed": 11,
-        "wins": 5,
-        "losses": 9,
-        "pf": 1508.88,
-        "playoffs": 0.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0,
-          0.0
-        ],
-        "status": "out"
-      },
-      {
-        "team": "Combat Knife Bald Eagle",
-        "current_seed": 12,
-        "wins": 5,
-        "losses": 9,
-        "pf": 1392.58,
-        "playoffs": 0.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0,
-          0.0
-        ],
-        "status": "out"
-      },
-      {
-        "team": "Annexation of LaPorta Rico ",
-        "current_seed": 13,
-        "wins": 3,
-        "losses": 11,
-        "pf": 1292.36,
-        "playoffs": 0.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0,
-          0.0
-        ],
-        "status": "out"
-      },
-      {
-        "team": "Sack Lunch",
-        "current_seed": 14,
-        "wins": 1,
-        "losses": 13,
-        "pf": 1357.72,
-        "playoffs": 0.0,
-        "bye": 0.0,
-        "seeds": [
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          0.0,
-          100.0
-        ],
-        "status": "out"
+        "week": 15,
+        "name": "Quarterfinals",
+        "games": [
+          {
+            "a": 1,
+            "b": null,
+            "winner": 1
+          },
+          {
+            "a": 4,
+            "b": 5,
+            "winner": null
+          },
+          {
+            "a": 2,
+            "b": 7,
+            "winner": null
+          },
+          {
+            "a": 3,
+            "b": 6,
+            "winner": null
+          }
+        ]
       }
     ],
-    "stakes": [],
-    "game_of_week": null
+    "win_prob": {
+      "1-2": 0.5062,
+      "1-3": 0.5634,
+      "1-4": 0.5887,
+      "1-5": 0.5944,
+      "1-6": 0.608,
+      "1-7": 0.6377,
+      "2-3": 0.5572,
+      "2-4": 0.5826,
+      "2-5": 0.5884,
+      "2-6": 0.602,
+      "2-7": 0.6319,
+      "3-4": 0.5258,
+      "3-5": 0.5317,
+      "3-6": 0.5456,
+      "3-7": 0.5765,
+      "4-5": 0.5059,
+      "4-6": 0.5199,
+      "4-7": 0.551,
+      "5-6": 0.514,
+      "5-7": 0.5451,
+      "6-7": 0.5312
+    },
+    "h2h": {
+      "1-2": [
+        "All time: tied 6-6",
+        "First playoff meeting",
+        "Last met 2026 Week 2: Matthew Rasp won 148.92-96.80"
+      ],
+      "1-3": [
+        "All time: Bill Justis leads 7-5",
+        "2018 semifinal: Steve Rock won 169.14-127.12"
+      ],
+      "1-4": [
+        "All time: Bill Justis leads 7-5",
+        "2023 semifinal: Bill Justis won 117.28-110.60"
+      ],
+      "1-5": [
+        "All time: Tom Muller leads 9-8",
+        "First playoff meeting",
+        "Last met 2026 Week 5: Bill Justis won 151.54-118.64"
+      ],
+      "1-6": [
+        "All time: Bill Justis leads 10-5",
+        "First playoff meeting",
+        "Last met 2026 Week 13: Troy Flood won 134.94-105.52"
+      ],
+      "1-7": [
+        "All time: Bill Justis leads 1-0",
+        "First playoff meeting",
+        "Last met 2026 Week 8: Bill Justis won 100.04-73.00"
+      ],
+      "2-3": [
+        "All time: Steve Rock leads 11-3",
+        "2025 semifinal: Steve Rock won 156.20-85.82",
+        "2022 championship: Steve Rock won 133.66-96.06"
+      ],
+      "2-4": [
+        "All time: Matthew Rasp leads 8-6",
+        "2022 quarterfinal: Matthew Rasp won 114.50-100.78"
+      ],
+      "2-5": [
+        "All time: Tom Muller leads 8-7",
+        "First playoff meeting",
+        "Last met 2026 Week 8: Matthew Rasp won 141.66-141.00"
+      ],
+      "2-6": [
+        "All time: Troy Flood leads 9-7",
+        "First playoff meeting",
+        "Last met 2026 Week 3: Matthew Rasp won 142.16-84.08"
+      ],
+      "2-7": [
+        "All time: Brian Nale leads 1-0",
+        "First playoff meeting",
+        "Last met 2026 Week 11: Brian Nale won 113.38-89.96"
+      ],
+      "3-4": [
+        "All time: Steve Rock leads 7-6",
+        "First playoff meeting",
+        "Last met 2026 Week 9: Mike Procaccini won 166.10-123.96"
+      ],
+      "3-5": [
+        "All time: tied 10-10",
+        "2025 championship: Tom Muller won 167.18-116.74",
+        "2022 quarterfinal: Steve Rock won 152.16-120.60"
+      ],
+      "3-6": [
+        "All time: Steve Rock leads 8-6",
+        "2018 quarterfinal: Steve Rock won 114.84-105.08",
+        "2016 quarterfinal: Troy Flood won 98.08-88.76"
+      ],
+      "3-7": [
+        "All time: Steve Rock leads 1-0",
+        "First playoff meeting",
+        "Last met 2026 Week 6: Steve Rock won 109.90-95.12"
+      ],
+      "4-5": [
+        "All time: Mike Procaccini leads 7-6",
+        "2024 quarterfinal: Mike Procaccini won 123.20-107.36"
+      ],
+      "4-6": [
+        "All time: tied 8-8",
+        "2017 quarterfinal: Troy Flood won 152.42-125.64"
+      ],
+      "4-7": [
+        "All time: Mike Procaccini leads 1-0",
+        "First playoff meeting",
+        "Last met 2026 Week 7: Mike Procaccini won 112.50-99.98"
+      ],
+      "5-6": [
+        "All time: Troy Flood leads 7-5",
+        "First playoff meeting",
+        "Last met 2026 Week 6: Troy Flood won 128.62-101.12"
+      ],
+      "5-7": [
+        "All time: tied 1-1",
+        "First playoff meeting",
+        "Last met 2026 Week 14: Tom Muller won 130.84-103.26"
+      ],
+      "6-7": [
+        "All time: Brian Nale leads 1-0",
+        "First playoff meeting",
+        "Last met 2026 Week 9: Brian Nale won 109.98-97.64"
+      ]
+    },
+    "champion": null,
+    "odds": {
+      "1": {
+        "title": 33.3,
+        "final": 59.2
+      },
+      "2": {
+        "title": 19.4,
+        "final": 36.5
+      },
+      "3": {
+        "title": 12.7,
+        "final": 26.8
+      },
+      "4": {
+        "title": 9.9,
+        "final": 20.8
+      },
+      "5": {
+        "title": 9.4,
+        "final": 20.0
+      },
+      "6": {
+        "title": 8.7,
+        "final": 20.3
+      },
+      "7": {
+        "title": 6.5,
+        "final": 16.3
+      }
+    }
   }
 }

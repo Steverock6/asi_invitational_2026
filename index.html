@@ -499,6 +499,60 @@
   .pr-mover span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .pr-mover b { font-family: 'IBM Plex Mono', monospace; font-weight: 600; white-space: nowrap; }
   .pr-spacer { height: 130px; }
+
+  /* ---- Playoff bracket ---- */
+  .bk { display: grid; grid-template-columns: repeat(var(--rounds), minmax(0, 1fr)); gap: 0 var(--bk-gap); --bk-gap: 36px; --bk-line: rgba(255,255,255,0.2); }
+  .bk-col { display: flex; flex-direction: column; min-width: 0; }
+  .bk-cells { flex: 1; display: flex; flex-direction: column; }
+  .bk-head { font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); padding-bottom: 8px; }
+  .bk-head.now { color: var(--accent); }
+  .bk-head span { display: block; opacity: 0.8; }
+  .bk-cell { flex: 1; display: flex; align-items: center; position: relative; padding: 6px 0; }
+  .bk-game { width: 100%; min-width: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+  .bk-game.bye { border-style: dashed; background: none; }
+  .bk-slot { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 44px; padding: 6px 12px; background: none; border: 0; color: var(--text); font: inherit; font-size: 14px; text-align: left; }
+  .bk-slot + .bk-slot { border-top: 1px solid var(--line); }
+  button.bk-slot { cursor: pointer; }
+  button.bk-slot:hover { background: var(--surface-2); }
+  button.bk-slot:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+  .bk-seed { font: 500 11px 'IBM Plex Mono', monospace; color: var(--text-faint); flex: none; width: 10px; }
+  .bk-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .bk-val { font: 500 12px 'IBM Plex Mono', monospace; color: var(--text-dim); flex: none; }
+  .bk-abbr { display: none; }
+  .bk-slot.won .bk-name, .bk-slot.won .bk-val { color: var(--accent); font-weight: 600; }
+  .bk-slot.lost { opacity: 0.45; }
+  .bk-slot.lost .bk-name { text-decoration: line-through; }
+  .bk-slot.tbd .bk-name { color: var(--text-faint); }
+  .bk.lines .bk-col:not(:last-child) .bk-cell::after { content: ""; position: absolute; left: 100%; width: calc(var(--bk-gap) / 2); height: 50%; border: 0 solid var(--bk-line); border-right-width: 1px; }
+  .bk.lines .bk-col:not(:last-child) .bk-cell:nth-child(odd)::after { top: 50%; border-top-width: 1px; }
+  .bk.lines .bk-col:not(:last-child) .bk-cell:nth-child(even)::after { bottom: 50%; border-bottom-width: 1px; }
+  .bk.lines .bk-col:not(:first-child) .bk-cell::before { content: ""; position: absolute; right: 100%; top: 50%; width: calc(var(--bk-gap) / 2); border-top: 1px solid var(--bk-line); }
+  .bk-foot { color: var(--text-dim); font-size: 13px; margin-top: 12px; }
+  .h2h-tag { font: 500 10.5px 'IBM Plex Mono', monospace; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); }
+  .h2h-who { font-weight: 600; font-size: 14.5px; margin: 2px 0 4px; }
+  .h2h-lines { color: var(--text-dim); font-size: 13px; line-height: 1.5; }
+  .matchup .h2h-lines { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 8px; }
+  @media (max-width: 720px) {
+    .bk { --bk-gap: 14px; }
+    .bk-head { font-size: 10px; letter-spacing: 0; }
+    .bk-slot { padding: 6px 7px; gap: 5px; font-size: 13px; }
+    .bk-val { font-size: 11px; }
+    .bk-full { display: none; }
+    .bk-abbr { display: inline; }
+  }
+
+  /* ---- Champion ---- */
+  .champ { border: 1px solid var(--accent); border-radius: 10px; background: linear-gradient(180deg, rgba(244,185,62,0.16), rgba(244,185,62,0.03)); padding: 28px 22px; text-align: center; }
+  .champ-cup { font-size: 44px; line-height: 1.1; }
+  .champ-logo { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); margin: 10px auto 0; display: block; }
+  .champ h2 { font-size: 32px; line-height: 1.2; margin-top: 10px; color: var(--accent); }
+  .champ-sub { color: var(--text); font-size: 15px; margin-top: 4px; }
+  .champ-path { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+  .champ-step { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; font-size: 13.5px; min-width: 170px; }
+  .champ-step b { display: block; font: 500 10.5px 'IBM Plex Mono', monospace; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-faint); }
+  .tg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
+  .tg { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; display: flex; gap: 14px; align-items: baseline; }
+  .tg-year { font: 600 14px 'IBM Plex Mono', monospace; color: var(--accent); }
 </style>
 </head>
 <body>
@@ -591,6 +645,7 @@ function deltaCell(change, spots) {
 
 let TEAMS = {};
 let RACE = null;
+let BRACKET = null;
 
 // Team name with its ESPN logo, plus a crown for the defending champ.
 function teamTag(name) {
@@ -632,10 +687,16 @@ function awardCard(a) {
   </div>`;
 }
 
+// Keeps a score or record like 98.08-88.76 from breaking across two lines.
+function historyLine(l) {
+  return `<div>${escapeHtml(l.replace(/(\d)-(\d)/g, '$1\u2011$2'))}</div>`;
+}
+
 function matchupCard(g, isLock) {
   const side = t => {
     const picked = g.pick === t.team;
-    const bits = [t.record, t.power_rank ? `PR #${t.power_rank}` : '', t.avg ? `${t.avg} ppg` : ''].filter(Boolean).join(' · ');
+    const seed = BRACKET ? Object.values(BRACKET.teams).find(x => x.team === t.team) : null;
+    const bits = [seed ? `${seed.seed} seed` : '', t.record, t.power_rank && !seed ? `PR #${t.power_rank}` : '', t.avg ? `${t.avg} ppg` : ''].filter(Boolean).join(' · ');
     return `<div class="matchup-side ${picked ? 'picked' : ''}">
       <div>${teamTag(t.team)}${picked ? '<span class="pick-badge">DonBot\'s pick</span>' : ''}<div class="meta-line">${escapeHtml(bits)}</div></div>
       <div class="pct">${t.win_prob}%</div>
@@ -645,6 +706,7 @@ function matchupCard(g, isLock) {
     : g.confidence <= 55 ? '<div class="matchup-tag hot">🔥 Toss-up</div>' : '';
   return `<div class="matchup">${tag}${side(g.away)}${side(g.home)}
     <div class="prob-bar"><i class="${g.pick === g.away.team ? 'fav' : ''}" style="width:${g.away.win_prob}%"></i><i class="${g.pick === g.home.team ? 'fav' : ''}" style="width:${g.home.win_prob}%"></i></div>
+    ${(g.history || []).length ? `<div class="h2h-lines">${g.history.map(historyLine).join('')}</div>` : ''}
   </div>`;
 }
 
@@ -713,6 +775,9 @@ function render(data) {
   const app = document.getElementById('app');
   TEAMS = data.teams || {};
   RACE = data.playoff_race || null;
+  BRACKET = data.bracket || null;
+  const po = BRACKET;
+  const poRound = po && !po.champion ? po.rounds[po.rounds.length - 1].name : '';
   const teamCount = (data.power_rankings || []).length;
 
   const tickerItems = (data.news || []).length
@@ -788,9 +853,9 @@ function render(data) {
   const recNote = (rec.wins || rec.losses) ? ` <span class="title-note">· DONBOT'S PICKS ARE ${rec.wins}-${rec.losses} THIS SEASON</span>` : '';
   const matchupsHtml = games.length
     ? `<section><div class="wrap">
-        <div class="section-title">WEEK ${data.upcoming_week ?? ''} MATCHUPS${recNote}</div>
+        <div class="section-title">${po ? `${poRound.toUpperCase()} · WEEK ${data.upcoming_week ?? ''}` : `WEEK ${data.upcoming_week ?? ''} MATCHUPS`}${recNote}</div>
         <div class="matchup-grid">${games.map(g => matchupCard(g, g.pick && g.confidence === lockConf && lockConf >= 60)).join('')}</div>
-        <div class="table-note">Win odds come from each team's scoring average this season. DonBot takes the favorite. Every time.</div>
+        <div class="table-note">Win odds come from each team's ${po ? 'regular-season ' : ''}scoring average${po ? '' : ' this season'}. DonBot takes the favorite. Every time.</div>
       </div></section>` : '';
 
   const moves = (data.transactions || []).filter(t => t.kind); // older-format rows are skipped
@@ -809,11 +874,58 @@ function render(data) {
     ${moves.length > 12 ? `<button class="more-btn" data-more="txns">Show all ${moves.length} moves</button>` : ''}
   ` : `<div class="empty-state">${(data.transactions || []).length ? 'The transaction log refreshes on the next weekly update.' : 'No transactions yet this season.'}</div>`;
 
+  const newsSection = `
+    <section>
+      <div class="wrap">
+        <div class="section-title">LEAGUE NEWS · @DONBOT</div>
+        <div class="news-grid" id="news-feed">${newsHtml}</div>
+      </div>
+    </section>`;
+
+  const tablesSection = `
+    <section>
+      <div class="wrap two-col wide-left">
+        <div>
+          <div class="section-title">${po ? 'FINAL ' : ''}POWER RANKINGS</div>
+          ${rankingsHtml}
+        </div>
+        <div>
+          <div class="section-title">${po ? 'FINAL REGULAR-SEASON ' : ''}STANDINGS</div>
+          ${standingsHtml}
+        </div>
+      </div>
+    </section>`;
+
+  const txnSection = `
+    <section>
+      <div class="wrap">
+        <div class="section-title">RECENT TRANSACTIONS</div>
+        <div id="txn-log">${transactionsHtml}</div>
+      </div>
+    </section>`;
+
+  const bracketSection = po ? `
+    ${po.champion ? `<section><div class="wrap">${championCard(po.champion)}</div></section>` : ''}
+    <section>
+      <div class="wrap">
+        <div class="section-title">${po.season} PLAYOFF BRACKET</div>
+        ${bracketHtml(po, {}, false)}
+        ${po.champion ? '' : '<button class="more-btn" data-goto="race">Pick the winners, see the title odds</button>'}
+      </div>
+    </section>` : '';
+
+  // In the playoffs the bracket leads, and the frozen regular-season tables drop to the bottom.
+  const sections = po
+    ? [bracketSection, newsSection, matchupsHtml, awardsHtml, txnSection, tablesSection]
+    : [newsSection, awardsHtml, matchupsHtml, tablesSection, txnSection];
+  const eyebrow = po ? (po.champion ? `${po.season} season · Final` : `Week ${data.upcoming_week} · ${poRound}`)
+    : `Week ${data.current_week ?? '—'} · Season report`;
+
   app.innerHTML = `
     <header>
       <div class="wrap header-row">
         <div>
-          <div class="eyebrow">Week ${data.current_week ?? '—'} · Season report</div>
+          <div class="eyebrow">${escapeHtml(eyebrow)}</div>
           <h1>${escapeHtml(data.league_name || 'League Hub')}</h1>
         </div>
         <div class="meta">Updated<br>${formatDate(data.generated_at)}</div>
@@ -824,35 +936,7 @@ function render(data) {
       <div class="ticker-track">${tickerHtml}</div>
     </div>
 
-    <section>
-      <div class="wrap">
-        <div class="section-title">LEAGUE NEWS · @DONBOT</div>
-        <div class="news-grid" id="news-feed">${newsHtml}</div>
-      </div>
-    </section>
-
-    ${awardsHtml}
-    ${matchupsHtml}
-
-    <section>
-      <div class="wrap two-col wide-left">
-        <div>
-          <div class="section-title">POWER RANKINGS</div>
-          ${rankingsHtml}
-        </div>
-        <div>
-          <div class="section-title">STANDINGS</div>
-          ${standingsHtml}
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="wrap">
-        <div class="section-title">RECENT TRANSACTIONS</div>
-        <div id="txn-log">${transactionsHtml}</div>
-      </div>
-    </section>
+    ${sections.join('')}
 
     <footer class="wrap">
       Built for the league. Updates every Tuesday.
@@ -864,6 +948,13 @@ function render(data) {
 function wireInteractions() {
   const app = document.getElementById('app');
   app.addEventListener('click', e => {
+    const goto = e.target.closest('[data-goto]');
+    if (goto) {
+      const tab = app.querySelector(`.tab[data-tab="${goto.dataset.goto}"]`);
+      tab.click();
+      tab.scrollIntoView({ block: 'start' });
+      return;
+    }
     const more = e.target.closest('[data-more]');
     if (more) {
       document.getElementById(more.dataset.more === 'news' ? 'news-feed' : 'txn-log').classList.add('show-all');
@@ -922,7 +1013,11 @@ async function loadHistory(host) {
     const d = await res.json();
     const yrs = d.seasons || [];
     const span = yrs.length ? ` · ${yrs[0]}–${yrs[yrs.length - 1]} · REGULAR SEASON` : '';
+    const finals = d.title_games || [];
     host.innerHTML = `
+      ${finals.length ? `<div class="section-title">TITLE GAMES</div>
+      <div class="tg-grid" style="margin-bottom:36px">${finals.map(f => `<div class="tg"><span class="tg-year">${f.season}</span>
+        <div>🏆 ${escapeHtml(f.champion)}<div class="rb-sub">beat ${escapeHtml(f.runner_up)} ${escapeHtml(f.score)}</div></div></div>`).join('')}</div>` : ''}
       <div class="section-title">ALL-TIME RECORD BOOK${span}</div>
       ${historyGroups(d.records || [])}`;
   } catch (err) {
@@ -1193,6 +1288,167 @@ function renderRace(host) {
   update();
 }
 
+// ---- Playoff Bracket ----
+// Same rules as scripts/playoffs.py. Picks are stored as "round|a-b" -> winning seed.
+const gameKey = (a, b) => `${Math.min(a, b)}-${Math.max(a, b)}`;
+const seedProb = (br, a, b) => { const p = br.win_prob[gameKey(a, b)]; return a < b ? p : 1 - p; };
+
+function pairUp(br, alive) {
+  if (br.reseed) {
+    const s = alive.slice().sort((x, y) => x - y);
+    return s.slice(0, s.length / 2).map((x, i) => [x, s[s.length - 1 - i]]);
+  }
+  const out = [];
+  for (let i = 0; i < alive.length; i += 2) out.push([alive[i], alive[i + 1]]);
+  return out;
+}
+
+// Every round, filled in as far as real results plus your picks allow (null = not known yet).
+function bracketRounds(br, picks) {
+  const rounds = [];
+  br.weeks.forEach((week, r) => {
+    let games;
+    if (br.rounds[r]) {
+      games = br.rounds[r].games.map(g => ({ ...g, done: !!g.winner }));
+    } else {
+      const alive = rounds[r - 1].games.map(g => g.winner || null);
+      const ready = !br.reseed || alive.every(Boolean);
+      games = (ready ? pairUp(br, alive) : alive.slice(0, alive.length / 2).map(() => [null, null]))
+        .map(([a, b]) => ({ a, b, winner: null, done: false }));
+    }
+    games.forEach(g => { if (!g.done && g.a && g.b) g.winner = picks[`${r}|${gameKey(g.a, g.b)}`] || null; });
+    rounds.push({ week, name: br.round_names[r], games });
+  });
+  return rounds;
+}
+
+// Exact title odds: walks every way the rest of the bracket can go.
+function bracketOdds(br, picks) {
+  const odds = {};
+  Object.keys(br.teams).forEach(s => { odds[s] = { title: 0, final: 0 }; });
+  const play = (r, alive, p) => {
+    if (r === br.weeks.length) { odds[alive[0]].title += 100 * p; return; }
+    const games = br.rounds[r] ? br.rounds[r].games : pairUp(br, alive).map(([a, b]) => ({ a, b, winner: null }));
+    if (games.length === 1) [games[0].a, games[0].b].forEach(s => { odds[s].final += 100 * p; });
+    let paths = [[[], p]];
+    games.forEach(g => {
+      const w = g.winner || picks[`${r}|${gameKey(g.a, g.b)}`];
+      const pa = w ? 0 : seedProb(br, g.a, g.b);
+      paths = paths.flatMap(([ws, q]) => w ? [[[...ws, w], q]] : [[[...ws, g.a], q * pa], [[...ws, g.b], q * (1 - pa)]]);
+    });
+    paths.forEach(([ws, q]) => play(r + 1, ws, q));
+  };
+  play(0, [], 1);
+  return odds;
+}
+
+function bracketHtml(br, picks, canPick) {
+  const rounds = bracketRounds(br, picks);
+  const current = br.champion ? -1 : br.rounds.length - 1;
+  const slot = (g, r, side) => {
+    const seed = g[side], other = g[side === 'a' ? 'b' : 'a'];
+    if (!seed) return '<div class="bk-slot tbd"><span class="bk-seed"></span><span class="bk-name">TBD</span></div>';
+    const t = br.teams[seed];
+    const state = g.winner && other ? (g.winner === seed ? 'won' : 'lost') : '';
+    const val = !other ? '' : g.done ? Number(g[side + '_pts']).toFixed(1) : `${Math.round(100 * seedProb(br, seed, other))}%`;
+    const inner = `<span class="bk-seed">${seed}</span><span class="bk-name"><span class="bk-full">${escapeHtml(t.team)}</span><span class="bk-abbr">${escapeHtml(t.abbrev)}</span></span><span class="bk-val">${val}</span>`;
+    return canPick && !g.done && other
+      ? `<button class="bk-slot ${state}" data-pick="${r}|${gameKey(seed, other)}" data-seed="${seed}" aria-pressed="${g.winner === seed}" title="${escapeHtml(t.team)}">${inner}</button>`
+      : `<div class="bk-slot ${state}" title="${escapeHtml(t.team)}">${inner}</div>`;
+  };
+  const cell = (g, r) => `<div class="bk-cell">${g.done && !g.b
+    ? `<div class="bk-game bye">${slot(g, r, 'a').replace('<span class="bk-val"></span>', '<span class="bk-val">BYE</span>')}</div>`
+    : `<div class="bk-game">${slot(g, r, 'a')}${slot(g, r, 'b')}</div>`}</div>`;
+  const short = { Quarterfinals: 'Quarters', Semifinals: 'Semis', Championship: 'Final' };
+  return `<div class="bk ${br.reseed ? '' : 'lines'}" style="--rounds:${rounds.length}">${rounds.map((rd, r) => `
+    <div class="bk-col"><div class="bk-head ${r === current ? 'now' : ''}"><div class="bk-full">${escapeHtml(rd.name)}</div><div class="bk-abbr">${escapeHtml(short[rd.name] || rd.name)}</div><span>Week ${rd.week}</span></div>
+    <div class="bk-cells">${rd.games.map(g => cell(g, r)).join('')}</div></div>`).join('')}</div>
+    ${br.reseed && !br.champion ? '<div class="bk-foot">The league reseeds every round: the best seed left always plays the worst.</div>' : ''}`;
+}
+
+function championCard(c) {
+  const info = TEAMS[c.team] || {};
+  const n = (c.titles || []).length;
+  const which = n > 1 ? `Title No. ${n}: ${c.titles.join(', ')}` : n === 1 ? 'First career title' : '';
+  return `<div class="champ">
+    <div class="champ-cup">🏆</div>
+    <div class="eyebrow" style="margin:4px 0 0">${c.season} league champion</div>
+    ${info.logo ? `<img class="champ-logo" src="${escapeHtml(info.logo)}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}
+    <h2>${escapeHtml(c.team)}</h2>
+    <div class="champ-sub">${escapeHtml([c.owner, `${c.seed} seed`, c.record].filter(Boolean).join(' · '))}</div>
+    ${which ? `<div class="champ-sub">${escapeHtml(which)}</div>` : ''}
+    <div class="champ-path">${c.path.map(p => `<div class="champ-step"><b>${escapeHtml(p.round)}</b>${p.bye ? 'Bye' : `Beat ${escapeHtml(p.opponent)}<br>${escapeHtml(p.score)}`}</div>`).join('')}</div>
+  </div>`;
+}
+
+function renderBracket(host) {
+  const br = BRACKET;
+  const base = bracketOdds(br, {});
+  let picks = {};
+
+  function draw() {
+    const n = Object.keys(picks).length;
+    const odds = bracketOdds(br, picks);
+    const rounds = bracketRounds(br, picks);
+    const mine = !br.champion && rounds[rounds.length - 1].games[0].winner;
+    const out = new Set();   // already knocked out for real
+    br.rounds.forEach(rd => rd.games.forEach(g => { if (g.winner && g.b) out.add(g.winner === g.a ? g.b : g.a); }));
+    const rows = Object.values(br.teams).sort((x, y) => (odds[y.seed].title - odds[x.seed].title) || (odds[y.seed].final - odds[x.seed].final) || (x.seed - y.seed));
+    const pct = (v, isOut) => isOut || v === 0 ? '—' : v > 99.99 ? '100%' : fmtPct(v);
+    const open = rounds.flatMap((rd, r) => rd.games.filter(g => g.a && g.b && !g.done).map(g => ({ ...g, name: rd.name, week: rd.week })));
+
+    host.innerHTML = `
+      ${br.champion ? championCard(br.champion) + '<div style="height:32px"></div>' : ''}
+      <div class="pr-head"><div class="section-title">${n ? 'YOUR BRACKET' : `${br.season} PLAYOFF BRACKET`}</div>${n ? `<button class="pr-pill" id="bk-reset">${n} PICK${n > 1 ? 'S' : ''} · RESET ✕</button>` : ''}</div>
+      ${br.champion ? '' : '<div class="pr-sub">Tap a team to send it through. Tap it again to undo.</div>'}
+      ${bracketHtml(br, picks, !br.champion)}
+      ${mine ? `<div class="bk-foot">🏆 Your champion: <b>${escapeHtml(br.teams[mine].team)}</b></div>` : ''}
+      ${br.champion ? '' : `
+      <div class="pr-sec">
+        <div class="section-title">TITLE ODDS</div>
+        <table class="pr-table">
+          <thead><tr><th>Seed</th><th>Team</th><th class="num">Final</th><th class="num">Title</th></tr></thead>
+          <tbody>${rows.map(t => {
+            const o = odds[t.seed], isOut = out.has(t.seed), d = Math.round(o.title) - Math.round(base[t.seed].title);
+            return `<tr class="${d ? 'pr-moved' : ''}">
+              <td class="rb-rank">${t.seed}</td>
+              <td class="pr-name"><div class="pr-nm"><span>${escapeHtml(t.team)}</span>${isOut ? '<span class="pr-status out">OUT</span>' : ''}</div></td>
+              <td class="num">${pct(o.final, isOut)}</td>
+              <td class="num"><span class="pr-pct ${isOut ? 'pr-none' : ''}">${pct(o.title, isOut)}</span>${chg(d)}</td></tr>`;
+          }).join('')}</tbody>
+        </table>
+        <div class="table-note">Based on each team's regular-season scoring average, counting every way the bracket can finish.</div>
+      </div>
+      <div class="pr-sec">
+        <div class="section-title">HEAD TO HEAD</div>
+        <div class="matchup-grid">${open.map(g => `<div class="matchup">
+          <div class="h2h-tag">${escapeHtml(g.name)} · Week ${g.week}</div>
+          <div class="h2h-who">${escapeHtml(br.teams[g.a].team)} vs ${escapeHtml(br.teams[g.b].team)}</div>
+          <div class="h2h-lines" style="border:0;margin:0;padding:0">${(br.h2h[gameKey(g.a, g.b)] || ['No history loaded yet']).map(historyLine).join('')}</div>
+        </div>`).join('')}</div>
+        ${open.length && rounds.some(rd => rd.games.some(g => !g.a || !g.b) && rd.week > open[0].week) ? '<div class="table-note">Pick winners above to see the history behind later matchups.</div>' : ''}
+      </div>`}`;
+  }
+
+  host.addEventListener('click', e => {
+    if (e.target.closest('#bk-reset')) { picks = {}; draw(); return; }
+    const b = e.target.closest('[data-pick]');
+    if (!b) return;
+    const { pick, seed } = b.dataset;
+    if (picks[pick] === Number(seed)) delete picks[pick];
+    else picks[pick] = Number(seed);
+    // Changing an early pick can wipe out a later matchup, so drop picks for games that no longer exist.
+    for (let pass = 0; pass < br.weeks.length; pass++) {
+      const live = new Set(bracketRounds(br, picks).flatMap((rd, r) => rd.games.filter(g => g.a && g.b).map(g => `${r}|${gameKey(g.a, g.b)}`)));
+      Object.keys(picks).forEach(k => { if (!live.has(k)) delete picks[k]; });
+    }
+    draw();
+    const again = host.querySelector(`[data-pick="${pick}"][data-seed="${seed}"]`);
+    if (again) again.focus({ preventScroll: true });
+  });
+  draw();
+}
+
 function setupTabs() {
   const app = document.getElementById('app');
   const ticker = app.querySelector('.ticker-outer');
@@ -1208,13 +1464,13 @@ function setupTabs() {
   };
   const panels = { race: makePanel('race-host'), history: makePanel('history-host') };
   const loaders = {
-    race: () => renderRace(document.getElementById('race-host')),
+    race: () => (BRACKET ? renderBracket : renderRace)(document.getElementById('race-host')),
     history: () => loadHistory(document.getElementById('history-host')),
   };
 
   const nav = document.createElement('nav');
   nav.className = 'tabs';
-  nav.innerHTML = '<div class="wrap"><button class="tab active" data-tab="hub">League Hub</button><button class="tab" data-tab="race">Playoff Race</button><button class="tab" data-tab="history">League History</button></div>';
+  nav.innerHTML = '<div class="wrap"><button class="tab active" data-tab="hub">League Hub</button><button class="tab" data-tab="race">' + (BRACKET ? 'Bracket' : 'Playoff Race') + '</button><button class="tab" data-tab="history">League History</button></div>';
   ticker.after(nav);
 
   const loaded = {};

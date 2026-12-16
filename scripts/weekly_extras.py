@@ -16,7 +16,7 @@ import math
 import os
 import statistics
 
-from power_rankings import _scoreboard, completed_weeks
+from power_rankings import _scoreboard, completed_weeks, last_completed_week
 
 CHAMPIONS_PATH = "data/champions.json"
 BENCH_SLOTS = {"BE", "IR"}
@@ -29,11 +29,20 @@ def _played(matchup):
     return getattr(matchup, "home_team", None) is not None and getattr(matchup, "away_team", None) is not None
 
 
+def _counts(league, matchup, week):
+    """Every regular-season game counts. In the playoffs, only the championship bracket does."""
+    return week <= league.settings.reg_season_count or getattr(matchup, "matchup_type", None) == "WINNERS_BRACKET"
+
+
 # ---------------------------------------------------------------- awards
 
 def build_awards(league, week):
-    """Superlatives for one completed week. Returns a list of award dicts."""
-    games = [m for m in _scoreboard(league, week) if _played(m)]
+    """
+    Superlatives for one completed week. Returns a list of award dicts.
+    In the playoffs only bracket games count, so an eliminated team can't win one.
+    """
+    playoffs = week > league.settings.reg_season_count
+    games = [m for m in _scoreboard(league, week) if _played(m) and _counts(league, m, week)]
     if not games:
         return []
 
@@ -52,6 +61,7 @@ def build_awards(league, week):
         verb = "beat" if r["pts"] > r["opp_pts"] else "lost to"
         return f"{verb} {r['opp']} {r['pts']:.2f}-{r['opp_pts']:.2f}"
 
+    in_play = {r["team"] for r in results}
     awards = []
     top = max(results, key=lambda r: r["pts"])
     low = min(results, key=lambda r: r["pts"])
@@ -81,7 +91,7 @@ def build_awards(league, week):
         starters, bench = [], []
         for box in league.box_scores(week):
             for team, lineup in ((box.home_team, box.home_lineup), (box.away_team, box.away_lineup)):
-                if not hasattr(team, "team_name"):
+                if getattr(team, "team_name", None) not in in_play:
                     continue
                 for p in lineup or []:
                     row = {"team": team.team_name, "player": p.name, "pts": p.points or 0}
@@ -97,15 +107,21 @@ def build_awards(league, week):
     except Exception as e:
         print(f"  Note: skipping player awards ({e}).")
 
+    if playoffs:  # a handful of games can't support the full set without repeating itself
+        keep = {"mvp", "bench_blunder"} if len(games) == 1 else {"top_dog", "photo_finish", "bad_beat", "mvp", "bench_blunder"}
+        awards = [a for a in awards if a["key"] in keep]
     return awards
 
 
-def award_events(awards, week):
+def award_events(awards, week, playoffs=False):
     """Turns a few of the awards into news events for DonBot."""
     wanted = {"top_dog": "weekly_high_score", "low_energy": "weekly_low_score",
               "bad_beat": "bad_beat", "bench_blunder": "bench_blunder", "mvp": "player_of_the_week"}
+    if playoffs:  # every bracket game already gets its own post
+        wanted = {"bench_blunder": "bench_blunder", "mvp": "player_of_the_week"}
     return [
-        {"type": wanted[a["key"]], "week": week, "team": a["team"], "stat": a["value"], "detail": a["detail"]}
+        {"type": wanted[a["key"]], "week": week, "team": a["team"], "stat": a["value"], "detail": a["detail"],
+         **({"is_playoff": True} if playoffs else {})}
         for a in awards if a["key"] in wanted
     ]
 
@@ -127,11 +143,11 @@ def _win_prob(team_a, team_b, through, all_teams):
 def pick_record(league):
     """How DonBot's picks (the team with the better scoring average) have done so far this season."""
     wins = losses = 0
-    for week in range(2, completed_weeks(league) + 1):
+    for week in range(2, last_completed_week(league) + 1):
         for m in _scoreboard(league, week):
-            if not _played(m) or m.home_score == m.away_score:
+            if not _played(m) or m.home_score == m.away_score or not _counts(league, m, week):
                 continue
-            p = _win_prob(m.home_team, m.away_team, week - 1, league.teams)
+            p = _win_prob(m.home_team, m.away_team, min(week - 1, completed_weeks(league)), league.teams)
             if p == 0.5:
                 continue
             pick_home = p > 0.5
@@ -142,36 +158,42 @@ def pick_record(league):
     return {"wins": wins, "losses": losses}
 
 
-def build_matchups(league, week, rank_by_team):
-    """The slate for `week` (the next one to be played) with DonBot's pick for each game."""
-    reg = league.settings.reg_season_count
+def build_matchups(league, week, rank_by_team, bracket_pairs=None, history=None, owner_by_team=None):
+    """
+    The slate for `week` (the next one to be played) with DonBot's pick for each game.
+    bracket_pairs: in the playoffs, the (team name, team name) games from the bracket.
+    """
     through = completed_weeks(league)
+    by_name = {t.team_name: t for t in league.teams}
+    if bracket_pairs is not None:
+        pairs = [(by_name[a], by_name[b]) for a, b in bracket_pairs]
+    else:
+        pairs = [(m.home_team, m.away_team) for m in _scoreboard(league, week) if _played(m) and _counts(league, m, week)]
+    owners = owner_by_team or {}
     games = []
-    for m in _scoreboard(league, week):
-        if not _played(m):
-            continue
-        if week > reg and getattr(m, "matchup_type", None) != "WINNERS_BRACKET":
-            continue
-        p_home = _win_prob(m.home_team, m.away_team, through, league.teams)
+    for home_team, away_team in pairs:
+        p_home = _win_prob(home_team, away_team, through, league.teams)
         side = lambda t, p: {
             "team": t.team_name,
-            "record": f"{t.wins}-{t.losses}",
+            "record": f"{t.outcomes[:through].count('W')}-{t.outcomes[:through].count('L')}",
             "power_rank": rank_by_team.get(t.team_name),
             "avg": round(sum(t.scores[:through]) / through, 1) if through else None,
             "win_prob": round(p * 100),
         }
-        home, away = side(m.home_team, p_home), side(m.away_team, 1 - p_home)
+        home, away = side(home_team, p_home), side(away_team, 1 - p_home)
+        x, y = owners.get(home["team"]), owners.get(away["team"])
         games.append({
             "home": home,
             "away": away,
             "pick": None if p_home == 0.5 else (home["team"] if p_home > 0.5 else away["team"]),
             "confidence": round(max(p_home, 1 - p_home) * 100),
+            "history": history.card_lines(x, y) if history and x and y else [],
         })
     games.sort(key=lambda g: g["confidence"])  # closest games first
     return games
 
 
-def picks_event(matchups, record, week):
+def picks_event(matchups, record, week, playoff_round=None):
     """One news event so DonBot can brag about his record and name a lock of the week."""
     picks = [g for g in matchups if g["pick"]]
     if not picks:
@@ -179,13 +201,19 @@ def picks_event(matchups, record, week):
     lock = max(picks, key=lambda g: g["confidence"])
     other = lock["away"]["team"] if lock["pick"] == lock["home"]["team"] else lock["home"]["team"]
     closest = min(picks, key=lambda g: g["confidence"])
-    return {
+    event = {
         "type": "donbot_picks",
         "upcoming_week": week,
         "donbot_season_pick_record": f"{record['wins']}-{record['losses']}",
         "lock_of_the_week": {"pick": lock["pick"], "over": other, "confidence_pct": lock["confidence"]},
         "toss_up_game": [closest["home"]["team"], closest["away"]["team"]],
     }
+    if playoff_round:
+        event["playoff_round"] = playoff_round
+    if len(picks) == 1:  # title game: there is only one pick to make
+        event["only_pick"] = event.pop("lock_of_the_week")
+        del event["toss_up_game"]
+    return event
 
 
 # ---------------------------------------------------------------- standings
@@ -216,17 +244,23 @@ def build_team_info(league, owner_by_team_id):
 
 
 def standings_extras(league, rankings_df):
-    """Team name -> streak, luck and FAAB left. Luck = real wins minus the wins their scores 'deserved'."""
+    """
+    Team name -> streak, luck and FAAB left. Luck = real wins minus the wins their scores 'deserved'.
+    Everything stops at the end of the regular season, so playoff results never move the final standings.
+    """
+    weeks = completed_weeks(league)
     all_play = dict(zip(rankings_df["Team"], rankings_df["All Play %"]))
     budget = getattr(league.settings, "acquisition_budget", 0) or 0
     out = {}
     for t in league.teams:
-        games = t.wins + t.losses
-        streak_type = (getattr(t, "streak_type", "") or "")[:1].upper()
-        streak_len = getattr(t, "streak_length", 0) or 0
+        results = t.outcomes[:weeks]
+        wins, games = results.count("W"), results.count("W") + results.count("L")
+        streak_len = 0
+        while streak_len < len(results) and results[-1 - streak_len] == results[-1]:
+            streak_len += 1
         out[t.team_name] = {
-            "streak": f"{streak_type}{streak_len}" if streak_type in ("W", "L") and streak_len else "",
-            "luck": round(t.wins - all_play.get(t.team_name, 0) * games, 1) if games else 0,
+            "streak": f"{results[-1]}{streak_len}" if results and results[-1] in ("W", "L") else "",
+            "luck": round(wins - all_play.get(t.team_name, 0) * games, 1) if games else 0,
             "faab_left": (budget - (getattr(t, "acquisition_budget_spent", 0) or 0)) if budget else None,
         }
     return out
@@ -246,15 +280,16 @@ def streak_events(league):
     return events[:2]
 
 
-def transaction_events(moves, now_ms):
-    """Trades from the past week, plus the single biggest waiver bid."""
+def transaction_events(moves, now_ms, only_teams=None):
+    """Trades from the past week, plus the single biggest waiver bid. only_teams: skip teams already eliminated."""
     cutoff = now_ms - RECENT_DAYS * 24 * 3600 * 1000
     recent = [m for m in moves if (m.get("date") or 0) >= cutoff]
     events = []
     for m in recent:
         if m["kind"] == "TRADE":
             events.append({"type": "trade", "sides": [{"team": s["team"], "receives": s["gets"]} for s in m["sides"]]})
-    bids = [m for m in recent if m["kind"] == "WAIVER" and (m.get("bid") or 0) >= BIG_BID_MIN and m.get("adds")]
+    bids = [m for m in recent if m["kind"] == "WAIVER" and (m.get("bid") or 0) >= BIG_BID_MIN and m.get("adds")
+            and (only_teams is None or m["team"] in only_teams)]
     if bids:
         big = max(bids, key=lambda m: m["bid"])
         events.append({"type": "big_waiver_bid", "team": big["team"], "player_added": big["adds"][0],

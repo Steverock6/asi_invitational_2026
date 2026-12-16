@@ -20,7 +20,7 @@ Transactions: ESPN only exposes trades from 2019 on, and older pickups may be mi
   MIN_FAAB_SEASONS optional, seasons an owner needs to qualify for the "least FAAB" record (default 3)
   MIN_PLAYOFF_GAMES optional, minimum playoff games to qualify for the playoff win % record (default 3)
 
-Game-level records use regular-season games only. Streaks run across seasons.
+Game-level records use regular-season games only, except the Playoffs section, which is championship-bracket games. Streaks run across seasons.
 Championships count only finished seasons (a season is finished once the calendar year passes it).
 """
 import json
@@ -380,6 +380,64 @@ def playoff_record(playoffs):
     return top(rows, "sort", fmt=lambda v: round(v[0], 3), extra=("team",))
 
 
+def playoff_records(playoffs, seasons):
+    """The playoff side of the record book: championship-bracket games only."""
+    if not playoffs:
+        return []
+    complete = {s["season"] for s in seasons if s["complete"]}
+    final_week = {y: max(p["week"] for p in playoffs if p["season"] == y) for y in {p["season"] for p in playoffs}}
+
+    def label(p):
+        back = final_week[p["season"]] - p["week"]
+        names = ["Final", "Semifinal", "Quarterfinal"]
+        rnd = names[back] if p["season"] in complete and back < len(names) else f"Week {p['week']}"
+        return f"{rnd}, {'beat' if p['won'] else 'lost to'} {p['opp_owner']} ({p['pts']:.2f}\u2013{p['opp_pts']:.2f})"
+
+    rows = [dict(p, points=round(p["pts"], 2), margin=round(p["pts"] - p["opp_pts"], 2), team=label(p)) for p in playoffs]
+    won = [r for r in rows if r["won"]]
+    by_owner = defaultdict(list)
+    for r in rows:
+        by_owner[r["owner"]].append(r)
+    wins = [dict(owner=o, total=sum(r["won"] for r in rs),
+                 team=f"{sum(r['won'] for r in rs)}-{sum(not r['won'] for r in rs)} overall") for o, rs in by_owner.items()]
+    trips = [dict(owner=o, total=len({r["season"] for r in rs})) for o, rs in by_owner.items()]
+    lost = defaultdict(list)
+    for r in rows:
+        if not r["won"] and r["season"] in complete and r["week"] == final_week[r["season"]]:
+            lost[r["owner"]].append(r["season"])
+    finals = [dict(owner=o, total=len(y), team=", ".join(map(str, sorted(y)))) for o, y in lost.items()]
+
+    game = lambda id, title, pool, key, rev=True: dict(
+        id=id, section="Playoffs", title=title, unit="pts",
+        entries=top(pool, key, extra=("season", "team"), reverse=rev))
+    career_ = lambda id, title, pool, unit: dict(
+        id=id, section="Playoffs", title=title, unit=unit, entries=top(pool, "total", extra=("team",)))
+    out = [
+        game("po_high", "Most points in a playoff game", rows, "points"),
+        game("po_low", "Fewest points in a playoff game", rows, "points", False),
+        game("po_blowout", "Biggest playoff blowout", won, "margin"),
+        game("po_closest", "Closest playoff game", won, "margin", False),
+        game("po_bad_beat", "Most points in a playoff loss", [r for r in rows if not r["won"]], "points"),
+        career_("po_wins", "Most playoff wins", [w for w in wins if w["total"]], "wins"),
+        career_("po_trips", "Most playoff appearances", trips, "seasons"),
+    ]
+    if finals:
+        out.append(career_("po_finals_lost", "Most finals lost", finals, "finals"))
+    return out
+
+
+def title_games(playoffs, seasons):
+    """Every finished season's final, newest first, for the Title Games list."""
+    complete = {s["season"] for s in seasons if s["complete"]}
+    out = []
+    for y in sorted({p["season"] for p in playoffs} & complete, reverse=True):
+        last = max(p["week"] for p in playoffs if p["season"] == y)
+        w = next(p for p in playoffs if p["season"] == y and p["week"] == last and p["won"])
+        out.append(dict(season=y, champion=w["owner"], runner_up=w["opp_owner"],
+                        score=f"{w['pts']:.2f}\u2013{w['opp_pts']:.2f}"))
+    return out
+
+
 def span(rows):
     yrs = sorted({r["season"] for r in rows})
     return f"{yrs[0]}\u2013{yrs[-1]}" if len(yrs) > 1 else (str(yrs[0]) if yrs else "")
@@ -477,8 +535,9 @@ def build(games, seasons, playoffs, txns, trades):
     ]
     pr = playoff_record(playoffs)
     if pr:
-        records.append(dict(id="playoff_pct", title=f"Best playoff win % (min {MIN_PLAYOFF_GAMES} games)",
+        records.append(dict(id="playoff_pct", section="Playoffs", title=f"Best playoff win % (min {MIN_PLAYOFF_GAMES} games)",
                             unit="win %", decimals=3, entries=pr))
+    records.extend(playoff_records(playoffs, seasons))
     records.extend(txn_records(seasons, txns, trades))
     return records
 
@@ -517,6 +576,7 @@ if __name__ == "__main__":
         json.dump([dict(season=t["season"], date=t["date"], date_iso=(datetime.fromtimestamp(t["date"] / 1000, timezone.utc).strftime("%Y-%m-%d") if t["date"] else None), teams=t["owners"], source=t.get("source")) for t in trades], f, indent=2)
     out = dict(generated=datetime.now(timezone.utc).isoformat(),
                seasons=sorted({s["season"] for s in seasons}),
+               title_games=title_games(playoffs, seasons),
                records=build(games, seasons, playoffs, txns, trades))
     with open("data/records.json", "w") as f:
         json.dump(out, f, indent=2)
