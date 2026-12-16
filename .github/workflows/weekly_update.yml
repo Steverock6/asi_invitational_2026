@@ -4,10 +4,12 @@ name: Weekly League Update
 # the Actions tab on GitHub (useful for testing, or a mid-week refresh).
 on:
   schedule:
-    # 11:00 UTC = 7am Eastern (during daylight saving) / 6am Eastern (standard time).
+    # 10:17 UTC = 5:17am Eastern in winter / 6:17am during daylight saving.
     # Cron times are always UTC, so adjust this number if you want a
     # different local time. https://crontab.guru is helpful for this.
-    - cron: '0 11 * * 2'
+    # Keep it off the top of the hour: that's when GitHub is busiest and
+    # scheduled jobs get delayed the most.
+    - cron: '17 10 * * 2'
   workflow_dispatch:
 
 # Needed so this workflow is allowed to commit the updated data files
