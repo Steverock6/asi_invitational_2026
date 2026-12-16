@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T04:55:08.797082+00:00",
+  "generated": "2026-12-16T18:48:18.413836+00:00",
   "seasons": [
     2016,
     2017,
@@ -12,6 +12,68 @@
     2024,
     2025,
     2026
+  ],
+  "title_games": [
+    {
+      "season": 2025,
+      "champion": "Tom Muller",
+      "runner_up": "Steve Rock",
+      "score": "167.18\u2013116.74"
+    },
+    {
+      "season": 2024,
+      "champion": "Zachary Wellington",
+      "runner_up": "Joe Porcelli",
+      "score": "129.26\u2013116.68"
+    },
+    {
+      "season": 2023,
+      "champion": "Bill Justis",
+      "runner_up": "Travis Delarosa",
+      "score": "136.66\u2013133.10"
+    },
+    {
+      "season": 2022,
+      "champion": "Steve Rock",
+      "runner_up": "Matthew Rasp",
+      "score": "133.66\u201396.06"
+    },
+    {
+      "season": 2021,
+      "champion": "Cory Fowler",
+      "runner_up": "Joe Porcelli",
+      "score": "146.32\u2013114.16"
+    },
+    {
+      "season": 2020,
+      "champion": "Cory Fowler",
+      "runner_up": "Travis Delarosa",
+      "score": "161.48\u2013127.94"
+    },
+    {
+      "season": 2019,
+      "champion": "Zachary Wellington",
+      "runner_up": "Thomas Huesser",
+      "score": "128.94\u2013102.26"
+    },
+    {
+      "season": 2018,
+      "champion": "Steve Rock",
+      "runner_up": "Thomas Huesser",
+      "score": "177.98\u201390.54"
+    },
+    {
+      "season": 2017,
+      "champion": "Travis Delarosa",
+      "runner_up": "Zach Curtis",
+      "score": "120.56\u2013115.10"
+    },
+    {
+      "season": 2016,
+      "champion": "Zach Curtis",
+      "runner_up": "Zachary Wellington",
+      "score": "157.10\u2013146.06"
+    }
   ],
   "records": [
     {
@@ -426,6 +488,7 @@
     },
     {
       "id": "playoff_pct",
+      "section": "Playoffs",
       "title": "Best playoff win % (min 3 games)",
       "unit": "win %",
       "decimals": 3,
@@ -463,6 +526,330 @@
       ]
     },
     {
+      "id": "po_high",
+      "section": "Playoffs",
+      "title": "Most points in a playoff game",
+      "unit": "pts",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Steve Rock",
+          "value": 177.98,
+          "season": 2018,
+          "team": "Final, beat Thomas Huesser (177.98\u201390.54)"
+        },
+        {
+          "rank": 2,
+          "owner": "Joe Porcelli",
+          "value": 176.28,
+          "season": 2024,
+          "team": "Semifinal, beat Mike Procaccini (176.28\u2013105.78)"
+        },
+        {
+          "rank": 3,
+          "owner": "Steve Rock",
+          "value": 169.14,
+          "season": 2018,
+          "team": "Semifinal, beat Bill Justis (169.14\u2013127.12)"
+        },
+        {
+          "rank": 4,
+          "owner": "Tom Muller",
+          "value": 167.18,
+          "season": 2025,
+          "team": "Final, beat Steve Rock (167.18\u2013116.74)"
+        },
+        {
+          "rank": 5,
+          "owner": "Cory Fowler",
+          "value": 161.48,
+          "season": 2020,
+          "team": "Final, beat Travis Delarosa (161.48\u2013127.94)"
+        }
+      ]
+    },
+    {
+      "id": "po_low",
+      "section": "Playoffs",
+      "title": "Fewest points in a playoff game",
+      "unit": "pts",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Mike Procaccini",
+          "value": 58.24,
+          "season": 2016,
+          "team": "Quarterfinal, lost to Zachary Wellington (58.24\u201392.62)"
+        },
+        {
+          "rank": 2,
+          "owner": "Joe Porcelli",
+          "value": 79.6,
+          "season": 2022,
+          "team": "Semifinal, lost to Matthew Rasp (79.60\u2013110.84)"
+        },
+        {
+          "rank": 3,
+          "owner": "Matthew Rasp",
+          "value": 85.82,
+          "season": 2025,
+          "team": "Semifinal, lost to Steve Rock (85.82\u2013156.20)"
+        },
+        {
+          "rank": 4,
+          "owner": "Steve Rock",
+          "value": 88.76,
+          "season": 2016,
+          "team": "Quarterfinal, lost to Troy Flood (88.76\u201398.08)"
+        },
+        {
+          "rank": 5,
+          "owner": "Thomas Huesser",
+          "value": 90.54,
+          "season": 2018,
+          "team": "Final, lost to Steve Rock (90.54\u2013177.98)"
+        }
+      ]
+    },
+    {
+      "id": "po_blowout",
+      "section": "Playoffs",
+      "title": "Biggest playoff blowout",
+      "unit": "pts",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Steve Rock",
+          "value": 87.44,
+          "season": 2018,
+          "team": "Final, beat Thomas Huesser (177.98\u201390.54)"
+        },
+        {
+          "rank": 2,
+          "owner": "Joe Porcelli",
+          "value": 70.5,
+          "season": 2024,
+          "team": "Semifinal, beat Mike Procaccini (176.28\u2013105.78)"
+        },
+        {
+          "rank": 3,
+          "owner": "Steve Rock",
+          "value": 70.38,
+          "season": 2025,
+          "team": "Semifinal, beat Matthew Rasp (156.20\u201385.82)"
+        },
+        {
+          "rank": 4,
+          "owner": "Travis Delarosa",
+          "value": 56.68,
+          "season": 2023,
+          "team": "Semifinal, beat Tom Muller (148.40\u201391.72)"
+        },
+        {
+          "rank": 5,
+          "owner": "Tom Muller",
+          "value": 50.44,
+          "season": 2025,
+          "team": "Final, beat Steve Rock (167.18\u2013116.74)"
+        }
+      ]
+    },
+    {
+      "id": "po_closest",
+      "section": "Playoffs",
+      "title": "Closest playoff game",
+      "unit": "pts",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Zach Curtis",
+          "value": 0.66,
+          "season": 2017,
+          "team": "Quarterfinal, beat Zachary Wellington (125.76\u2013125.10)"
+        },
+        {
+          "rank": 2,
+          "owner": "Zachary Wellington",
+          "value": 0.68,
+          "season": 2016,
+          "team": "Semifinal, beat Joe Porcelli (126.82\u2013126.14)"
+        },
+        {
+          "rank": 3,
+          "owner": "Zach Curtis",
+          "value": 0.96,
+          "season": 2016,
+          "team": "Semifinal, beat Troy Flood (123.50\u2013122.54)"
+        },
+        {
+          "rank": 4,
+          "owner": "Tom Muller",
+          "value": 1.76,
+          "season": 2025,
+          "team": "Quarterfinal, beat Zach Curtis (121.66\u2013119.90)"
+        },
+        {
+          "rank": 5,
+          "owner": "Joe Porcelli",
+          "value": 2.84,
+          "season": 2021,
+          "team": "Semifinal, beat Zachary Wellington (160.82\u2013157.98)"
+        }
+      ]
+    },
+    {
+      "id": "po_bad_beat",
+      "section": "Playoffs",
+      "title": "Most points in a playoff loss",
+      "unit": "pts",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Zachary Wellington",
+          "value": 157.98,
+          "season": 2021,
+          "team": "Semifinal, lost to Joe Porcelli (157.98\u2013160.82)"
+        },
+        {
+          "rank": 2,
+          "owner": "Zach Curtis",
+          "value": 147.14,
+          "season": 2024,
+          "team": "Semifinal, lost to Zachary Wellington (147.14\u2013157.62)"
+        },
+        {
+          "rank": 3,
+          "owner": "Zachary Wellington",
+          "value": 146.06,
+          "season": 2016,
+          "team": "Final, lost to Zach Curtis (146.06\u2013157.10)"
+        },
+        {
+          "rank": 4,
+          "owner": "Matthew Rasp",
+          "value": 134.22,
+          "season": 2019,
+          "team": "Semifinal, lost to Zachary Wellington (134.22\u2013159.80)"
+        },
+        {
+          "rank": 5,
+          "owner": "Travis Delarosa",
+          "value": 133.1,
+          "season": 2023,
+          "team": "Final, lost to Bill Justis (133.10\u2013136.66)"
+        }
+      ]
+    },
+    {
+      "id": "po_wins",
+      "section": "Playoffs",
+      "title": "Most playoff wins",
+      "unit": "wins",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Zachary Wellington",
+          "value": 8,
+          "team": "8-3 overall"
+        },
+        {
+          "rank": 1,
+          "owner": "Steve Rock",
+          "value": 8,
+          "team": "8-4 overall"
+        },
+        {
+          "rank": 3,
+          "owner": "Travis Delarosa",
+          "value": 6,
+          "team": "6-4 overall"
+        },
+        {
+          "rank": 3,
+          "owner": "Cory Fowler",
+          "value": 6,
+          "team": "6-0 overall"
+        },
+        {
+          "rank": 5,
+          "owner": "Zach Curtis",
+          "value": 5,
+          "team": "5-7 overall"
+        }
+      ]
+    },
+    {
+      "id": "po_trips",
+      "section": "Playoffs",
+      "title": "Most playoff appearances",
+      "unit": "seasons",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Zach Curtis",
+          "value": 8
+        },
+        {
+          "rank": 2,
+          "owner": "Mike Procaccini",
+          "value": 7
+        },
+        {
+          "rank": 3,
+          "owner": "Steve Rock",
+          "value": 6
+        },
+        {
+          "rank": 3,
+          "owner": "Joe Porcelli",
+          "value": 6
+        },
+        {
+          "rank": 3,
+          "owner": "Tom Muller",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "id": "po_finals_lost",
+      "section": "Playoffs",
+      "title": "Most finals lost",
+      "unit": "finals",
+      "entries": [
+        {
+          "rank": 1,
+          "owner": "Thomas Huesser",
+          "value": 2,
+          "team": "2018, 2019"
+        },
+        {
+          "rank": 1,
+          "owner": "Travis Delarosa",
+          "value": 2,
+          "team": "2020, 2023"
+        },
+        {
+          "rank": 1,
+          "owner": "Joe Porcelli",
+          "value": 2,
+          "team": "2021, 2024"
+        },
+        {
+          "rank": 4,
+          "owner": "Zachary Wellington",
+          "value": 1,
+          "team": "2016"
+        },
+        {
+          "rank": 4,
+          "owner": "Zach Curtis",
+          "value": 1,
+          "team": "2017"
+        }
+      ]
+    },
+    {
       "id": "most_txns",
       "section": "Transactions",
       "title": "Most transactions (2019\u20132026)",
@@ -471,8 +858,8 @@
         {
           "rank": 1,
           "owner": "Joe Porcelli",
-          "value": 438,
-          "team": "437 pickups + 1 trades"
+          "value": 439,
+          "team": "438 pickups + 1 trades"
         },
         {
           "rank": 2,
@@ -483,20 +870,20 @@
         {
           "rank": 3,
           "owner": "Matthew Rasp",
-          "value": 317,
-          "team": "317 pickups + 0 trades"
+          "value": 319,
+          "team": "319 pickups + 0 trades"
         },
         {
           "rank": 4,
           "owner": "Tom Muller",
-          "value": 296,
-          "team": "296 pickups + 0 trades"
+          "value": 297,
+          "team": "297 pickups + 0 trades"
         },
         {
           "rank": 5,
           "owner": "Steve Rock",
-          "value": 238,
-          "team": "235 pickups + 3 trades"
+          "value": 239,
+          "team": "236 pickups + 3 trades"
         }
       ]
     },
@@ -526,15 +913,15 @@
         },
         {
           "rank": 4,
-          "owner": "Chris Boswell",
+          "owner": "Hunter Henry",
           "value": 25,
-          "team": "15 adds, 10 drops"
+          "team": "16 adds, 9 drops"
         },
         {
           "rank": 4,
-          "owner": "Mike Gesicki",
+          "owner": "Chris Boswell",
           "value": 25,
-          "team": "14 adds, 11 drops"
+          "team": "15 adds, 10 drops"
         }
       ]
     },
@@ -595,26 +982,26 @@
         },
         {
           "rank": 2,
+          "owner": "Joe Porcelli",
+          "value": 773.0,
+          "team": "8 seasons"
+        },
+        {
+          "rank": 3,
           "owner": "Travis Delarosa",
           "value": 751.0,
           "team": "8 seasons"
         },
         {
-          "rank": 3,
+          "rank": 4,
           "owner": "Bill Justis",
           "value": 741.0,
           "team": "8 seasons"
         },
         {
-          "rank": 4,
+          "rank": 5,
           "owner": "Mike Procaccini",
           "value": 722.0,
-          "team": "8 seasons"
-        },
-        {
-          "rank": 5,
-          "owner": "Joe Porcelli",
-          "value": 720.0,
           "team": "8 seasons"
         }
       ]
@@ -639,20 +1026,20 @@
         },
         {
           "rank": 3,
-          "owner": "Tom Muller",
-          "value": 576.0,
-          "team": "8 seasons"
-        },
-        {
-          "rank": 3,
           "owner": "Zach Curtis",
           "value": 576.0,
           "team": "8 seasons"
         },
         {
+          "rank": 4,
+          "owner": "Tom Muller",
+          "value": 592.0,
+          "team": "8 seasons"
+        },
+        {
           "rank": 5,
           "owner": "Troy Flood",
-          "value": 594.0,
+          "value": 605.0,
           "team": "8 seasons"
         }
       ]
