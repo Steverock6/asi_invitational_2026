@@ -12,7 +12,8 @@ import os
 import re
 from anthropic import Anthropic
 
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = "claude-sonnet-5-5"
+BACKUP_MODEL = "claude-haiku-4-5-20251001"  # only if the main model can't be reached
 
 SYSTEM_PROMPT = """You are DonBot, a robot who posts about a private fantasy football \
 home league in the exact voice of a Donald Trump tweet. Every story is a \
@@ -56,6 +57,12 @@ every year. "managers" tells you who runs each team. You may name managers \
 - Copy history numbers, years and results EXACTLY as written. Never do your \
 own math on them, never flip who won, and never combine two facts into a new \
 claim. "X leads Y 6-4" means X has 6 wins and Y has 4.
+- "series_leader" is the manager AHEAD in the all-time series, and \
+"series_record" is their record. Never credit it to the other manager.
+- For past games, name the season or week ("the 2024 quarterfinal", "back in \
+Week 11"). Never write "last year", "last week" or "weeks ago", and don't \
+name a day of the week. "Last season" is fine only if the fact says it.
+- Write team names exactly as given. Do not blend them with a manager's name.
 - "All-time series including this game" already counts the game you are \
 writing about.
 - You may also be given a LEAGUE HISTORY SHEET covering every title game, \
@@ -135,14 +142,17 @@ def _call_model(client, events, sheet=None, retry_note=None):
 
     Raises ValueError if the response isn't one well-formed story per event.
     """
-    response = client.messages.create(
-        model=MODEL,
-        max_tokens=4000,
-        system=SYSTEM_PROMPT,
-        messages=[{"role": "user", "content": _build_user_prompt(events, sheet, retry_note)}],
-    )
+    request = dict(max_tokens=8000, system=SYSTEM_PROMPT,
+                   messages=[{"role": "user", "content": _build_user_prompt(events, sheet, retry_note)}])
+    try:
+        response = client.messages.create(model=MODEL, **request)
+    except Exception as e:
+        print(f"  Warning: {MODEL} failed ({e}). Using {BACKUP_MODEL}.")
+        response = client.messages.create(model=BACKUP_MODEL, **request)
+    if getattr(response, "usage", None):
+        print(f"  AI usage: {response.usage.input_tokens} tokens in, {response.usage.output_tokens} out.")
 
-    raw_text = response.content[0].text.strip()
+    raw_text = "".join(b.text for b in response.content if getattr(b, "type", "text") == "text").strip()
 
     # Defensive cleanup in case the model wraps the JSON in a code fence
     # despite instructions not to.
@@ -160,7 +170,9 @@ def _call_model(client, events, sheet=None, retry_note=None):
     return [{"headline": str(s["headline"]), "body": str(s.get("body") or "")} for s in stories]
 
 
-# ---- Fact check: every number DonBot writes has to come from what he was given ----
+# ---- Fact check ----
+# Three things get caught: numbers that aren't in the facts, the all-time series
+# credited to the wrong manager, and vague timing like "last year".
 
 # Scores and records ("6-4", "98.08-88.76") count as one number, so "6-4" can't pass
 # just because a 6 and a 4 appear somewhere in the facts.
@@ -196,33 +208,70 @@ def _allowed_numbers(event, sheet):
     return allowed
 
 
-def _made_up_numbers(event, story, sheet):
-    return sorted(_numbers(f"{story['headline']} {story['body']}") - _allowed_numbers(event, sheet))
+VAGUE_TIME = re.compile(r"\blast (?:year|week|month|season)\b|\b\w+ (?:week|month|year|season)s? ago\b", re.I)
+
+
+AHEAD = re.compile(r"\b(?:leads?|leading|owns?|owning|holds?|up|over|ahead|dominat\w+)\b", re.I)
+BEHIND = re.compile(r"\b(?:trails?|trailing|down|behind|chasing)\b", re.I)
+
+
+def _wrong_leader(event, text):
+    """
+    True if a sentence credits the all-time series record to the manager who is behind.
+    Reads the words before the record: "Steve leads Troy 8-6" is about Steve, and so is "Steve's 8-6 edge".
+    """
+    record, leader = event.get("series_record"), event.get("series_leader")
+    if not record:
+        return False
+    names = {}
+    for team, owner in (event.get("managers") or {}).items():
+        for n in {team.strip(), owner, *owner.split()}:
+            names[n.lower()] = owner
+    name = re.compile("|".join(rf"(?<!\w){re.escape(n)}(?!\w)" for n in sorted(names, key=len, reverse=True)), re.I)
+    for sentence in re.split(r"(?<=[.!?])\s+", text.replace("\u2013", "-")):
+        for m in re.finditer(rf"(?<![\d.-]){re.escape(record)}(?![.-]?\d)", sentence):
+            before = sentence[:m.start()]
+            cues = [(c.start(), ahead) for pattern, ahead in ((AHEAD, True), (BEHIND, False))
+                    for c in pattern.finditer(before) if name.search(before[:c.start()])]
+            end, ahead = max(cues) if cues else (len(before), True)
+            people = name.findall(before[:end])
+            if people and (names[people[-1].lower()] == leader) != ahead:
+                return True
+    return False
+
+
+def _problems(event, text, sheet):
+    """Everything in `text` that the facts don't support, as short notes for the rewrite."""
+    out = [f"the number {n} is not in the facts" for n in sorted(_numbers(text) - _allowed_numbers(event, sheet))]
+    if _wrong_leader(event, text):
+        out.append(f"{event['series_leader']} is the one who leads the all-time series {event['series_record']}")
+    facts = json.dumps(event, ensure_ascii=False).lower()
+    out += [f'say the season or week instead of "{t}"' for t in VAGUE_TIME.findall(text) if t.lower() not in facts]
+    return out
 
 
 def _fact_check(client, events, stories, sheet):
-    """Rewrites any story with a number we can't trace, then cuts the sentence if the rewrite still has one."""
-    flagged = {i: bad for i, e in enumerate(events) if (bad := _made_up_numbers(e, stories[i], sheet))}
+    """Asks for a rewrite of any story with a problem, then cuts the sentence if the rewrite still has one."""
+    flagged = {i: bad for i, e in enumerate(events)
+               if (bad := _problems(e, stories[i]["headline"], sheet) + _problems(e, stories[i]["body"], sheet))}
     if not flagged:
         return stories
-    print(f"  Fact check: rewriting {len(flagged)} post(s) with numbers that aren't in the facts: {flagged}")
+    print(f"  Fact check: rewriting {len(flagged)} post(s): {flagged}")
     idx = list(flagged)
-    note = ("Your last draft used these numbers, which are NOT in the facts: "
-            + "; ".join(", ".join(flagged[i]) for i in idx)
-            + ". Rewrite using only numbers copied exactly from each event.")
+    note = ("Your last drafts of these stories had mistakes. Fix them, using only what is in each event:\n"
+            + "\n".join(f"Story {k + 1}: {'; '.join(flagged[i])}." for k, i in enumerate(idx)))
     try:
         for i, story in zip(idx, _call_model(client, [events[i] for i in idx], sheet, note)):
             stories[i] = story
     except Exception as e:
         print(f"  Warning: rewrite failed ({e}).")
     for i in idx:
-        allowed = _allowed_numbers(events[i], sheet)
         sentences = re.split(r"(?<=[.!?])\s+", stories[i]["body"])
-        kept = [s for s in sentences if _numbers(s) <= allowed]
+        kept = [s for s in sentences if not _problems(events[i], s, sheet)]
         if len(kept) < len(sentences):
             print(f"  Fact check: cut {len(sentences) - len(kept)} sentence(s) from post {i + 1}.")
             stories[i]["body"] = " ".join(kept)
-        if not _numbers(stories[i]["headline"]) <= allowed:
+        if _problems(events[i], stories[i]["headline"], sheet):
             print(f"  Fact check: dropped the headline of post {i + 1}.")
             stories[i]["headline"] = _plain_headline(events[i])
     return stories

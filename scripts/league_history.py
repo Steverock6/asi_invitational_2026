@@ -236,6 +236,11 @@ class History:
         score = f"{max(a, b)}-{min(a, b)}{tail}"
         return f"{lead} leads {score}" if short else f"{lead} leads {trail} {score}"
 
+    def series_leader(self, x, y):
+        """(leader, '8-6'), or None if it's tied or they've never played. Used to fact-check DonBot."""
+        a, b, _ = self._tally(self.meetings(x, y), x, y)
+        return None if a == b else (x if a > b else y, f"{max(a, b)}-{min(a, b)}")
+
     def card_lines(self, x, y):
         """Two or three short lines for a matchup card on the site."""
         games = self.meetings(x, y)
@@ -265,7 +270,8 @@ class History:
         playoff = [g for g in games if g["playoff"] and g["winner"]]
         for g in playoff[::-1][:4]:
             w = self._winner(g)
-            facts.append(f"They met in the {g['season']} {g['round']}: {w} beat {y if w == x else x} {self._score(g)}.")
+            when = " (last season)" if g["season"] == self.seasons[-1] - 1 else ""
+            facts.append(f"They met in the {g['season']} {g['round']}{when}: {w} beat {y if w == x else x} {self._score(g)}.")
         if not playoff:
             facts.append("They had never met in the playoffs before this." if just_played
                          else "They have never met in the playoffs.")
@@ -361,6 +367,9 @@ def attach_history(events, history, owner_by_team):
             if all(t in owner_by_team for t in pair):
                 x, y = (owner_by_team[t] for t in pair)
                 facts += history.facts_between(x, y, just_played=played)
+                lead = history.series_leader(x, y)
+                if lead:
+                    e["series_leader"], e["series_record"] = lead
                 if e.get("is_playoff") or not played:
                     facts += [history.resume(x), history.resume(y)]
                 if played and e.get("is_playoff"):
