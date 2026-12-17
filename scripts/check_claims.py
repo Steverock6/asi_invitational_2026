@@ -24,7 +24,7 @@ for year in range(2019, int(os.environ["LEAGUE_YEAR"]) + 1):
     print("FA adds by week", sorted(Counter(t.get("scoringPeriodId") for t in tx.values() if t["type"] == "FREEAGENT" and t.get("status") == "EXECUTED" and added_player(t)).items()))
     rows = [t for t in tx.values() if (t.get("scoringPeriodId") or 0) >= (weeks[0] - 1) and added_player(t) and (t["type"] != "FREEAGENT" or t["teamId"] not in made or lost.get(t["teamId"], 99) < t["scoringPeriodId"])]
     for t in sorted(rows, key=lambda t: (t["scoringPeriodId"], added_player(t), t.get("status") != "EXECUTED")):
-        if t.get("status") == "PENDING": continue
+        if t.get("status") != "PENDING" or year == int(os.environ["LEAGUE_YEAR"]): continue  # leftovers from finished seasons only
         ms = t.get("processDate") or t.get("proposedDate") or 0
         w, tm = t["scoringPeriodId"], t["teamId"]
         st = "IN " if tm in made and lost.get(tm, 99) >= w else "OUT"
