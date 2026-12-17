@@ -12,7 +12,7 @@ on:
 
 # Needed so it can save the image back to the repository.
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   spoilers:
@@ -32,13 +32,4 @@ jobs:
           LEAGUE_YEAR: ${{ secrets.LEAGUE_YEAR }}
           ESPN_S2: ${{ secrets.ESPN_S2 }}
           ESPN_SWID: ${{ secrets.ESPN_SWID }}
-        run: python scripts/find_spoilers.py
-      - name: Save the image
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/playoff_spoilers.png data/playoff_spoilers.json
-          git diff --staged --quiet && exit 0
-          git commit -m "Playoff spoilers image"
-          git pull --rebase origin main
-          git push
+        run: python scripts/check_claims.py
