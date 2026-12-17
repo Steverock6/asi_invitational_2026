@@ -1,0 +1,249 @@
+{
+ "covered": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026
+ ],
+ "not_covered": [],
+ "seasons": [
+  {
+   "season": 2019,
+   "winning_claims": 130,
+   "losing_claims": 93,
+   "losing_claims_with_player": 93,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Bill Justis",
+     "Joe Pencell",
+     "Matthew Rasp",
+     "Steve Rock",
+     "Thomas Huesser",
+     "Zachary Wellington"
+    ],
+    "Semifinals": [
+     "Joe Pencell",
+     "Matthew Rasp",
+     "Thomas Huesser",
+     "Zachary Wellington"
+    ],
+    "Championship": [
+     "Thomas Huesser",
+     "Zachary Wellington"
+    ]
+   },
+   "spoilers": []
+  },
+  {
+   "season": 2020,
+   "winning_claims": 94,
+   "losing_claims": 86,
+   "losing_claims_with_player": 86,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Bill Justis",
+     "Cory Fowler",
+     "Mike Proc",
+     "Tom Muller",
+     "Travis Delarosa",
+     "Zach Curtis"
+    ],
+    "Semifinals": [
+     "Bill Justis",
+     "Cory Fowler",
+     "Tom Muller",
+     "Travis Delarosa"
+    ],
+    "Championship": [
+     "Cory Fowler",
+     "Travis Delarosa"
+    ]
+   },
+   "spoilers": []
+  },
+  {
+   "season": 2021,
+   "winning_claims": 124,
+   "losing_claims": 88,
+   "losing_claims_with_player": 88,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Cory Fowler",
+     "Joe Porcelli",
+     "Matthew Rasp",
+     "Tom Muller",
+     "Travis Delarosa",
+     "Zachary Wellington"
+    ],
+    "Semifinals": [
+     "Cory Fowler",
+     "Joe Porcelli",
+     "Matthew Rasp",
+     "Zachary Wellington"
+    ],
+    "Championship": [
+     "Cory Fowler",
+     "Joe Porcelli"
+    ]
+   },
+   "spoilers": []
+  },
+  {
+   "season": 2022,
+   "winning_claims": 126,
+   "losing_claims": 88,
+   "losing_claims_with_player": 88,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Joe Porcelli",
+     "Matthew Rasp",
+     "Mike Procaccini",
+     "Steve Rock",
+     "Tom Muller",
+     "Zach Curtis"
+    ],
+    "Semifinals": [
+     "Joe Porcelli",
+     "Matthew Rasp",
+     "Steve Rock",
+     "Zach Curtis"
+    ],
+    "Championship": [
+     "Matthew Rasp",
+     "Steve Rock"
+    ]
+   },
+   "spoilers": []
+  },
+  {
+   "season": 2023,
+   "winning_claims": 87,
+   "losing_claims": 65,
+   "losing_claims_with_player": 65,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Bill Justis",
+     "Joe Porcelli",
+     "Mike Procaccini",
+     "Tom Muller",
+     "Travis Delarosa",
+     "Zach Curtis"
+    ],
+    "Semifinals": [
+     "Bill Justis",
+     "Mike Procaccini",
+     "Tom Muller",
+     "Travis Delarosa"
+    ],
+    "Championship": [
+     "Bill Justis",
+     "Travis Delarosa"
+    ]
+   },
+   "spoilers": []
+  },
+  {
+   "season": 2024,
+   "winning_claims": 106,
+   "losing_claims": 70,
+   "losing_claims_with_player": 70,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Bill Justis",
+     "Joe Porcelli",
+     "Mike Procaccini",
+     "Tom Muller",
+     "Zach Curtis",
+     "Zachary Wellington"
+    ],
+    "Semifinals": [
+     "Joe Porcelli",
+     "Mike Procaccini",
+     "Zach Curtis",
+     "Zachary Wellington"
+    ],
+    "Championship": [
+     "Joe Porcelli",
+     "Zachary Wellington"
+    ]
+   },
+   "spoilers": []
+  },
+  {
+   "season": 2025,
+   "winning_claims": 104,
+   "losing_claims": 68,
+   "losing_claims_with_player": 68,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Matthew Rasp",
+     "Steve Rock",
+     "Thomas Huesser",
+     "Tom Muller",
+     "Travis Delarosa",
+     "Zach Curtis"
+    ],
+    "Semifinals": [
+     "Matthew Rasp",
+     "Steve Rock",
+     "Thomas Huesser",
+     "Tom Muller"
+    ],
+    "Championship": [
+     "Steve Rock",
+     "Tom Muller"
+    ]
+   },
+   "spoilers": []
+  },
+  {
+   "season": 2026,
+   "winning_claims": 115,
+   "losing_claims": 94,
+   "losing_claims_with_player": 94,
+   "title_hunt": {
+    "Quarterfinals": [
+     "Bill Justis",
+     "Brian Nale",
+     "Matthew Rasp",
+     "Mike Procaccini",
+     "Steve Rock",
+     "Tom Muller",
+     "Troy Flood"
+    ]
+   },
+   "spoilers": [
+    {
+     "season": 2026,
+     "week": 15,
+     "round": "Quarterfinals",
+     "winner": "Joe Porcelli",
+     "winner_status": "missed the playoffs",
+     "player": "Sean Tucker",
+     "bid": 53,
+     "beat": [
+      {
+       "owner": "Matthew Rasp",
+       "bid": 37,
+       "reason": "outbid"
+      },
+      {
+       "owner": "Steve Rock",
+       "bid": 19,
+       "reason": "outbid"
+      },
+      {
+       "owner": "Tom Muller",
+       "bid": 4,
+       "reason": "outbid"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
