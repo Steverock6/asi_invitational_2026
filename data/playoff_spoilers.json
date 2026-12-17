@@ -36,6 +36,12 @@
      "Zachary Wellington"
     ]
    },
+   "eliminated_before_week": {
+    "Cory Fowler": 11,
+    "Mike Procaccini": 12,
+    "Troy Flood": 13,
+    "Travis Delarosa": 13
+   },
    "spoilers": []
   },
   {
@@ -62,6 +68,12 @@
      "Cory Fowler",
      "Travis Delarosa"
     ]
+   },
+   "eliminated_before_week": {
+    "Troy Flood": 12,
+    "Joe Pencell": 12,
+    "Steve Rock": 12,
+    "Matthew Rasp": 12
    },
    "spoilers": []
   },
@@ -90,6 +102,9 @@
      "Joe Porcelli"
     ]
    },
+   "eliminated_before_week": {
+    "Thomas Huesser": 14
+   },
    "spoilers": []
   },
   {
@@ -116,6 +131,12 @@
      "Matthew Rasp",
      "Steve Rock"
     ]
+   },
+   "eliminated_before_week": {
+    "Travis Delarosa": 12,
+    "Cory Fowler": 13,
+    "Bill Justis": 14,
+    "Zachary Wellington": 14
    },
    "spoilers": []
   },
@@ -144,6 +165,10 @@
      "Travis Delarosa"
     ]
    },
+   "eliminated_before_week": {
+    "Troy Flood": 13,
+    "Steve Rock": 13
+   },
    "spoilers": []
   },
   {
@@ -171,7 +196,67 @@
      "Zachary Wellington"
     ]
    },
-   "spoilers": []
+   "eliminated_before_week": {
+    "Thomas Huesser": 11,
+    "Cory Fowler": 14,
+    "Steve Rock": 14,
+    "Matthew Rasp": 14,
+    "Travis Delarosa": 14
+   },
+   "spoilers": [
+    {
+     "season": 2024,
+     "week": 14,
+     "round": "Regular season",
+     "winner": "Thomas Huesser",
+     "winner_status": "already eliminated at 2-11",
+     "player": "Isaac Guerendo",
+     "bid": 84,
+     "beat": [
+      {
+       "owner": "Zachary Wellington",
+       "bid": 75,
+       "reason": "outbid"
+      },
+      {
+       "owner": "Joe Porcelli",
+       "bid": 61,
+       "reason": "outbid"
+      },
+      {
+       "owner": "Tom Muller",
+       "bid": 51,
+       "reason": "outbid"
+      },
+      {
+       "owner": "Mike Procaccini",
+       "bid": 48,
+       "reason": "outbid"
+      },
+      {
+       "owner": "Bill Justis",
+       "bid": 12,
+       "reason": "outbid"
+      }
+     ]
+    },
+    {
+     "season": 2024,
+     "week": 14,
+     "round": "Regular season",
+     "winner": "Thomas Huesser",
+     "winner_status": "already eliminated at 2-11",
+     "player": "Nick Folk",
+     "bid": 1,
+     "beat": [
+      {
+       "owner": "Bill Justis",
+       "bid": 1,
+       "reason": "outbid"
+      }
+     ]
+    }
+   ]
   },
   {
    "season": 2025,
@@ -198,6 +283,12 @@
      "Tom Muller"
     ]
    },
+   "eliminated_before_week": {
+    "Cory Fowler": 14,
+    "Joe Porcelli": 14,
+    "Mike Procaccini": 14,
+    "Zachary Wellington": 14
+   },
    "spoilers": []
   },
   {
@@ -216,7 +307,29 @@
      "Troy Flood"
     ]
    },
+   "eliminated_before_week": {
+    "Zachary Wellington": 11,
+    "John Lansing": 12,
+    "Cory Fowler": 13,
+    "Joe Porcelli": 14
+   },
    "spoilers": [
+    {
+     "season": 2026,
+     "week": 13,
+     "round": "Regular season",
+     "winner": "Cory Fowler",
+     "winner_status": "already eliminated at 3-9",
+     "player": "Malachi Fields",
+     "bid": 13,
+     "beat": [
+      {
+       "owner": "Matthew Rasp",
+       "bid": 2,
+       "reason": "outbid"
+      }
+     ]
+    },
     {
      "season": 2026,
      "week": 15,
