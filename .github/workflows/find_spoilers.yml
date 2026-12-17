@@ -1,0 +1,44 @@
+name: Find Spoilers
+
+# Run it any time from the Actions tab. It also runs by itself when this
+# checker is added or changed on main.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/find_spoilers.py
+      - .github/workflows/find_spoilers.yml
+
+# Needed so it can save the image back to the repository.
+permissions:
+  contents: write
+
+jobs:
+  spoilers:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt pillow
+      - name: Install the image font
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter
+        continue-on-error: true
+      - name: Find spoilers
+        env:
+          LEAGUE_ID: ${{ secrets.LEAGUE_ID }}
+          LEAGUE_YEAR: ${{ secrets.LEAGUE_YEAR }}
+          ESPN_S2: ${{ secrets.ESPN_S2 }}
+          ESPN_SWID: ${{ secrets.ESPN_SWID }}
+        run: python scripts/find_spoilers.py
+      - name: Save the image
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/playoff_spoilers.png data/playoff_spoilers.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Playoff spoilers image"
+          git pull --rebase origin main
+          git push
