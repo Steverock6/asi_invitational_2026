@@ -1,6 +1,6 @@
 """
-Finds every "playoff spoiler": a waiver claim won during the playoffs by a team
-that was NOT playing for the title, on a player a live playoff team also bid on.
+Finds every "playoff spoiler": a waiver claim won by a team with no shot at the
+title, on a player a playoff team also bid on.
 
 Run it from the Actions tab: "Find Spoilers" -> Run workflow. It writes
   data/playoff_spoilers.png   the image to download and share
@@ -9,8 +9,14 @@ and prints everything in the log.
 
 Only ESPN's championship bracket counts as "the playoffs". The toilet bowl and
 every other consolation game are ignored, so a team is OUT of the title hunt if it
+  - was already mathematically eliminated during the regular season, or
   - missed the playoffs (it's in the toilet bowl), or
   - already lost a championship-bracket game, even if it's still playing for a place.
+
+"Mathematically eliminated" means no mix of results in the games left could get it
+into the playoffs, even if it won every Points For tiebreaker. During the regular
+season the team it beat has to be one that went on to make the playoffs; during the
+playoffs it has to be one still alive that week.
 """
 
 import json
@@ -19,6 +25,7 @@ import os
 from collections import defaultdict
 
 from espn_api.football import League
+from scipy.optimize import Bounds, LinearConstraint, milp
 
 from playoffs import round_title
 from transactions import _owner_by_team_id, _Players
@@ -89,6 +96,65 @@ def playoff_picture(league):
     return weeks, made, lost
 
 
+def _can_still_make_it(team, wins, games_left, spots):
+    """Is there any way for this team to finish in a playoff spot? It wins out and wins every tiebreaker;
+    then we look for the results elsewhere that leave the fewest teams with more wins than it."""
+    best = wins[team] + sum(team in g for g in games_left)
+    others = [t for t in wins if t != team]
+    if sum(wins[t] > best for t in others) >= spots:
+        return False
+    games = [g for g in games_left if team not in g]
+    if not games:
+        return True
+    # one 0/1 choice per game (1 = first team wins), plus one 0/1 flag per team that ends up ahead
+    n, size = len(games), len(games) + len(others)
+    rows, limits = [], []
+    for k, t in enumerate(others):
+        row, base = [0] * size, wins[t]
+        for i, (a, b) in enumerate(games):
+            if t == a:
+                row[i] = 1
+            elif t == b:
+                row[i] = -1
+                base += 1
+        row[n + k] = -len(games_left) - len(wins) * 20
+        rows.append(row)
+        limits.append(best - base)
+    result = milp([0] * n + [1] * len(others), integrality=[1] * size, bounds=Bounds(0, 1),
+                  constraints=LinearConstraint(rows, ub=limits))
+    if not result.success:
+        raise RuntimeError(f"elimination math failed: {result.message}")
+    return round(result.fun) < spots
+
+
+def elimination_weeks(league, made):
+    """{team id: {week: record going into it}} for every week a team was already eliminated."""
+    reg, spots = league.settings.reg_season_count, int(league.settings.playoff_team_count or 0)
+    games = [g for g in get(league, {"view": "mMatchupScore"}).get("schedule") or []
+             if g["matchupPeriodId"] <= reg and (g.get("home") or {}).get("teamId") and (g.get("away") or {}).get("teamId")]
+    out = {}
+    for week in range(reg, 1, -1):  # once a team is out it stays out, so work backwards
+        wins, losses = {t.team_id: 0 for t in league.teams}, {t.team_id: 0 for t in league.teams}
+        left = []
+        for g in games:
+            home, away = g["home"]["teamId"], g["away"]["teamId"]
+            if g["matchupPeriodId"] >= week:
+                left.append((home, away))
+            elif g.get("winner") in ("HOME", "AWAY"):
+                w, l = (home, away) if g["winner"] == "HOME" else (away, home)
+                wins[w] += 1
+                losses[l] += 1
+            else:  # a tie is half a win each
+                for t in (home, away):
+                    wins[t] += 0.5
+                    losses[t] += 0.5
+        for t in wins:
+            if t not in made and (week == reg or week + 1 in out.get(t, {})) \
+                    and not _can_still_make_it(t, wins, left, spots):
+                out.setdefault(t, {})[week] = f"{wins[t]:g}-{losses[t]:g}"
+    return out
+
+
 def same_run(win, other):
     a, b = win.get("processDate"), other.get("processDate")
     if a and b:
@@ -100,6 +166,7 @@ def season_spoilers(league):
     """Everything worth knowing about one season."""
     claims = waiver_claims(league)
     weeks, made, lost = playoff_picture(league)
+    eliminated = elimination_weeks(league, made)
     owner, players = _owner_by_team_id(league), _Players(league)
 
     def alive(team_id, week):
@@ -114,7 +181,16 @@ def season_spoilers(league):
     for player, bids in by_player.items():
         for win in bids:
             week, team = win.get("scoringPeriodId") or 0, win.get("teamId")
-            if win["status"] != "EXECUTED" or week not in weeks or alive(team, week):
+            if win["status"] != "EXECUTED":
+                continue
+            if week in weeks:
+                if alive(team, week):
+                    continue
+                rnd = round_title(weeks, week)
+                why = f"lost in the {round_title(weeks, lost[team])}" if team in made else "missed the playoffs"
+            elif week in eliminated.get(team, {}):
+                rnd, why = "Regular season", f"already eliminated at {eliminated[team][week]}"
+            else:
                 continue
             beaten = {}  # a team can put in several claims on one player; keep its best
             for b in bids:
@@ -128,10 +204,9 @@ def season_spoilers(league):
             spoilers.append({
                 "season": int(league.year),
                 "week": week,
-                "round": round_title(weeks, week),
+                "round": rnd,
                 "winner": owner.get(team, "Unknown"),
-                "winner_status": f"lost in the {round_title(weeks, lost[team])}" if team in made
-                                 else "missed the playoffs",
+                "winner_status": why,
                 "player": players.name(player),
                 "bid": win.get("bidAmount") or 0,
                 "beat": [{"owner": owner.get(b["teamId"], "Unknown"), "bid": b.get("bidAmount") or 0,
@@ -147,6 +222,7 @@ def season_spoilers(league):
         "losing_claims_with_player": sum(added_player(c) is not None for c in losing),
         "title_hunt": {round_title(weeks, w): sorted(owner.get(t, "?") for t in made if alive(t, w))
                        for w in weeks if w == weeks[0] or w - 1 in lost.values()},  # skip rounds not set yet
+        "eliminated_before_week": {owner.get(t, "?"): min(w) for t, w in sorted(eliminated.items(), key=lambda x: min(x[1]))},
         "spoilers": spoilers,
     }
 
@@ -191,9 +267,9 @@ def draw_image(spoilers, seasons, not_judged, path):
     span = f"{min(seasons)}\u2013{max(seasons)}" if len(seasons) > 1 else "".join(map(str, seasons)) or "No seasons"
     f_note, f_small = _font("Regular", 27), _font("SemiBold", 25)
     f_row, f_bid = _font("SemiBold", 33), _font("Bold", 33)
-    intro = _wrap(probe, "Waiver players won during the playoffs by someone out of the title hunt, "
-                         "over someone still in it.", _font("Regular", 31), W - 2 * PAD)
-    notes = "Title hunt means the championship bracket only. The toilet bowl doesn't count."
+    intro = _wrap(probe, "Waiver players won by someone with no shot at the title, over a playoff team that also bid.", _font("Regular", 31), W - 2 * PAD)
+    notes = ("Regular season: the winner was already mathematically eliminated. Playoffs: only the "
+             "championship bracket counts, not the toilet bowl.")
     if not_judged:
         notes += f" ESPN has no losing bids for {', '.join(map(str, not_judged))}, so those seasons aren't covered."
     notes = _wrap(probe, notes, f_note, W - 2 * PAD)
@@ -226,7 +302,8 @@ def draw_image(spoilers, seasons, not_judged, path):
         status = f"({s['winner_status']})"
         d.text((x, y + 186), status, font=_fit(d, status, "Regular", 28, right - x), fill=DIM, anchor="ls")
         d.line((left, y + 214, right, y + 214), fill=LINE, width=2)
-        d.text((left, y + 232), "BEAT (STILL IN THE TITLE HUNT)", font=f_small, fill=RED)
+        d.text((left, y + 232), "BEAT (MADE THE PLAYOFFS)" if s["round"] == "Regular season"
+               else "BEAT (STILL IN THE TITLE HUNT)", font=f_small, fill=RED)
         for i, b in enumerate(s["beat"]):
             base = y + 304 + 48 * i
             d.text((left, base), b["owner"], font=f_row, fill=TEXT, anchor="ls")
@@ -262,9 +339,10 @@ def main():
               f"{s['losing_claims']} losing claims ({s['losing_claims_with_player']} with a player attached)")
         for rnd, names in s["title_hunt"].items():
             print(f"    {rnd}, still in it: {', '.join(names)}")
+        print(f"    Eliminated before the playoffs (from week): {s['eliminated_before_week'] or 'nobody'}")
         for x in s["spoilers"]:
             beat = ", ".join(f"{b['owner']} ${b['bid']} ({b['reason']})" for b in x["beat"])
-            print(f"    ** {x['round']}: {x['winner']} ({x['winner_status']}) won {x['player']} for ${x['bid']} over {beat}")
+            print(f"    ** {x['round']}: {x['winner']} ({x['winner_status']}) won {x['player']} in Week {x['week']} for ${x['bid']} over {beat}")
     if failed:
         # don't replace a good image with one that's quietly missing seasons
         raise SystemExit(f"\nStopped: couldn't load {', '.join(map(str, failed))}. Nothing was saved. Try running it again.")
