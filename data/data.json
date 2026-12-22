@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-16T19:03:20.444646+00:00",
+  "generated_at": "2026-12-22T14:47:07.300615+00:00",
   "league_name": "The Adam Szachara Invitational",
-  "current_week": 15,
-  "last_completed_week": 14,
-  "upcoming_week": 15,
+  "current_week": 16,
+  "last_completed_week": 15,
+  "upcoming_week": 16,
   "playoff_spots": 7,
   "teams": {
     "For Jaxson": {
@@ -727,68 +727,56 @@
   ],
   "news": [
     {
-      "headline": "The Playoff Field Is SET. Believe Me!",
-      "body": "The bracket is FINAL! For Jaxson is the 1 seed with the bye and 33% title odds, and Who?? is next at 19%. Rashee, Sell Your Jameson! and six other teams are OUT. Sad!",
-      "type": "playoff_field_set",
+      "headline": "RB Graveyard STUNS Jacob's Right Hook. Tremendous Upset!",
+      "body": "Tom Muller's RB Graveyard, the 5 seed, stunned the 4 seed Jacob's Right Hook 141.24-116.90, and Mike Procaccini's season is OVER! That's revenge for the 2024 quarterfinal, when Mike beat Tom, and now it's on to For Jaxson in the semifinal. Big league!",
+      "type": "playoff_result",
       "source": "auto"
     },
     {
-      "headline": "Jacob's Right Hook vs RB Graveyard Is a TOSS-UP!",
-      "body": "The 4 seed meets the 5 seed, and the odds are 51% to 49%! Mike Procaccini beat Tom Muller 115.76-85.30 in 2026 Week 4, but Tom owns the 2025 title. Big league!",
+      "headline": "Who?? DESTROYED Silence of the Lamb. Tremendous Revenge!",
+      "body": "Matthew Rasp's Who?? got REVENGE for Week 11, crushing Silence of the Lamb 161.04-102.34. That's a 58.7 point margin! The 2 seed sends Brian Nale's 7 seed home and moves on to Hair of the Dog in the semifinal. Season OVER. Sad!",
+      "type": "playoff_result",
+      "source": "auto"
+    },
+    {
+      "headline": "Hair of the Dog Beats Jefferson Airplane. Steve Is WINNING!",
+      "body": "Steve Rock's Hair of the Dog, the 3 seed, beat Jefferson Airplane 120.54-103.98 and sent Troy Flood home! Steve now leads Troy 9-6 all-time, and he beat him in the 2018 quarterfinal too. Who?? is next in the semifinal. Big league!",
+      "type": "playoff_result",
+      "source": "auto"
+    },
+    {
+      "headline": "For Jaxson vs. RB Graveyard. A HUGE Semifinal!",
+      "body": "Bill Justis's For Jaxson, the 1 seed, hosts Tom Muller's RB Graveyard, the 5 seed, with win odds of 59% to 41%! Tom leads the series 9-8, but Bill won in 2026 Week 5, 151.54-118.64, and they have never met in the playoffs. Must-watch, believe me!",
       "type": "playoff_preview",
       "source": "auto"
     },
     {
-      "headline": "Who?? vs Silence of the Lamb Is NOT a Gimme!",
-      "body": "Who?? is the 2 seed at 63%, but Brian Nale beat Matthew Rasp 113.38-89.96 in 2026 Week 11! Silence of the Lamb sits at 37% and Brian has never played a playoff game. Upset alert, believe me!",
+      "headline": "Who?? vs. Hair of the Dog. Revenge Game, Folks!",
+      "body": "Matthew Rasp's Who?? (56%) hosts Steve Rock's Hair of the Dog (44%) in the semifinal! Steve leads the series 11-3, but Matthew won in 2026 Week 13, 109.08-102.82. Everybody knows it, this one is going to be HUGE!",
       "type": "playoff_preview",
       "source": "auto"
     },
     {
-      "headline": "Troy Flood Wants REVENGE on Steve Rock!",
-      "body": "Troy Flood beat Steve Rock in the 2016 quarterfinal, but Steve crushed him 136.26-87.10 in 2026 Week 11. Hair of the Dog has 55% odds, Jefferson Airplane 45%. Nobody does it better, Steve!",
-      "type": "playoff_preview",
+      "headline": "RB Graveyard Drops $16 on Ka'imi Fairbairn. Smart Deal?",
+      "body": "Tom Muller's RB Graveyard spent 16 FAAB dollars on Ka'imi Fairbairn! That's not a lot of money, and Tom is a 2025 champion, so many people are saying it's a SMART deal. Nobody does it better!",
+      "type": "big_waiver_bid",
       "source": "auto"
     },
     {
-      "headline": "Nabers B. Tuten SHOCKS Hair of the Dog! Tremendous!",
-      "body": "Nabers B. Tuten, ranked 8 in the power rankings, beat the 3-ranked Hair of the Dog 125.8-111.16! Travis Delarosa got payback for that 170.36-100.16 beating from Steve Rock in 2026 Week 1. Fake news never saw it coming. Big upset!",
-      "type": "upset",
+      "headline": "Jacob's Right Hook Benches Bo Nix. TOTAL Disaster!",
+      "body": "Mike Procaccini left Bo Nix on the bench in a playoff game, and Bo scored 21.04 points! Mike is 1-8 in playoff games, so maybe it's not shocking, believe me. Sad!",
+      "type": "bench_blunder",
       "source": "auto"
     },
     {
-      "headline": "Rashee, Sell Your Jameson! DEMOLISHES LaPorta Rico!",
-      "body": "Rashee, Sell Your Jameson! won 142.88-50.16, a 92.7-point massacre! Cory Fowler got revenge on John Lansing for the 2026 Week 1 loss, and the series is tied 1-1. Total disaster for Annexation of LaPorta Rico!",
-      "type": "blowout",
+      "headline": "Caleb Williams Scores 32.54! The GREATEST Performance!",
+      "body": "Caleb Williams put up 32.54 points for Steve Rock's Hair of the Dog, the top-scoring starter in the league in Week 15! Steve already has 2 titles (2018, 2022) and he wants a third. Tremendous!",
+      "type": "player_of_the_week",
       "source": "auto"
     },
     {
-      "headline": "For Jaxson Scores 155.14. Nobody Does It Better!",
-      "body": "For Jaxson had the HIGH score of Week 14 and beat Sack Lunch 155.14-140.78! Bill Justis won the 2023 title, and he looks like a winner again. Believe me. WINNING!",
-      "type": "weekly_high_score",
-      "source": "auto"
-    },
-    {
-      "headline": "LaPorta Rico Scores 50.16. A TOTAL Disaster!",
-      "body": "Annexation of LaPorta Rico put up 50.16 in Week 14 and lost to Rashee, Sell Your Jameson! 50.16-142.88. That is the 3rd-lowest regular-season score in league history! John Lansing is 3-11 in his first season. Sad!",
-      "type": "weekly_low_score",
-      "source": "auto"
-    },
-    {
-      "headline": "Sack Lunch Got ROBBED in Week 14. Very Unfair!",
-      "body": "Sack Lunch scored 140.78 and outscored 10 of 13 other teams, yet lost to For Jaxson 140.78-155.14! Zachary Wellington deserved better. Everybody knows it. Very unfair!",
-      "type": "bad_beat",
-      "source": "auto"
-    },
-    {
-      "headline": "Sack Lunch Has Lost 8 in a ROW. Not Good!",
-      "body": "Sack Lunch is 1-13 with eight straight losses! Zachary Wellington has 2 titles (2019, 2024), but this season is a total disaster. Many people are saying rebuild. Sad!",
-      "type": "losing_streak",
-      "source": "auto"
-    },
-    {
-      "headline": "DonBot's Lock of the Week Is HUGE. Believe Me!",
-      "body": "I'm 56-35 this season, and the Fake News never gives me credit! My Week 15 lock is Who?? over Silence of the Lamb, 63% confidence. Jacob's Right Hook vs RB Graveyard is a total toss-up. WINNING!",
+      "headline": "DonBot Is 58-36. Like Nobody Has Ever Seen!",
+      "body": "My season pick record is 58-36, and many people are saying that's incredible! My semifinal lock is For Jaxson over RB Graveyard at 59% confidence, while Who?? vs. Hair of the Dog is a total toss-up. Fake news won't tell you that. WINNING!",
       "type": "donbot_picks",
       "source": "auto"
     }
@@ -798,142 +786,162 @@
       "key": "top_dog",
       "title": "Top Dog",
       "blurb": "Highest score of the week",
-      "team": "For Jaxson",
-      "value": "155.14 pts",
-      "detail": "beat Sack Lunch 155.14-140.78"
-    },
-    {
-      "key": "low_energy",
-      "title": "Low Energy",
-      "blurb": "Lowest score of the week",
-      "team": "Annexation of LaPorta Rico ",
-      "value": "50.16 pts",
-      "detail": "lost to Rashee, Sell Your Jameson! 50.16-142.88"
-    },
-    {
-      "key": "blowout",
-      "title": "Biggest Beatdown",
-      "blurb": "Largest margin of victory",
-      "team": "Rashee, Sell Your Jameson!",
-      "value": "+92.72",
-      "detail": "beat Annexation of LaPorta Rico  142.88-50.16"
+      "team": "Who??",
+      "value": "161.04 pts",
+      "detail": "beat Silence of the Lamb 161.04-102.34"
     },
     {
       "key": "photo_finish",
       "title": "Photo Finish",
       "blurb": "Closest game of the week",
-      "team": "Jacob's Right Hook",
-      "value": "+13.36",
-      "detail": "beat Who?? 146.10-132.74"
-    },
-    {
-      "key": "lucky_duck",
-      "title": "Lucky Duck",
-      "blurb": "Lowest score that still won",
-      "team": "Jefferson Airplane",
-      "value": "102.28 pts",
-      "detail": "beat Combat Knife Bald Eagle 102.28-71.34"
+      "team": "Hair of the Dog",
+      "value": "+16.56",
+      "detail": "beat Jefferson Airplane 120.54-103.98"
     },
     {
       "key": "bad_beat",
       "title": "Bad Beat",
       "blurb": "Highest score that still lost",
-      "team": "Sack Lunch",
-      "value": "140.78 pts",
-      "detail": "outscored 10 of 13 other teams and lost to For Jaxson 140.78-155.14"
+      "team": "Jacob's Right Hook",
+      "value": "116.90 pts",
+      "detail": "outscored 2 of 5 other teams and lost to RB Graveyard 116.90-141.24"
     },
     {
       "key": "mvp",
       "title": "League MVP",
       "blurb": "Top-scoring starter",
-      "team": "Nabers B. Tuten",
-      "value": "42.10 pts",
-      "detail": "Jaxon Smith-Njigba"
+      "team": "Hair of the Dog",
+      "value": "32.54 pts",
+      "detail": "Caleb Williams"
     },
     {
       "key": "bench_blunder",
       "title": "Bench Blunder",
       "blurb": "Most points left on the bench by one player",
-      "team": "Trump Wall",
-      "value": "32.58 pts",
-      "detail": "Justin Herbert rode the bench"
+      "team": "Jacob's Right Hook",
+      "value": "21.04 pts",
+      "detail": "Bo Nix rode the bench"
     }
   ],
   "matchups": [
-    {
-      "home": {
-        "team": "Jacob's Right Hook",
-        "record": "9-5",
-        "power_rank": 4,
-        "avg": 118.1,
-        "win_prob": 51
-      },
-      "away": {
-        "team": "RB Graveyard",
-        "record": "8-6",
-        "power_rank": 5,
-        "avg": 117.6,
-        "win_prob": 49
-      },
-      "pick": "Jacob's Right Hook",
-      "confidence": 51,
-      "history": [
-        "All time: Mike Procaccini leads 7-6",
-        "2024 quarterfinal: Mike Procaccini won 123.20-107.36"
-      ]
-    },
-    {
-      "home": {
-        "team": "Hair of the Dog",
-        "record": "9-5",
-        "power_rank": 3,
-        "avg": 120.5,
-        "win_prob": 55
-      },
-      "away": {
-        "team": "Jefferson Airplane",
-        "record": "8-6",
-        "power_rank": 7,
-        "avg": 116.3,
-        "win_prob": 45
-      },
-      "pick": "Hair of the Dog",
-      "confidence": 55,
-      "history": [
-        "All time: Steve Rock leads 8-6",
-        "2018 quarterfinal: Steve Rock won 114.84-105.08",
-        "2016 quarterfinal: Troy Flood won 98.08-88.76"
-      ]
-    },
     {
       "home": {
         "team": "Who??",
         "record": "9-5",
         "power_rank": 2,
         "avg": 125.7,
-        "win_prob": 63
+        "win_prob": 56
       },
       "away": {
-        "team": "Silence of the Lamb",
-        "record": "8-6",
-        "power_rank": 6,
-        "avg": 113.5,
-        "win_prob": 37
+        "team": "Hair of the Dog",
+        "record": "9-5",
+        "power_rank": 3,
+        "avg": 120.5,
+        "win_prob": 44
       },
       "pick": "Who??",
-      "confidence": 63,
+      "confidence": 56,
       "history": [
-        "All time: Brian Nale leads 1-0",
+        "All time: Steve Rock leads 11-3",
+        "2025 semifinal: Steve Rock won 156.20-85.82",
+        "2022 championship: Steve Rock won 133.66-96.06"
+      ]
+    },
+    {
+      "home": {
+        "team": "For Jaxson",
+        "record": "11-3",
+        "power_rank": 1,
+        "avg": 126.2,
+        "win_prob": 59
+      },
+      "away": {
+        "team": "RB Graveyard",
+        "record": "8-6",
+        "power_rank": 5,
+        "avg": 117.6,
+        "win_prob": 41
+      },
+      "pick": "For Jaxson",
+      "confidence": 59,
+      "history": [
+        "All time: Tom Muller leads 9-8",
         "First playoff meeting",
-        "Last met 2026 Week 11: Brian Nale won 113.38-89.96"
+        "Last met 2026 Week 5: Bill Justis won 151.54-118.64"
       ]
     }
   ],
   "donbot_record": {
-    "wins": 56,
-    "losses": 35
+    "wins": 58,
+    "losses": 36
   },
   "transactions": [
+    {
+      "id": "7d54dc24-a5a2-4817-ba1e-4d1f7e02e4c1",
+      "date": 1797804355196,
+      "kind": "FREE_AGENT",
+      "team": "Trump Wall",
+      "owner": "Thomas Huesser",
+      "adds": [
+        "Jahmyr Gibbs"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "1c413f2c-203b-4c91-b3ae-056c0ef1345b",
+      "date": 1797789539957,
+      "kind": "FREE_AGENT",
+      "team": "For Jaxson",
+      "owner": "Bill Justis",
+      "adds": [
+        "Matt Gay"
+      ],
+      "drops": [
+        "Adonai Mitchell"
+      ],
+      "bid": null
+    },
+    {
+      "id": "6c707f71-7c5a-4838-8ea3-b5a2e79dfa7f",
+      "date": 1797612271590,
+      "kind": "FREE_AGENT",
+      "team": "Hair of the Dog",
+      "owner": "Steve Rock",
+      "adds": [
+        "Brenton Strange"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "268aca8e-4a64-488c-8302-521046ba98f6",
+      "date": 1797550795271,
+      "kind": "FREE_AGENT",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Sean Tucker"
+      ],
+      "drops": [
+        "Chris Rodriguez Jr."
+      ],
+      "bid": null
+    },
+    {
+      "id": "69818184-4b09-4942-8785-3a63143759ba",
+      "date": 1797525218233,
+      "kind": "FREE_AGENT",
+      "team": "Silence of the Lamb",
+      "owner": "Brian Nale",
+      "adds": [
+        "Josh Williams"
+      ],
+      "drops": [
+        "J.J. McCarthy"
+      ],
+      "bid": null
+    },
     {
       "id": "624920d4-0cb6-45c9-afaa-96fb0f8cb6a1",
       "date": 1797430049397,
@@ -991,20 +999,6 @@
       "bid": 16
     },
     {
-      "id": "8b85145d-e93b-4da3-8bae-c9b4bd3f87a2",
-      "date": 1797410386162,
-      "kind": "WAIVER",
-      "team": "Who??",
-      "owner": "Matthew Rasp",
-      "adds": [
-        "J.K. Dobbins"
-      ],
-      "drops": [
-        "Audric Estime"
-      ],
-      "bid": 6
-    },
-    {
       "id": "c232bf01-442f-4a6a-a1be-667e84e93291",
       "date": 1797410386162,
       "kind": "WAIVER",
@@ -1017,6 +1011,20 @@
         "Eagles D/ST"
       ],
       "bid": 11
+    },
+    {
+      "id": "8b85145d-e93b-4da3-8bae-c9b4bd3f87a2",
+      "date": 1797410386162,
+      "kind": "WAIVER",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "J.K. Dobbins"
+      ],
+      "drops": [
+        "Audric Estime"
+      ],
+      "bid": 6
     },
     {
       "id": "bf7513f4-c608-4d41-ac0e-3466eeb50fd4",
@@ -1413,72 +1421,6 @@
         "Commanders D/ST"
       ],
       "bid": null
-    },
-    {
-      "id": "6a728d76-5b14-4d29-9cb2-8721e79c9eaa",
-      "date": 1796217953907,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Anthony Richardson Sr."
-      ],
-      "drops": [
-        "Jack Bech"
-      ],
-      "bid": null
-    },
-    {
-      "id": "f7c5a77f-1d93-41ed-b5ae-08add970a027",
-      "date": 1796217632595,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Bo Nix"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "3c219f35-0040-4356-8289-a69aa9f4b9f0",
-      "date": 1796215650958,
-      "kind": "FREE_AGENT",
-      "team": "Rashee, Sell Your Jameson!",
-      "owner": "Cory Fowler",
-      "adds": [
-        "Brandon McManus"
-      ],
-      "drops": [
-        "Brandon Aiyuk"
-      ],
-      "bid": null
-    },
-    {
-      "id": "d4260de0-cf43-4a5e-aaba-85e1d1c2d05b",
-      "date": 1796202387627,
-      "kind": "WAIVER",
-      "team": "Rashee, Sell Your Jameson!",
-      "owner": "Cory Fowler",
-      "adds": [
-        "Chiefs D/ST"
-      ],
-      "drops": [],
-      "bid": 3
-    },
-    {
-      "id": "284a5003-7bbc-4035-91a3-c536848ebafe",
-      "date": 1796202387627,
-      "kind": "WAIVER",
-      "team": "Silence of the Lamb",
-      "owner": "Brian Nale",
-      "adds": [
-        "Jake Bates"
-      ],
-      "drops": [
-        "Harrison Butker"
-      ],
-      "bid": 2
     }
   ],
   "playoff_race": null,
@@ -1566,16 +1508,38 @@
           {
             "a": 4,
             "b": 5,
-            "winner": null
+            "winner": 5,
+            "a_pts": 116.9,
+            "b_pts": 141.24
           },
           {
             "a": 2,
             "b": 7,
-            "winner": null
+            "winner": 2,
+            "a_pts": 161.04,
+            "b_pts": 102.34
           },
           {
             "a": 3,
             "b": 6,
+            "winner": 3,
+            "a_pts": 120.54,
+            "b_pts": 103.98
+          }
+        ]
+      },
+      {
+        "week": 16,
+        "name": "Semifinals",
+        "games": [
+          {
+            "a": 1,
+            "b": 5,
+            "winner": null
+          },
+          {
+            "a": 2,
+            "b": 3,
             "winner": null
           }
         ]
@@ -1653,9 +1617,8 @@
         "Last met 2026 Week 3: Matthew Rasp won 142.16-84.08"
       ],
       "2-7": [
-        "All time: Brian Nale leads 1-0",
-        "First playoff meeting",
-        "Last met 2026 Week 11: Brian Nale won 113.38-89.96"
+        "All time: tied 1-1",
+        "2026 quarterfinal: Matthew Rasp won 161.04-102.34"
       ],
       "3-4": [
         "All time: Steve Rock leads 7-6",
@@ -1668,7 +1631,8 @@
         "2022 quarterfinal: Steve Rock won 152.16-120.60"
       ],
       "3-6": [
-        "All time: Steve Rock leads 8-6",
+        "All time: Steve Rock leads 9-6",
+        "2026 quarterfinal: Steve Rock won 120.54-103.98",
         "2018 quarterfinal: Steve Rock won 114.84-105.08",
         "2016 quarterfinal: Troy Flood won 98.08-88.76"
       ],
@@ -1678,7 +1642,8 @@
         "Last met 2026 Week 6: Steve Rock won 109.90-95.12"
       ],
       "4-5": [
-        "All time: Mike Procaccini leads 7-6",
+        "All time: tied 7-7",
+        "2026 quarterfinal: Tom Muller won 141.24-116.90",
         "2024 quarterfinal: Mike Procaccini won 123.20-107.36"
       ],
       "4-6": [
@@ -1709,32 +1674,32 @@
     "champion": null,
     "odds": {
       "1": {
-        "title": 33.3,
-        "final": 59.2
+        "title": 31.6,
+        "final": 59.4
       },
       "2": {
-        "title": 19.4,
-        "final": 36.5
+        "title": 29.7,
+        "final": 55.7
       },
       "3": {
-        "title": 12.7,
-        "final": 26.8
+        "title": 21.0,
+        "final": 44.3
       },
       "4": {
-        "title": 9.9,
-        "final": 20.8
+        "title": 0.0,
+        "final": 0.0
       },
       "5": {
-        "title": 9.4,
-        "final": 20.0
+        "title": 17.7,
+        "final": 40.6
       },
       "6": {
-        "title": 8.7,
-        "final": 20.3
+        "title": 0.0,
+        "final": 0.0
       },
       "7": {
-        "title": 6.5,
-        "final": 16.3
+        "title": 0.0,
+        "final": 0.0
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T19:04:21.757944+00:00",
+  "generated": "2026-12-22T14:47:54.645985+00:00",
   "seasons": [
     2016,
     2017,
@@ -508,8 +508,8 @@
         {
           "rank": 3,
           "owner": "Steve Rock",
-          "value": 0.667,
-          "team": "8-4"
+          "value": 0.692,
+          "team": "9-4"
         },
         {
           "rank": 4,
@@ -640,17 +640,17 @@
         },
         {
           "rank": 4,
+          "owner": "Matthew Rasp",
+          "value": 58.7,
+          "season": 2026,
+          "team": "Week 15, beat Brian Nale (161.04\u2013102.34)"
+        },
+        {
+          "rank": 5,
           "owner": "Travis Delarosa",
           "value": 56.68,
           "season": 2023,
           "team": "Semifinal, beat Tom Muller (148.40\u201391.72)"
-        },
-        {
-          "rank": 5,
-          "owner": "Tom Muller",
-          "value": 50.44,
-          "season": 2025,
-          "team": "Final, beat Steve Rock (167.18\u2013116.74)"
         }
       ]
     },
@@ -748,15 +748,15 @@
       "entries": [
         {
           "rank": 1,
+          "owner": "Steve Rock",
+          "value": 9,
+          "team": "9-4 overall"
+        },
+        {
+          "rank": 2,
           "owner": "Zachary Wellington",
           "value": 8,
           "team": "8-3 overall"
-        },
-        {
-          "rank": 1,
-          "owner": "Steve Rock",
-          "value": 8,
-          "team": "8-4 overall"
         },
         {
           "rank": 3,
@@ -786,27 +786,27 @@
       "entries": [
         {
           "rank": 1,
+          "owner": "Mike Procaccini",
+          "value": 8
+        },
+        {
+          "rank": 1,
           "owner": "Zach Curtis",
           "value": 8
         },
         {
-          "rank": 2,
-          "owner": "Mike Procaccini",
+          "rank": 3,
+          "owner": "Steve Rock",
           "value": 7
         },
         {
           "rank": 3,
-          "owner": "Steve Rock",
-          "value": 6
-        },
-        {
-          "rank": 3,
-          "owner": "Joe Porcelli",
-          "value": 6
-        },
-        {
-          "rank": 3,
           "owner": "Tom Muller",
+          "value": 7
+        },
+        {
+          "rank": 5,
+          "owner": "Joe Porcelli",
           "value": 6
         }
       ]
@@ -870,8 +870,8 @@
         {
           "rank": 3,
           "owner": "Matthew Rasp",
-          "value": 319,
-          "team": "319 pickups + 0 trades"
+          "value": 320,
+          "team": "320 pickups + 0 trades"
         },
         {
           "rank": 4,
@@ -882,8 +882,8 @@
         {
           "rank": 5,
           "owner": "Steve Rock",
-          "value": 239,
-          "team": "236 pickups + 3 trades"
+          "value": 240,
+          "team": "237 pickups + 3 trades"
         }
       ]
     },
