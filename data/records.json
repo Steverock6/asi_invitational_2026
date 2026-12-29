@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T17:35:19.634285+00:00",
+  "generated": "2026-12-29T18:01:09.252744+00:00",
   "seasons": [
     2016,
     2017,
@@ -508,8 +508,8 @@
         {
           "rank": 3,
           "owner": "Steve Rock",
-          "value": 0.692,
-          "team": "9-4"
+          "value": 0.643,
+          "team": "9-5"
         },
         {
           "rank": 4,
@@ -519,9 +519,9 @@
         },
         {
           "rank": 5,
-          "owner": "Thomas Huesser",
+          "owner": "Tom Muller",
           "value": 0.5,
-          "team": "3-3"
+          "team": "5-5"
         }
       ]
     },
@@ -750,7 +750,7 @@
           "rank": 1,
           "owner": "Steve Rock",
           "value": 9,
-          "team": "9-4 overall"
+          "team": "9-5 overall"
         },
         {
           "rank": 2,
@@ -858,8 +858,8 @@
         {
           "rank": 1,
           "owner": "Joe Porcelli",
-          "value": 439,
-          "team": "438 pickups + 1 trades"
+          "value": 440,
+          "team": "439 pickups + 1 trades"
         },
         {
           "rank": 2,
@@ -870,20 +870,20 @@
         {
           "rank": 3,
           "owner": "Matthew Rasp",
-          "value": 320,
-          "team": "320 pickups + 0 trades"
+          "value": 323,
+          "team": "323 pickups + 0 trades"
         },
         {
           "rank": 4,
           "owner": "Tom Muller",
-          "value": 297,
-          "team": "297 pickups + 0 trades"
+          "value": 300,
+          "team": "300 pickups + 0 trades"
         },
         {
           "rank": 5,
           "owner": "Steve Rock",
-          "value": 240,
-          "team": "237 pickups + 3 trades"
+          "value": 243,
+          "team": "240 pickups + 3 trades"
         }
       ]
     },

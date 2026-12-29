@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-22T17:34:32.276252+00:00",
+  "generated_at": "2026-12-29T18:00:11.856178+00:00",
   "league_name": "The Adam Szachara Invitational",
-  "current_week": 16,
-  "last_completed_week": 15,
-  "upcoming_week": 16,
+  "current_week": 17,
+  "last_completed_week": 16,
+  "upcoming_week": 17,
   "playoff_spots": 7,
   "teams": {
     "For Jaxson": {
@@ -727,56 +727,38 @@
   ],
   "news": [
     {
-      "headline": "RB Graveyard STUNS the 4 seed. Tremendous Upset!",
-      "body": "RB Graveyard, the 5 seed, beat Jacob's Right Hook 141.24-116.90! Tom Muller got REVENGE for that Week 4 loss, believe me. Jacob's Right Hook's season is OVER, and RB Graveyard heads to the semifinal against For Jaxson. Big league!",
+      "headline": "5 Seed RB Graveyard STUNS the 1 Seed. Tremendous!",
+      "body": "RB Graveyard beat For Jaxson 134.28-129.80 in the semifinal, a 4.48 margin! Tom Muller got REVENGE for the 2026 Week 5 loss to Bill Justis. The top seed is OUT and Graveyard is headed to the championship. Big league!",
       "type": "playoff_result",
       "source": "auto"
     },
     {
-      "headline": "Who?? DESTROYS Silence of the Lamb. A Total Bloodbath!",
-      "body": "Who?? crushed Silence of the Lamb 161.04-102.34 in the quarterfinal! That 161.04 is the 6th-highest playoff score in league history. Matthew Rasp got revenge for Week 11, and Silence of the Lamb's season is OVER. Nobody does it better!",
+      "headline": "Who?? DESTROYS Hair of the Dog. Not even close!",
+      "body": "Who?? beat Hair of the Dog 123.04-101.10 in the semifinal. Matthew Rasp gets REVENGE for the 2025 semifinal loss to Steve Rock! Hair of the Dog's season is OVER, and Who?? moves on to face RB Graveyard for the title. Sad!",
       "type": "playoff_result",
       "source": "auto"
     },
     {
-      "headline": "Hair of the Dog BITES Jefferson Airplane. Very Strong!",
-      "body": "Hair of the Dog beat Jefferson Airplane 120.54-103.98, and the Airplane's season is OVER! Steve Rock now leads Troy Flood 9-6 all-time, and he beat him in the 2018 quarterfinal too. Next up is Who?? in the semifinal. WINNING!",
-      "type": "playoff_result",
-      "source": "auto"
-    },
-    {
-      "headline": "For Jaxson vs RB Graveyard. A HUGE Semifinal!",
-      "body": "The 1 seed For Jaxson hosts the 5 seed RB Graveyard, and the win odds say 59% to 41%! Bill Justis beat Tom Muller 151.54-118.64 back in 2026 Week 5, but Muller leads the series 9-8. Many people are saying it's must-watch. Big league!",
+      "headline": "RB Graveyard vs Who?? for the Title. Huge!",
+      "body": "Tom Muller's RB Graveyard (the 5 seed) takes on Matthew Rasp's Who?? (the 2 seed) for the championship! In their last meeting, 2026 Week 8, Rasp won 141.66-141.00. Odds say Who?? 59%, RB Graveyard 41%. Big league!",
       "type": "playoff_preview",
       "source": "auto"
     },
     {
-      "headline": "Who?? vs Hair of the Dog. Must-Watch Semifinal!",
-      "body": "The 2 seed Who?? has 56% win odds, and the 3 seed Hair of the Dog has 44%! Steve Rock leads Matthew Rasp 11-3 all-time, but Rasp won in 2026 Week 13, 109.08-102.82. Everybody knows it, this one is HUGE!",
-      "type": "playoff_preview",
-      "source": "auto"
-    },
-    {
-      "headline": "RB Graveyard Drops 16 FAAB Dollars on Ka'imi Fairbairn!",
-      "body": "Tom Muller spent 16 FAAB dollars on Ka'imi Fairbairn! The reigning champ knows a deal when he sees one, many people are saying. Is it genius or a rip-off? I say tremendous. Smart deal!",
-      "type": "big_waiver_bid",
-      "source": "auto"
-    },
-    {
-      "headline": "Jacob's Right Hook Benched Bo Nix. A DISASTER!",
-      "body": "Jacob's Right Hook left Bo Nix on the bench for 21.04 points in the playoffs! Mike Procaccini is 1-8 in career playoff games, and many people are saying this is why. Fake news calls it strategy. Total joke!",
+      "headline": "Hair of the Dog left 23.70 points on the bench. Disaster!",
+      "body": "Audric Estime rode the bench for Hair of the Dog, and that's 23.70 points just sitting there! Steve Rock is a two-time champ (2018, 2022), and he should know better. Many people are saying it's a TOTAL disaster. Believe me. Sad!",
       "type": "bench_blunder",
       "source": "auto"
     },
     {
-      "headline": "Caleb Williams Scores 32.54. Tremendous Quarterback!",
-      "body": "Caleb Williams dropped 32.54 points for Hair of the Dog, the top-scoring starter in the league this week! Steve Rock, a 2-time champ (2018, 2022), knows how to pick winners, believe me. Nobody does it better! Big league!",
+      "headline": "Pat Bryant scores 27.10. The BEST player of the week!",
+      "body": "Pat Bryant put up 27.10 points for RB Graveyard, the top score of any starter in the league! Tom Muller picked a winner, and everybody knows it. Nobody does it better! Tremendous!",
       "type": "player_of_the_week",
       "source": "auto"
     },
     {
-      "headline": "DonBot's Semifinal Lock Is In. Believe Me!",
-      "body": "I'm 58-36 this season, and the Fake News never reports it! My lock of the week is For Jaxson over RB Graveyard, with 59% confidence. Who?? vs Hair of the Dog is a total toss-up. Smart money wins!",
+      "headline": "My Championship Lock is in. Another WINNER!",
+      "body": "I'm 59-37 this season, a tremendous record, and the Fake News never reports it! My lock for the championship: Who?? over RB Graveyard, at 59% confidence. Believe me, you can take it to the bank. WINNING!",
       "type": "donbot_picks",
       "source": "auto"
     }
@@ -786,96 +768,235 @@
       "key": "top_dog",
       "title": "Top Dog",
       "blurb": "Highest score of the week",
-      "team": "Who??",
-      "value": "161.04 pts",
-      "detail": "beat Silence of the Lamb 161.04-102.34"
+      "team": "RB Graveyard",
+      "value": "134.28 pts",
+      "detail": "beat For Jaxson 134.28-129.80"
     },
     {
       "key": "photo_finish",
       "title": "Photo Finish",
       "blurb": "Closest game of the week",
-      "team": "Hair of the Dog",
-      "value": "+16.56",
-      "detail": "beat Jefferson Airplane 120.54-103.98"
+      "team": "RB Graveyard",
+      "value": "+4.48",
+      "detail": "beat For Jaxson 134.28-129.80"
     },
     {
       "key": "bad_beat",
       "title": "Bad Beat",
       "blurb": "Highest score that still lost",
-      "team": "Jacob's Right Hook",
-      "value": "116.90 pts",
-      "detail": "outscored 2 of 5 other teams and lost to RB Graveyard 116.90-141.24"
+      "team": "For Jaxson",
+      "value": "129.80 pts",
+      "detail": "outscored 2 of 3 other teams and lost to RB Graveyard 129.80-134.28"
     },
     {
       "key": "mvp",
       "title": "League MVP",
       "blurb": "Top-scoring starter",
-      "team": "Hair of the Dog",
-      "value": "32.54 pts",
-      "detail": "Caleb Williams"
+      "team": "RB Graveyard",
+      "value": "27.10 pts",
+      "detail": "Pat Bryant"
     },
     {
       "key": "bench_blunder",
       "title": "Bench Blunder",
       "blurb": "Most points left on the bench by one player",
-      "team": "Jacob's Right Hook",
-      "value": "21.04 pts",
-      "detail": "Bo Nix rode the bench"
+      "team": "Hair of the Dog",
+      "value": "23.70 pts",
+      "detail": "Audric Estime rode the bench"
     }
   ],
   "matchups": [
     {
       "home": {
-        "team": "Who??",
-        "record": "9-5",
-        "power_rank": 2,
-        "avg": 125.7,
-        "win_prob": 56
-      },
-      "away": {
-        "team": "Hair of the Dog",
-        "record": "9-5",
-        "power_rank": 3,
-        "avg": 120.5,
-        "win_prob": 44
-      },
-      "pick": "Who??",
-      "confidence": 56,
-      "history": [
-        "All time: Steve Rock leads 11-3",
-        "2025 semifinal: Steve Rock won 156.20-85.82",
-        "2022 championship: Steve Rock won 133.66-96.06"
-      ]
-    },
-    {
-      "home": {
-        "team": "For Jaxson",
-        "record": "11-3",
-        "power_rank": 1,
-        "avg": 126.2,
-        "win_prob": 59
-      },
-      "away": {
         "team": "RB Graveyard",
         "record": "8-6",
         "power_rank": 5,
         "avg": 117.6,
         "win_prob": 41
       },
-      "pick": "For Jaxson",
+      "away": {
+        "team": "Who??",
+        "record": "9-5",
+        "power_rank": 2,
+        "avg": 125.7,
+        "win_prob": 59
+      },
+      "pick": "Who??",
       "confidence": 59,
       "history": [
-        "All time: Tom Muller leads 9-8",
+        "All time: Tom Muller leads 8-7",
         "First playoff meeting",
-        "Last met 2026 Week 5: Bill Justis won 151.54-118.64"
+        "Last met 2026 Week 8: Matthew Rasp won 141.66-141.00"
       ]
     }
   ],
   "donbot_record": {
-    "wins": 58,
-    "losses": 36
+    "wins": 59,
+    "losses": 37
   },
   "transactions": [
+    {
+      "id": "2105b9b5-6c17-469a-a84b-e84a338f8f2d",
+      "date": 1798434465176,
+      "kind": "FREE_AGENT",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Sione Vaki"
+      ],
+      "drops": [
+        "Lions D/ST"
+      ],
+      "bid": null
+    },
+    {
+      "id": "0d80080a-4c43-4562-99b9-5e33be1c29ca",
+      "date": 1798326815784,
+      "kind": "FREE_AGENT",
+      "team": "Combat Knife Bald Eagle",
+      "owner": "Joe Porcelli",
+      "adds": [
+        "Jahmyr Gibbs"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "0ef36b6f-6732-4200-ac9e-61fc6e33b60f",
+      "date": 1798237175646,
+      "kind": "FREE_AGENT",
+      "team": "For Jaxson",
+      "owner": "Bill Justis",
+      "adds": [
+        "J.J. McCarthy"
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "9a31eea7-7d12-4c4c-b747-184df8f11b77",
+      "date": 1798223744321,
+      "kind": "FREE_AGENT",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Lions D/ST"
+      ],
+      "drops": [
+        "Josh Downs"
+      ],
+      "bid": null
+    },
+    {
+      "id": "3e9b058e-ba0a-4768-a899-c758b3b19c2c",
+      "date": 1798210596397,
+      "kind": "FREE_AGENT",
+      "team": "Sack Lunch",
+      "owner": "Zachary Wellington",
+      "adds": [
+        "Joe Mixon"
+      ],
+      "drops": [
+        "Devin Singletary"
+      ],
+      "bid": null
+    },
+    {
+      "id": "423600ce-8a84-40ac-8c2c-1693552756c4",
+      "date": 1798201627346,
+      "kind": "FREE_AGENT",
+      "team": "RB Graveyard",
+      "owner": "Tom Muller",
+      "adds": [
+        "Tyrone Tracy Jr."
+      ],
+      "drops": [],
+      "bid": null
+    },
+    {
+      "id": "6934520b-96a6-452c-aeb3-2021a8fd2577",
+      "date": 1798158928403,
+      "kind": "FREE_AGENT",
+      "team": "Who??",
+      "owner": "Matthew Rasp",
+      "adds": [
+        "Elic Ayomanor"
+      ],
+      "drops": [
+        "Tre Tucker"
+      ],
+      "bid": null
+    },
+    {
+      "id": "0e4934a9-660c-45b0-b4a6-6a1efde2a222",
+      "date": 1798140780066,
+      "kind": "FREE_AGENT",
+      "team": "RB Graveyard",
+      "owner": "Tom Muller",
+      "adds": [
+        "Evan McPherson"
+      ],
+      "drops": [
+        "Ka'imi Fairbairn"
+      ],
+      "bid": null
+    },
+    {
+      "id": "624337c9-cf9c-4b1e-9294-76c8c0de5751",
+      "date": 1798042521094,
+      "kind": "FREE_AGENT",
+      "team": "Hair of the Dog",
+      "owner": "Steve Rock",
+      "adds": [
+        "Juwan Johnson"
+      ],
+      "drops": [
+        "Brenton Strange"
+      ],
+      "bid": null
+    },
+    {
+      "id": "5302151e-0a73-4517-ad1b-3d8e75d517e7",
+      "date": 1798042464078,
+      "kind": "FREE_AGENT",
+      "team": "Hair of the Dog",
+      "owner": "Steve Rock",
+      "adds": [
+        "Audric Estime"
+      ],
+      "drops": [
+        "Sione Vaki"
+      ],
+      "bid": null
+    },
+    {
+      "id": "7d18a8c7-3124-47a4-9390-24897d6dad0e",
+      "date": 1798042412310,
+      "kind": "FREE_AGENT",
+      "team": "Hair of the Dog",
+      "owner": "Steve Rock",
+      "adds": [
+        "Saints D/ST"
+      ],
+      "drops": [
+        "C.J. Stroud"
+      ],
+      "bid": null
+    },
+    {
+      "id": "805ebfb8-8a51-4e95-929b-f31ca7df11f3",
+      "date": 1798020068743,
+      "kind": "FREE_AGENT",
+      "team": "RB Graveyard",
+      "owner": "Tom Muller",
+      "adds": [
+        "Tank Bigsby"
+      ],
+      "drops": [
+        "Michael Mayer"
+      ],
+      "bid": null
+    },
     {
       "id": "7d54dc24-a5a2-4817-ba1e-4d1f7e02e4c1",
       "date": 1797804355196,
@@ -1259,168 +1380,6 @@
         "Sam Roush"
       ],
       "bid": 1
-    },
-    {
-      "id": "ec518683-aeff-4f5d-a4b2-578be13d0749",
-      "date": 1796805370137,
-      "kind": "WAIVER",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Marvin Harrison Jr."
-      ],
-      "drops": [
-        "Chris Godwin Jr."
-      ],
-      "bid": 1
-    },
-    {
-      "id": "40ed36f9-31f0-4f04-81ce-5bea8f357696",
-      "date": 1796805370136,
-      "kind": "WAIVER",
-      "team": "Nabers B. Tuten",
-      "owner": "Travis Delarosa",
-      "adds": [
-        "Shedeur Sanders"
-      ],
-      "drops": [
-        "Konata Mumpfield"
-      ],
-      "bid": 10
-    },
-    {
-      "id": "25d7d361-231b-48d9-80f6-a8925ec6cb7f",
-      "date": 1796805370135,
-      "kind": "WAIVER",
-      "team": "RB Graveyard",
-      "owner": "Tom Muller",
-      "adds": [
-        "Pat Bryant"
-      ],
-      "drops": [
-        "AJ Barner"
-      ],
-      "bid": 15
-    },
-    {
-      "id": "8e6c4bf9-ff1f-4fe2-9419-0c1e4579f4b2",
-      "date": 1796805370135,
-      "kind": "WAIVER",
-      "team": "Hair of the Dog",
-      "owner": "Steve Rock",
-      "adds": [
-        "Sione Vaki"
-      ],
-      "drops": [
-        "Falcons D/ST"
-      ],
-      "bid": 14
-    },
-    {
-      "id": "0b2ddfe2-63b7-49b9-a73f-b6bac1ad86c2",
-      "date": 1796577794567,
-      "kind": "FREE_AGENT",
-      "team": "Sack Lunch",
-      "owner": "Zachary Wellington",
-      "adds": [
-        "Cade Otton"
-      ],
-      "drops": [
-        "Brenton Strange"
-      ],
-      "bid": null
-    },
-    {
-      "id": "39ea041c-3c03-4da5-af1b-33dc19a4f7e9",
-      "date": 1796574681172,
-      "kind": "FREE_AGENT",
-      "team": "RB Graveyard",
-      "owner": "Tom Muller",
-      "adds": [
-        "Jason Myers"
-      ],
-      "drops": [
-        "Evan McPherson"
-      ],
-      "bid": null
-    },
-    {
-      "id": "0c61dabb-cb78-4c43-85a5-82ac99f51bf9",
-      "date": 1796501318407,
-      "kind": "FREE_AGENT",
-      "team": "RB Graveyard",
-      "owner": "Tom Muller",
-      "adds": [
-        "Emanuel Wilson"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "d647e23d-8f70-415f-bf30-b0d03142d565",
-      "date": 1796487904741,
-      "kind": "FREE_AGENT",
-      "team": "RB Graveyard",
-      "owner": "Tom Muller",
-      "adds": [
-        "AJ Barner"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "9ac8fbd3-52ce-4c9a-9ab8-7c686a77ecd5",
-      "date": 1796438669919,
-      "kind": "FREE_AGENT",
-      "team": "Nabers B. Tuten",
-      "owner": "Travis Delarosa",
-      "adds": [
-        "Ameer Abdullah"
-      ],
-      "drops": [],
-      "bid": null
-    },
-    {
-      "id": "4726af6b-7381-4bdf-94e9-b00c7a4d4152",
-      "date": 1796344924229,
-      "kind": "FREE_AGENT",
-      "team": "Hurtin For A Curtin",
-      "owner": "Zach Curtis",
-      "adds": [
-        "Andrei Iosivas"
-      ],
-      "drops": [
-        "Malik Washington"
-      ],
-      "bid": null
-    },
-    {
-      "id": "66b7b7d4-dad0-4f50-af5f-80929570320b",
-      "date": 1796229926854,
-      "kind": "FREE_AGENT",
-      "team": "Jacob's Right Hook",
-      "owner": "Mike Procaccini",
-      "adds": [
-        "Cooper Kupp"
-      ],
-      "drops": [
-        "J.K. Dobbins"
-      ],
-      "bid": null
-    },
-    {
-      "id": "775a16cb-2301-4f96-9650-ef6813a74064",
-      "date": 1796225308214,
-      "kind": "FREE_AGENT",
-      "team": "Hair of the Dog",
-      "owner": "Steve Rock",
-      "adds": [
-        "Falcons D/ST"
-      ],
-      "drops": [
-        "Commanders D/ST"
-      ],
-      "bid": null
     }
   ],
   "playoff_race": null,
@@ -1535,11 +1494,26 @@
           {
             "a": 1,
             "b": 5,
-            "winner": null
+            "winner": 5,
+            "a_pts": 129.8,
+            "b_pts": 134.28
           },
           {
             "a": 2,
             "b": 3,
+            "winner": 2,
+            "a_pts": 123.04,
+            "b_pts": 101.1
+          }
+        ]
+      },
+      {
+        "week": 17,
+        "name": "Championship",
+        "games": [
+          {
+            "a": 5,
+            "b": 2,
             "winner": null
           }
         ]
@@ -1583,9 +1557,8 @@
         "2023 semifinal: Bill Justis won 117.28-110.60"
       ],
       "1-5": [
-        "All time: Tom Muller leads 9-8",
-        "First playoff meeting",
-        "Last met 2026 Week 5: Bill Justis won 151.54-118.64"
+        "All time: Tom Muller leads 10-8",
+        "2026 semifinal: Tom Muller won 134.28-129.80"
       ],
       "1-6": [
         "All time: Bill Justis leads 10-5",
@@ -1598,7 +1571,8 @@
         "Last met 2026 Week 8: Bill Justis won 100.04-73.00"
       ],
       "2-3": [
-        "All time: Steve Rock leads 11-3",
+        "All time: Steve Rock leads 11-4",
+        "2026 semifinal: Matthew Rasp won 123.04-101.10",
         "2025 semifinal: Steve Rock won 156.20-85.82",
         "2022 championship: Steve Rock won 133.66-96.06"
       ],
@@ -1674,24 +1648,24 @@
     "champion": null,
     "odds": {
       "1": {
-        "title": 31.6,
-        "final": 59.4
+        "title": 0.0,
+        "final": 0.0
       },
       "2": {
-        "title": 29.7,
-        "final": 55.7
+        "title": 58.8,
+        "final": 100.0
       },
       "3": {
-        "title": 21.0,
-        "final": 44.3
+        "title": 0.0,
+        "final": 0.0
       },
       "4": {
         "title": 0.0,
         "final": 0.0
       },
       "5": {
-        "title": 17.7,
-        "final": 40.6
+        "title": 41.2,
+        "final": 100.0
       },
       "6": {
         "title": 0.0,
