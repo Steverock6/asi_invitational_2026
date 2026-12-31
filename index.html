@@ -553,6 +553,44 @@
   .tg-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; }
   .tg { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 14px; display: flex; gap: 14px; align-items: baseline; }
   .tg-year { font: 600 14px 'IBM Plex Mono', monospace; color: var(--accent); }
+  /* ---- Championship week + season final ---- */
+  .cg { border: 1px solid var(--accent); border-radius: 10px; background: linear-gradient(180deg, rgba(244,185,62,0.14), rgba(244,185,62,0.02)); padding: 22px 18px; }
+  .cg-eyebrow { text-align: center; font: 500 11px 'IBM Plex Mono', monospace; letter-spacing: 0.12em; color: var(--accent); }
+  .cg-cup { text-align: center; font-size: 34px; line-height: 1.2; margin-top: 4px; }
+  .cg-sides { display: grid; grid-template-columns: 1fr auto 1fr; align-items: start; gap: 8px; margin-top: 12px; }
+  .cg-side { text-align: center; min-width: 0; }
+  .cg-side img, .cg-side .cg-blank { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--line); display: block; margin: 0 auto 8px; background: var(--surface-2); }
+  .cg-side.fav img, .cg-side.fav .cg-blank { border-color: var(--accent); }
+  .cg-blank { display: flex !important; align-items: center; justify-content: center; font: 600 16px 'IBM Plex Mono', monospace; color: var(--text-faint); }
+  .cg-name { font-family: 'Oswald', sans-serif; font-size: 19px; line-height: 1.2; overflow-wrap: anywhere; }
+  .cg-owner { color: var(--text-dim); font-size: 12.5px; margin-top: 2px; }
+  .cg-pct { font: 600 26px 'IBM Plex Mono', monospace; margin-top: 6px; color: var(--text-dim); }
+  .cg-side.fav .cg-pct { color: var(--accent); }
+  .cg-vs { font-family: 'Oswald', sans-serif; color: var(--text-faint); font-size: 15px; padding-top: 24px; }
+  .cg .prob-bar { height: 6px; margin-top: 14px; }
+  .cg-pick { text-align: center; font-size: 12px; color: var(--text-dim); margin-top: 8px; font-family: 'IBM Plex Mono', monospace; }
+  .cg-tape { width: 100%; margin-top: 18px; font-size: 13.5px; }
+  .cg-tape td { padding: 9px 4px; border-top: 1px solid var(--line); vertical-align: top; }
+  .cg-tape td:first-child { text-align: left; width: 40%; }
+  .cg-tape td:last-child { text-align: right; width: 40%; }
+  .cg-tape td.lbl { text-align: center; color: var(--text-faint); font: 500 10px 'IBM Plex Mono', monospace; letter-spacing: 0.08em; text-transform: uppercase; white-space: nowrap; }
+  .cg-tape .edge { color: var(--accent); font-weight: 600; }
+  .cg-tape .sm { display: block; color: var(--text-faint); font-size: 11.5px; margin-top: 3px; }
+  .cg-lines { margin-top: 16px; display: grid; gap: 8px; }
+  .cg-line { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; font-size: 13.5px; line-height: 1.45; }
+  .fs-table td, .fs-table th { padding-left: 4px; padding-right: 4px; white-space: nowrap; }
+  .fs-table td:nth-child(2) { max-width: 0; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  @media (max-width: 720px) { .fs-table .team-logo { display: none; } }
+  .fs-table td.how { color: var(--text-dim); font-size: 12.5px; white-space: nowrap; }
+  .fs-table tr.gold td { background: rgba(244,185,62,0.10); }
+  .fs-table tr.gold td.how { color: var(--accent); font-weight: 600; }
+  @media (max-width: 720px) {
+    .cg { padding: 18px 12px; }
+    .cg-name { font-size: 16px; }
+    .cg-pct { font-size: 22px; }
+    .cg-side img, .cg-side .cg-blank { width: 52px; height: 52px; }
+  }
+
 </style>
 </head>
 <body>
@@ -569,6 +607,7 @@ async function loadData() {
     if (!res.ok) throw new Error('data.json not found');
     const data = await res.json();
     render(data);
+    fillTitleHistory(data.bracket);
   } catch (err) {
     app.innerHTML = `
       <div class="loading">
@@ -675,8 +714,8 @@ function sparkline(ranks, teamCount) {
   </svg>`;
 }
 
-const AWARD_ICONS = { top_dog: '🏆', low_energy: '🪫', blowout: '💥', photo_finish: '📸', lucky_duck: '🍀', bad_beat: '💔', mvp: '⭐', bench_blunder: '🪑' };
-const AWARD_BAD = new Set(['low_energy', 'bad_beat', 'bench_blunder']);
+const AWARD_ICONS = { reg_season_champ: '👑', most_points: '💰', hard_luck: '🧱', luckiest: '🍀', unluckiest: '🌧️', playoff_high: '🔥', donbot_final: '🤖', top_dog: '🏆', low_energy: '🪫', blowout: '💥', photo_finish: '📸', lucky_duck: '🍀', bad_beat: '💔', mvp: '⭐', bench_blunder: '🪑' };
+const AWARD_BAD = new Set(['low_energy', 'bad_beat', 'bench_blunder', 'hard_luck', 'unluckiest']);
 
 function awardCard(a) {
   return `<div class="award ${AWARD_BAD.has(a.key) ? 'bad' : ''}" title="${escapeHtml(a.blurb || '')}">
@@ -904,8 +943,10 @@ function render(data) {
       </div>
     </section>`;
 
+  const titleWeek = !!titleGame(po);
   const bracketSection = po ? `
-    ${po.champion ? `<section><div class="wrap">${championCard(po.champion)}</div></section>` : ''}
+    ${po.champion ? `<section><div class="wrap">${championCard(po.champion)}</div></section>${finalStandings(po, data)}${seasonAwards(po, data)}` : ''}
+    ${titleGameCard(po, data)}
     <section>
       <div class="wrap">
         <div class="section-title">${po.season} PLAYOFF BRACKET</div>
@@ -916,9 +957,9 @@ function render(data) {
 
   // In the playoffs the bracket leads, and the frozen regular-season tables drop to the bottom.
   const sections = po
-    ? [bracketSection, newsSection, matchupsHtml, awardsHtml, txnSection, tablesSection]
+    ? [bracketSection, newsSection, titleWeek ? '' : matchupsHtml, awardsHtml, txnSection, tablesSection]
     : [newsSection, awardsHtml, matchupsHtml, tablesSection, txnSection];
-  const eyebrow = po ? (po.champion ? `${po.season} season · Final` : `Week ${data.upcoming_week} · ${poRound}`)
+  const eyebrow = po ? (po.champion ? `${po.season} season · Final` : titleWeek ? `Week ${data.upcoming_week} · Championship Week 🏆` : `Week ${data.upcoming_week} · ${poRound}`)
     : `Week ${data.current_week ?? '—'} · Season report`;
 
   app.innerHTML = `
@@ -1364,6 +1405,202 @@ function bracketHtml(br, picks, canPick) {
     <div class="bk-col"><div class="bk-head ${r === current ? 'now' : ''}"><div class="bk-full">${escapeHtml(rd.name)}</div><div class="bk-abbr">${escapeHtml(short[rd.name] || rd.name)}</div><span>Week ${rd.week}</span></div>
     <div class="bk-cells">${rd.games.map(g => cell(g, r)).join('')}</div></div>`).join('')}</div>
     ${br.reseed && !br.champion ? '<div class="bk-foot">The league reseeds every round: the best seed left always plays the worst.</div>' : ''}`;
+}
+
+
+// ---- Championship week: the title game, front and center ----
+function titleGame(po) {
+  if (!po || po.champion) return null;
+  const last = po.rounds[po.rounds.length - 1];
+  const g = last && last.name === 'Championship' ? last.games[0] : null;
+  return g && g.a && g.b && !g.winner ? { round: last, game: g } : null;
+}
+
+function playoffPath(po, seed) {
+  const out = [];
+  po.rounds.forEach(rd => {
+    const g = rd.games.find(x => (x.a === seed || x.b === seed) && x.winner);
+    if (!g) return;
+    if (!g.b) { out.push({ round: rd.name, bye: true }); return; }
+    const mine = g.a === seed ? 'a' : 'b', foe = mine === 'a' ? g.b : g.a;
+    out.push({ round: rd.name, opp: foe, pts: g[mine + '_pts'], oppPts: g[(mine === 'a' ? 'b' : 'a') + '_pts'] });
+  });
+  return out;
+}
+
+function titleGameCard(po, data) {
+  const tg = titleGame(po);
+  if (!tg) return '';
+  const { game } = tg;
+  // Favorite on the left, like the matchup cards.
+  const [x, y] = po.odds[game.a].title >= po.odds[game.b].title ? [game.a, game.b] : [game.b, game.a];
+  const T = s => po.teams[s];
+  const pr = name => ((data.power_rankings || []).find(r => r.Team === name) || {}).Rank;
+  const side = (s, fav) => {
+    const t = T(s), info = TEAMS[t.team] || {};
+    const initials = String(t.team).trim().slice(0, 2).toUpperCase();
+    const logo = info.logo ? `<img src="${escapeHtml(info.logo)}" alt="" referrerpolicy="no-referrer" onerror="this.outerHTML='<span class=&quot;cg-blank&quot;>${escapeHtml(initials)}</span>'">` : `<span class="cg-blank">${escapeHtml(initials)}</span>`;
+    return `<div class="cg-side ${fav ? 'fav' : ''}">${logo}
+      <div class="cg-name">${escapeHtml(t.team)}${info.champ ? ' 👑' : ''}</div>
+      <div class="cg-owner">${escapeHtml(t.owner)}</div>
+      <div class="cg-pct">${Math.round(po.odds[s].title)}%</div>
+    </div>`;
+  };
+  const pathOf = s => playoffPath(po, s);
+  const ppg = s => {
+    const games = pathOf(s).filter(p => !p.bye);
+    return games.length ? games.reduce((a, p) => a + p.pts, 0) / games.length : null;
+  };
+  const cmp = (a, b, higherIsBetter = true) => {
+    if (a == null || b == null || a === b) return ['', ''];
+    return (a > b) === higherIsBetter ? ['edge', ''] : ['', 'edge'];
+  };
+  const row = (label, av, bv, cls = ['', '']) =>
+    `<tr><td class="${cls[0]}">${av}</td><td class="lbl">${label}</td><td class="${cls[1]}">${bv}</td></tr>`;
+  const pathCell = s => pathOf(s).map(p => p.bye ? `<span class="sm"><b style="color:var(--text-dim)">${{ Quarterfinals: 'QF', Semifinals: 'SF' }[p.round] || escapeHtml(p.round)}</b> bye</span>`
+    : `<span class="sm"><b style="color:var(--text-dim)">${{ Quarterfinals: 'QF', Semifinals: 'SF' }[p.round] || escapeHtml(p.round)}</b> beat #${p.opp} ${escapeHtml(T(p.opp).team)}<br>${p.pts.toFixed(2)}–${p.oppPts.toFixed(2)}</span>`).join('');
+  const [px, py] = [pr(T(x).team), pr(T(y).team)];
+  const [qx, qy] = [ppg(x), ppg(y)];
+  const h2h = po.h2h[x < y ? `${x}-${y}` : `${y}-${x}`] || [];
+
+  return `<section><div class="wrap">
+    <div class="cg">
+      <div class="cg-eyebrow">${po.season} CHAMPIONSHIP · WEEK ${tg.round.week}</div>
+      <div class="cg-cup">🏆</div>
+      <div class="cg-sides">${side(x, true)}<div class="cg-vs">VS</div>${side(y, false)}</div>
+      <div class="prob-bar"><i class="fav" style="width:${po.odds[x].title}%"></i><i style="width:${po.odds[y].title}%"></i></div>
+      <div class="cg-pick">TITLE ODDS · DONBOT'S PICK: ${escapeHtml(T(x).team.toUpperCase())}</div>
+      <table class="cg-tape"><tbody>
+        ${row('Seed', `#${x}`, `#${y}`, cmp(x, y, false))}
+        ${row('Record', T(x).record, T(y).record)}
+        ${row('Season avg', T(x).avg.toFixed(1), T(y).avg.toFixed(1), cmp(T(x).avg, T(y).avg))}
+        ${qx != null || qy != null ? row('Playoff avg', qx != null ? qx.toFixed(1) : '—', qy != null ? qy.toFixed(1) : '—', cmp(qx, qy)) : ''}
+        ${px && py ? row('Power rank', `#${px}`, `#${py}`, cmp(px, py, false)) : ''}
+        <tr id="tg-titles-row" hidden></tr>
+        ${row('Road here', pathCell(x), pathCell(y))}
+      </tbody></table>
+      <div class="cg-lines" id="tg-lines">${h2h.map(l => `<div class="cg-line">${historyLine(l).replace(/^<div>|<\/div>$/g, '')}</div>`).join('')}</div>
+    </div>
+  </div></section>`;
+}
+
+// Title history comes from the record book (data/records.json).
+async function fillTitleHistory(po) {
+  const tg = titleGame(po);
+  if (!tg) return;
+  let titleGames = [];
+  try {
+    const res = await fetch('data/records.json', { cache: 'no-store' });
+    if (!res.ok) return;
+    titleGames = ((await res.json()).title_games || []).filter(t => t.season < po.season);
+  } catch (e) { return; }
+  const { game } = tg;
+  const [x, y] = po.odds[game.a].title >= po.odds[game.b].title ? [game.a, game.b] : [game.b, game.a];
+  const owner = s => po.teams[s].owner;
+  const won = o => titleGames.filter(t => t.champion === o).map(t => t.season).sort();
+  const lost = o => titleGames.filter(t => t.runner_up === o).map(t => t.season).sort();
+  const cell = o => {
+    const w = won(o), l = lost(o);
+    return `${w.length}${w.length ? ` <span class="sm">${w.join(', ')}</span>` : ''}${l.length ? `<span class="sm">Lost final: ${l.join(', ')}</span>` : ''}`;
+  };
+  const rowEl = document.getElementById('tg-titles-row');
+  if (rowEl) {
+    const [wx, wy] = [won(owner(x)).length, won(owner(y)).length];
+    rowEl.innerHTML = `<td class="${wx > wy ? 'edge' : ''}">${cell(owner(x))}</td><td class="lbl">Titles</td><td class="${wy > wx ? 'edge' : ''}">${cell(owner(y))}</td>`;
+    rowEl.hidden = false;
+  }
+
+  // Storylines
+  const lines = [];
+  const latest = titleGames.slice().sort((a, b) => b.season - a.season)[0];
+  const bySeason = {};
+  titleGames.forEach(t => { bySeason[t.season] = t.champion; });
+  const repeats = Object.keys(bySeason).map(Number).sort().filter(yr => bySeason[yr - 1] && bySeason[yr - 1] === bySeason[yr])
+    .map(yr => `${bySeason[yr]} (${yr - 1}–${String(yr).slice(2)})`);
+  [x, y].forEach(s => {
+    const o = owner(s), team = po.teams[s].team;
+    if (latest && latest.champion === o) {
+      lines.push(`👑 <b>${escapeHtml(o)}</b> is the defending champ and is going for back-to-back titles. ${repeats.length ? `Only ${escapeHtml(repeats.join(' and '))} ${repeats.length > 1 ? 'have' : 'has'} ever repeated.` : 'Nobody in league history has ever repeated.'}`);
+    } else if (!won(o).length) {
+      const l = lost(o);
+      lines.push(`🎯 <b>${escapeHtml(o)}</b> (${escapeHtml(team)}) is chasing a first title${l.length ? `, after losing the ${l.join(' and ')} final${l.length > 1 ? 's' : ''}` : ' in a first trip to the final'}.`);
+    } else {
+      lines.push(`🏆 <b>${escapeHtml(o)}</b> is going for title No. ${won(o).length + 1} (won ${won(o).join(', ')}).`);
+    }
+  });
+  const rematch = titleGames.filter(t => [t.champion, t.runner_up].includes(owner(x)) && [t.champion, t.runner_up].includes(owner(y)));
+  rematch.forEach(t => lines.push(`🔁 Rematch of the ${t.season} final: ${escapeHtml(t.champion)} won ${escapeHtml(t.score)}.`));
+  const champs = new Set(titleGames.map(t => t.champion));
+  const fresh = [x, y].filter(s => !champs.has(owner(s)));
+  if (fresh.length) lines.push(`📜 ${titleGames.length} seasons, ${champs.size} different champions. ${fresh.length === 2 ? 'Either way, the league gets a new name on the trophy.' : `A ${escapeHtml(po.teams[fresh[0]].team)} win puts a new name on the trophy.`}`);
+  const box = document.getElementById('tg-lines');
+  if (box) box.insertAdjacentHTML('afterbegin', lines.map(l => `<div class="cg-line">${l}</div>`).join(''));
+}
+
+// ---- Season final: complete order of finish + season superlatives ----
+function finalStandings(po, data) {
+  if (!po || !po.champion) return '';
+  const champSeed = po.champion.seed;
+  const final = po.rounds[po.rounds.length - 1].games[0];
+  const runnerSeed = final.a === champSeed ? final.b : final.a;
+  const order = [{ seed: champSeed, how: '🏆 Champion' }, { seed: runnerSeed, how: 'Runner-up' }];
+  for (let r = po.rounds.length - 2; r >= 0; r--) {
+    const losers = po.rounds[r].games.filter(g => g.b && g.winner).map(g => (g.winner === g.a ? g.b : g.a)).sort((a, b) => a - b);
+    losers.forEach(sd => order.push({ seed: sd, how: `Lost ${{ Semifinals: 'SF', Quarterfinals: 'QF' }[po.rounds[r].name] || po.rounds[r].name}` }));
+  }
+  const inBracket = new Set(order.map(o => po.teams[o.seed].team));
+  const rows = order.map(o => ({ team: po.teams[o.seed].team, how: o.how, seed: o.seed }))
+    .concat((data.standings || []).filter(x => !inBracket.has(x.team)).map(x => ({ team: x.team, how: 'No playoffs' })));
+  const rec = Object.fromEntries((data.standings || []).map(x => [x.team, `${x.wins}-${x.losses}`]));
+  return `<section><div class="wrap">
+    <div class="section-title">${po.season} FINAL STANDINGS</div>
+    <table class="fs-table">
+      <thead><tr><th>#</th><th>Team</th><th class="num">W-L</th><th class="num">Finish</th></tr></thead>
+      <tbody>${rows.map((r, i) => `<tr class="${i === 0 ? 'gold' : ''}">
+        <td class="rank-badge">${i + 1}</td>
+        <td>${teamTag(r.team)}</td>
+        <td class="num">${rec[r.team] || '—'}</td>
+        <td class="num how">${escapeHtml(r.how)}${r.seed ? ` <span class="title-note">· #${r.seed}</span>` : ''}</td>
+      </tr>`).join('')}</tbody>
+    </table>
+  </div></section>`;
+}
+
+function seasonAwards(po, data) {
+  if (!po || !po.champion) return '';
+  const st = data.standings || [];
+  if (!st.length) return '';
+  const top = (key, dir = 1) => st.slice().sort((a, b) => dir * ((b[key] ?? 0) - (a[key] ?? 0)))[0];
+  const cards = [];
+  const first = st.find(x => x.rank === 1) || st[0];
+  cards.push({ key: 'reg_season_champ', title: 'Regular-Season Champ', team: first.team, value: `${first.wins}-${first.losses}`, detail: 'Best record after the regular season' });
+  const mp = top('points_for');
+  cards.push({ key: 'most_points', title: 'Scoring Champ', team: mp.team, value: `${Number(mp.points_for).toFixed(1)} pts`, detail: 'Most regular-season points' });
+  if (st.some(x => x.points_against != null)) {
+    const hl = top('points_against');
+    cards.push({ key: 'hard_luck', title: 'Hard Luck', team: hl.team, value: `${Number(hl.points_against).toFixed(1)} pts`, detail: 'Most points scored against them' });
+  }
+  if (st.some(x => x.luck != null)) {
+    const lk = top('luck'), ul = top('luck', -1);
+    cards.push({ key: 'luckiest', title: 'Luckiest', team: lk.team, value: `+${Number(lk.luck).toFixed(1)} wins`, detail: 'More wins than their scores deserved' });
+    cards.push({ key: 'unluckiest', title: 'Unluckiest', team: ul.team, value: `−${Math.abs(ul.luck).toFixed(1)} wins`, detail: 'Fewer wins than their scores deserved' });
+  }
+  let hi = null;
+  po.rounds.forEach(rd => rd.games.forEach(g => {
+    if (!g.b || !g.winner) return;
+    [['a', 'b'], ['b', 'a']].forEach(([m, o]) => {
+      if (!hi || g[m + '_pts'] > hi.pts) hi = { pts: g[m + '_pts'], team: po.teams[g[m]].team, opp: po.teams[g[o]].team, round: rd.name };
+    });
+  }));
+  if (hi) cards.push({ key: 'playoff_high', title: 'Playoff High', team: hi.team, value: `${hi.pts.toFixed(2)} pts`, detail: `${hi.round} vs ${hi.opp}` });
+  const awards = cards.map(awardCard).join('');
+  const rec = data.donbot_record || {};
+  const bot = (rec.wins || rec.losses) ? `<div class="table-note">🤖 DonBot finishes the season ${rec.wins}-${rec.losses} on his picks (${Math.round(100 * rec.wins / (rec.wins + rec.losses))}%). He says it's the best record in the history of picks.</div>` : '';
+  return `<section><div class="wrap">
+    <div class="section-title">${po.season} SEASON AWARDS</div>
+    <div class="awards-grid">${awards}</div>
+    ${bot}
+  </div></section>`;
 }
 
 function championCard(c) {
